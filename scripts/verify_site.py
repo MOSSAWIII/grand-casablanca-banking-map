@@ -58,7 +58,7 @@ def verify_data_contracts() -> None:
         assert ":NaN" not in raw_text and "Infinity" not in raw_text, f"Invalid JSON numeric literal in {fn}"
         total_bytes += len(raw_text.encode("utf-8"))
 
-    assert total_bytes < 2.6 * 1024 * 1024, f"Data payload too large: {total_bytes / 1024:.1f} KB"
+    assert total_bytes < 2.8 * 1024 * 1024, f"Data payload too large: {total_bytes / 1024:.1f} KB"
 
     communes_gj = json.loads((DATA / "communes.geojson").read_text(encoding="utf-8"))
     communes_all = json.loads((DATA / "communes_all.json").read_text(encoding="utf-8"))
@@ -66,12 +66,14 @@ def verify_data_contracts() -> None:
     grid = json.loads((DATA / "grid_250m.json").read_text(encoding="utf-8"))
     overlays_gj = json.loads((DATA / "overlays.geojson").read_text(encoding="utf-8"))
     re_data = json.loads((DATA / "realestate_2026.json").read_text(encoding="utf-8"))
+    meta = json.loads((DATA / "meta.json").read_text(encoding="utf-8"))
 
+    n_branches = len(branches_gj["features"])
+    awb_count = sum(1 for f in branches_gj["features"] if f["properties"]["awb"])
     assert len(communes_gj["features"]) == 69, f"Expected 69 commune polygons, got {len(communes_gj['features'])}"
     assert len(communes_all) == 69, f"Expected 69 total communes, got {len(communes_all)}"
-    assert len(branches_gj["features"]) == 1356, f"Expected 1356 branches, got {len(branches_gj['features'])}"
-    awb_count = sum(1 for f in branches_gj["features"] if f["properties"]["awb"])
-    assert awb_count == 239, f"Expected 239 AWB branches, got {awb_count}"
+    assert n_branches == meta["totals"]["branches"] and n_branches >= 1356, f"Branch count mismatch: {n_branches} vs {meta['totals']['branches']}"
+    assert awb_count == meta["totals"]["awb_branches"] and awb_count >= 239, f"AWB count mismatch: {awb_count} vs {meta['totals']['awb_branches']}"
     assert grid["n"] == 12080 and len(grid["pop"]) == 12080, "Expected 12,080 grid cells"
     assert "shops" not in grid, "Constant-zero n_osm_shops_500m should not be emitted"
     assert len(overlays_gj["features"]) == 922, f"Expected 922 overlays, got {len(overlays_gj['features'])}"
@@ -85,8 +87,8 @@ def verify_data_contracts() -> None:
     assert (SITE / ".nojekyll").is_file(), "Missing site/.nojekyll for GitHub Pages"
 
     print(
-        f"[PASS] Data contracts verified: 1,356 branches (239 AWB), 69/69 communes "
-        f"(69/69 CAGR, 28 unbanked), 12,080 grid cells, {total_bytes/1024:.1f} KB total"
+        f"[PASS] Data contracts verified: {n_branches} branches ({awb_count} AWB), 69/69 communes "
+        f"(69/69 CAGR, {unbanked} unbanked), 12,080 grid cells, {total_bytes/1024:.1f} KB total"
     )
 
 

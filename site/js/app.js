@@ -369,6 +369,14 @@ function initSearch() {
 
 function populateFilterOptions() {
   const brandSel = document.getElementById('filter-brand');
+  const tot = meta.totals;
+  const optAll = brandSel.querySelector('option[value="ALL"]');
+  const optAwb = brandSel.querySelector('option[value="AWB_ONLY"]');
+  const optRiv = brandSel.querySelector('option[value="RIVALS_ONLY"]');
+  if (optAll) optAll.textContent = `Toutes les banques (${fmtInt(tot.branches)})`;
+  if (optAwb) optAwb.textContent = `Attijariwafa bank uniquement (${fmtInt(tot.awb_branches)})`;
+  if (optRiv) optRiv.textContent = `Concurrents uniquement (${fmtInt(tot.rival_branches)})`;
+
   meta.brands.forEach((b) => {
     const opt = document.createElement('option');
     opt.value = b.name;
@@ -383,6 +391,21 @@ function populateFilterOptions() {
     opt.textContent = `${FORMAT_LABELS[k] || k} (${count})`;
     fmtSel.appendChild(opt);
   });
+
+  // Keep dynamic legend counts & notes synchronized with meta.json
+  const brSub = VIEW_CONFIG.branches.submetrics[0];
+  if (brSub) {
+    brSub.unit = `${fmtInt(tot.branches)} agences`;
+    if (brSub.categorical?.[0]) brSub.categorical[0].label = `Attijariwafa bank (${fmtInt(tot.awb_branches)})`;
+    if (brSub.categorical?.[1]) brSub.categorical[1].label = `Concurrents (${fmtInt(tot.rival_branches)})`;
+  }
+  const unb = tot.communes_unbanked;
+  if (VIEW_CONFIG.coverage.submetrics[0]) {
+    VIEW_CONFIG.coverage.submetrics[0].note = `Taux normalisé sur la population RGPH 2024. Les ${unb} communes sans agence sont distinguées en beige.`;
+  }
+  if (VIEW_CONFIG.coverage.submetrics[1]) {
+    VIEW_CONFIG.coverage.submetrics[1].note = `Nombre d'entreprises HCP 2023–2024 par agence. ${unb} communes sont non bancarisées (0 agence).`;
+  }
 }
 
 function bindControls() {
@@ -539,6 +562,26 @@ function bindControls() {
 }
 
 function renderDqScorecard(dq) {
+  if (meta?.totals) {
+    const t = meta.totals;
+    const rs = meta.ring_summary || {};
+    const setTxt = (id, val) => {
+      const node = document.getElementById(id);
+      if (node) node.textContent = val;
+    };
+    setTxt('about-total-branches', `${fmtInt(t.branches)} agences bancaires`);
+    setTxt('about-awb-branches', `${fmtInt(t.awb_branches)} pour Attijariwafa bank`);
+    if (rs['0_Core_Casablanca']) setTxt('about-ring-core', `${fmtInt(rs['0_Core_Casablanca'].branches)} agences`);
+    if (rs['1_Inner_Suburbs']) setTxt('about-ring-inner', `${fmtInt(rs['1_Inner_Suburbs'].branches)} agences`);
+    if (rs['2_Outer_Commuting_Belt']) setTxt('about-ring-outer', `${fmtInt(rs['2_Outer_Commuting_Belt'].branches)} agences`);
+    const enr = dq?.enrichments_applied;
+    if (enr) {
+      setTxt(
+        'about-enrichment-note',
+        `Les données brutes restent immuables ; ${enr.osm_polygons_patched} polygones OSM manquants, ${enr.rgph2014_patched} populations officielles HCP RGPH 2014, ${enr.branch_gps_patched} corrections GPS et ${enr.branches_added_post_bam} agences vérifiées post-BAM sont tracés dans data_enrichment/ et contrôlés à chaque déploiement par scripts/dq_audit.py.`
+      );
+    }
+  }
   const el = document.getElementById('dq-scorecard-grid');
   if (!el || !dq?.scorecard) return;
   const s = dq.scorecard;

@@ -61,6 +61,15 @@ def round_coords(obj: Any, ndigits: int = 5) -> Any:
     return obj
 
 
+def haversine_m(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
+    r = 6371000.0
+    p1, p2 = math.radians(lat1), math.radians(lat2)
+    dp = math.radians(lat2 - lat1)
+    dl = math.radians(lon2 - lon1)
+    a = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
+    return 2 * r * math.asin(math.sqrt(a))
+
+
 def write_json(path: Path, data: Any) -> int:
     text = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
     path.write_text(text, encoding="utf-8")
@@ -115,6 +124,26 @@ def main() -> None:
         ff = pd.read_csv(fmt_patch_path)
         for _, r in ff.iterrows():
             fmt_fix_map[str(r["branch_name"]).strip()] = str(r["new_format"]).strip()
+
+    new_branches_df = pd.DataFrame()
+    new_br_path = ENRICH_DIR / "branches_new.csv"
+    if new_br_path.is_file():
+        new_branches_df = pd.read_csv(new_br_path)
+
+    # Lookup maps for appending ENRICHED branches cleanly
+    brand_to_peer: dict[str, str] = {}
+    for br, pg in zip(branches_df["brand"], branches_df["peer_group"]):
+        if pd.notna(br) and pd.notna(pg):
+            brand_to_peer[str(br).strip()] = str(pg).strip()
+    comm_to_prov: dict[str, str] = {}
+    for cm, pv in zip(communes_df["commune_short"], communes_df["province_hcp"]):
+        if pd.notna(cm) and pd.notna(pv):
+            comm_to_prov[str(cm).strip()] = str(pv).strip()
+    comm_to_ring: dict[str, str] = {}
+    for src_df in (branches_df, grid_df):
+        for cm, rg in zip(src_df["commune_hcp"], src_df["urban_ring"]):
+            if pd.notna(cm) and pd.notna(rg):
+                comm_to_ring[str(cm).strip()] = str(rg).strip()
 
     osm_banks = []
     osm_cache = ROOT / "dq" / "osm_banks_cache.json"
@@ -201,7 +230,130 @@ def main() -> None:
             "idx": idx, "row": row, "brand": brand, "bname": bname, "comm": comm, "fmt": fmt,
             "lat": round(lat, 5), "lon": round(lon, 5), "disp_lat": round(disp_lat, 5), "disp_lon": round(disp_lon, 5),
             "gps_t": gps_t, "gps_fix": gps_patched, "gps_grade": gps_grade,
+            "src_origin": "BAM", "src_label": "Bank Al-Maghrib (BAM)", "src_url": None,
+            "addr": clean_str(row["street_address_bam"]),
+            "peer": clean_str(row["peer_group"]) or brand_to_peer.get(brand, "Other"),
+            "prov": clean_str(row["province"]) or comm_to_prov.get(comm, ""),
+            "ring": clean_str(row["urban_ring"]) or comm_to_ring.get(comm, "0_Core_Casablanca"),
         })
+
+    # Append verified post-BAM enriched branches (data_enrichment/branches_new.csv)
+    next_idx = len(branches_df)
+    added_post_bam = 0
+    for _, nrow in new_branches_df.iterrows():
+        brand = clean_str(nrow["brand"]) or "Unknown"
+        bname = clean_str(nrow["branch_name"]) or brand
+        comm = clean_str(nrow["commune_hcp"]) or ""
+        fmt = clean_str(nrow["branch_format"]) or "Retail_Standard"
+        lat = float(nrow["lat"])
+        lon = float(nrow["lon"])
+        tier = clean_str(nrow["confidence_tier"]) or "T1_Official"
+        gps_t = 0 if tier == "T1_Official" else 1
+
+        key_xy = (round(lat, 5), round(lon, 5))
+        occ = coord_seen.get(key_xy, 0)
+        coord_seen[key_xy] = occ + 1
+        disp_lat, disp_lon = lat, lon
+        if occ > 0:
+            angle = occ * 1.256637
+            disp_lat = lat + 0.00010 * math.sin(angle)
+            disp_lon = lon + 0.00012 * math.cos(angle)
+
+        fixed_comm_counts[comm] = fixed_comm_counts.get(comm, 0) + 1
+        if brand == "Attijariwafa bank":
+            fixed_awb_counts[comm] = fixed_awb_counts.get(comm, 0) + 1
+
+        fixed_branch_rows.append({
+            "idx": next_idx + added_post_bam, "row": None, "brand": brand, "bname": bname, "comm": comm, "fmt": fmt,
+            "lat": round(lat, 5), "lon": round(lon, 5), "disp_lat": round(disp_lat, 5), "disp_lon": round(disp_lon, 5),
+            "gps_t": gps_t, "gps_fix": False, "gps_grade": "A",
+            "src_origin": "ENRICHED",
+            "src_label": clean_str(nrow["source_name"]) or "Source officielle banque",
+            "src_url": clean_str(nrow["source_url"]),
+            "addr": clean_str(nrow.get("street_address")),
+            "peer": brand_to_peer.get(brand, "Other"),
+            "prov": comm_to_prov.get(comm, ""),
+            "ring": comm_to_ring.get(comm, "0_Core_Casablanca"),
+        })
+        added_post_bam += 1
+
+    # Recompute inter-branch spatial metrics across ALL branches (BAM + ENRICHED)
+    n_tot_br = len(fixed_branch_rows)
+    b_lats = [x["lat"] for x in fixed_branch_rows]
+    b_lons = [x["lon"] for x in fixed_branch_rows]
+    b_brands = [x["brand"] for x in fixed_branch_rows]
+    b_is_awb = [x["brand"] == "Attijariwafa bank" for x in fixed_branch_rows]
+    inter_metrics: list[dict[str, Any]] = []
+    for i in range(n_tot_br):
+        li, oi, bi = b_lats[i], b_lons[i], b_brands[i]
+        d_same = 1e9
+        n_same250 = n_same500 = n_same1k = 0
+        d_awb = 1e9
+        d_riv = 1e9
+        n_riv500 = n_riv1k = 0
+        for j in range(n_tot_br):
+            if i == j:
+                continue
+            lj, oj = b_lats[j], b_lons[j]
+            if abs(lj - li) > 0.09 and d_same < 10000 and d_awb < 10000 and d_riv < 10000:
+                continue
+            if abs(oj - oi) > 0.11 and d_same < 10000 and d_awb < 10000 and d_riv < 10000:
+                continue
+            d = haversine_m(li, oi, lj, oj)
+            if b_brands[j] == bi:
+                if d < d_same:
+                    d_same = d
+                if d <= 250.0:
+                    n_same250 += 1
+                if d <= 500.0:
+                    n_same500 += 1
+                if d <= 1000.0:
+                    n_same1k += 1
+            else:
+                if d < d_riv:
+                    d_riv = d
+                if d <= 500.0:
+                    n_riv500 += 1
+                if d <= 1000.0:
+                    n_riv1k += 1
+            if b_is_awb[j] and d < d_awb:
+                d_awb = d
+        inter_metrics.append({
+            "d_same": round(d_same) if d_same < 1e8 else None,
+            "n_same250": n_same250,
+            "n_same500": n_same500,
+            "n_same1k": n_same1k,
+            "d_awb": round(d_awb) if d_awb < 1e8 else None,
+            "d_riv": round(d_riv) if d_riv < 1e8 else None,
+            "n_riv500": n_riv500,
+            "n_riv1k": n_riv1k,
+        })
+
+    # Pre-extract overlay and grid arrays for fast ENRICHED branch context computation
+    transit_pts = [
+        (float(r["lat"]), float(r["lon"]), clean_str(r["name"]), clean_str(r["category"]))
+        for _, r in overlays_df[overlays_df["layer"] == "rapid_transit"].iterrows()
+    ]
+    pole_pts = [
+        (float(r["lat"]), float(r["lon"]))
+        for _, r in overlays_df[overlays_df["layer"] == "economic_pole"].iterrows()
+    ]
+    g_lats = grid_df["lat"].astype(float).tolist()
+    g_lons = grid_df["lon"].astype(float).tolist()
+    g_pops = grid_df["pop_cell_rgph24_recal"].astype(float).tolist()
+    g_blds = grid_df["n_osm_buildings_250m"].astype(int).tolist()
+    bam_re_refs = [
+        (
+            float(it["lat"]), float(it["lon"]),
+            clean_str(it["row"]["re_neighborhood_match"]),
+            clean_num(it["row"]["est_price_m2_mad"]),
+            clean_num(it["row"]["est_rent_m2_month_mad"], 1),
+            clean_num(it["row"]["est_comm_rent_m2_month_mad"], 1),
+            clean_str(it["row"]["wealth_tier"]),
+        )
+        for it in fixed_branch_rows
+        if it["row"] is not None and pd.notna(it["row"]["est_price_m2_mad"])
+    ]
 
     all_poly_features = list(communes_gj["features"]) + list(extra_features)
     geom_names = {ft["properties"]["commune_hcp"] for ft in all_poly_features}
@@ -301,63 +453,151 @@ def main() -> None:
     sz_comm_gj = write_json(OUT_DIR / "communes.geojson", communes_out)
     sz_comm_all = write_json(OUT_DIR / "communes_all.json", communes_all)
 
-    # 3. Build branches GeoJSON (1,356 features + cannibalisation + POI 500m + GPS fix + Grade A/B/C)
+    # 3. Build branches GeoJSON (BAM + ENRICHED + recomputed inter-branch metrics + context)
     branch_features = []
-    for item in fixed_branch_rows:
+    for pos, item in enumerate(fixed_branch_rows):
         idx = item["idx"]
         row = item["row"]
         brand = item["brand"]
         bname = item["bname"]
+        im = inter_metrics[pos]
+        if row is not None:
+            pop500 = clean_num(row["pop_500m_wp24"])
+            pop1k = clean_num(row["pop_1000m_wp24"])
+            bld500 = clean_num(row["n_osm_buildings_500m"])
+            n_gab500 = clean_num(row["n_gab_500m"])
+            n_wafa500 = clean_num(row["n_wafacash_500m"])
+            d_wafa = clean_num(row["d_nearest_wafacash_m"])
+            shops500 = clean_num(row["n_shops_fb_500m"])
+            off500 = clean_num(row["n_offices_500m"])
+            hlth500 = clean_num(row["n_health_edu_500m"])
+            hot500 = clean_num(row["n_hotels_500m"])
+            d_tr = clean_num(row["d_nearest_rapid_transit_m"])
+            tr_name = clean_str(row["nearest_transit_name"])
+            tr_mode = clean_str(row["nearest_transit_mode"])
+            d_pole = clean_num(row["d_nearest_economic_pole_m"])
+            n_poles1k = clean_num(row["n_economic_poles_1km"])
+            re_nb = clean_str(row["re_neighborhood_match"])
+            price_m2 = clean_num(row["est_price_m2_mad"])
+            rent_m2 = clean_num(row["est_rent_m2_month_mad"], 1)
+            crent_m2 = clean_num(row["est_comm_rent_m2_month_mad"], 1)
+            wealth = clean_str(row["wealth_tier"])
+            re_t = int(row["re_precision_tier"])
+            foot_m = clean_num(row["osrm_foot_dist_m"])
+            foot_min = clean_num(row["osrm_foot_time_min"], 1)
+            detour = clean_num(row["osrm_foot_detour_ratio"], 2)
+            car_m = clean_num(row["osrm_car_dist_m"])
+            car_min = clean_num(row["osrm_car_time_min"], 1)
+        else:
+            li, oi = item["lat"], item["lon"]
+            # Grid 250m population & buildings within 500m / 1km
+            p5 = p10 = 0.0
+            b5 = 0
+            for gl, go, gp, gb in zip(g_lats, g_lons, g_pops, g_blds):
+                if abs(gl - li) > 0.011 or abs(go - oi) > 0.013:
+                    continue
+                dg = haversine_m(li, oi, gl, go)
+                if dg <= 1000.0:
+                    p10 += gp
+                    if dg <= 500.0:
+                        p5 += gp
+                        b5 += gb
+            pop500 = round(p5)
+            pop1k = round(p10)
+            bld500 = b5
+            # Nearest rapid transit
+            best_tr = (1e9, None, None)
+            for tl, to, tn, tc in transit_pts:
+                dt = haversine_m(li, oi, tl, to)
+                if dt < best_tr[0]:
+                    best_tr = (dt, tn, tc)
+            d_tr = round(best_tr[0]) if best_tr[0] < 1e8 else None
+            tr_name = best_tr[1]
+            tr_mode = best_tr[2]
+            # Nearest economic pole & count within 1km
+            d_p_min = 1e9
+            np1k = 0
+            for pl, po in pole_pts:
+                if abs(pl - li) > 0.05 and d_p_min < 4000:
+                    continue
+                dp = haversine_m(li, oi, pl, po)
+                if dp < d_p_min:
+                    d_p_min = dp
+                if dp <= 1000.0:
+                    np1k += 1
+            d_pole = round(d_p_min) if d_p_min < 1e8 else None
+            n_poles1k = np1k
+            # Nearest BAM real-estate proxy within 2km
+            best_re = (2000.01, None)
+            for rl, ro, rnb, rp, rr, rc, rw in bam_re_refs:
+                if abs(rl - li) > 0.022 or abs(ro - oi) > 0.025:
+                    continue
+                dr = haversine_m(li, oi, rl, ro)
+                if dr < best_re[0]:
+                    best_re = (dr, (rnb, rp, rr, rc, rw))
+            if best_re[1] is not None:
+                re_nb, price_m2, rent_m2, crent_m2, wealth = best_re[1]
+                re_t = 2
+            else:
+                re_nb = price_m2 = rent_m2 = crent_m2 = wealth = None
+                re_t = 2
+            # Honest nulls for unmeasured POI/OSRM metrics on post-BAM additions
+            n_gab500 = n_wafa500 = d_wafa = shops500 = off500 = hlth500 = hot500 = None
+            foot_m = foot_min = detour = car_m = car_min = None
+
         props = {
             "id": idx + 1,
             "name": bname,
             "brand": brand,
             "awb": brand == "Attijariwafa bank",
-            "peer": clean_str(row["peer_group"]),
+            "peer": item["peer"],
             "fmt": item["fmt"],
-            "addr": clean_str(row["street_address_bam"]),
+            "addr": item["addr"],
             "comm": item["comm"],
-            "prov": clean_str(row["province"]),
-            "ring": clean_str(row["urban_ring"]),
+            "prov": item["prov"],
+            "ring": item["ring"],
             "lat": item["lat"],
             "lon": item["lon"],
             "gps_t": item["gps_t"],
             "gps_fix": item["gps_fix"],
             "gps_grade": item["gps_grade"],
-            "re_t": int(row["re_precision_tier"]),
-            "pop500": clean_num(row["pop_500m_wp24"]),
-            "pop1k": clean_num(row["pop_1000m_wp24"]),
-            "bld500": clean_num(row["n_osm_buildings_500m"]),
-            "d_same": clean_num(row["d_nearest_same_brand_m"]),
-            "n_same250": clean_num(row["n_same_brand_250m"]),
-            "n_same500": clean_num(row["n_same_brand_500m"]),
-            "n_same1k": clean_num(row["n_same_brand_1000m"]),
-            "d_awb": clean_num(row["d_nearest_awb_m"]),
-            "d_riv": clean_num(row["d_nearest_rival_m"]),
-            "n_riv500": clean_num(row["n_rivals_500m"]),
-            "n_riv1k": clean_num(row["n_rivals_1000m"]),
-            "n_gab500": clean_num(row["n_gab_500m"]),
-            "n_wafa500": clean_num(row["n_wafacash_500m"]),
-            "d_wafa": clean_num(row["d_nearest_wafacash_m"]),
-            "shops500": clean_num(row["n_shops_fb_500m"]),
-            "off500": clean_num(row["n_offices_500m"]),
-            "hlth500": clean_num(row["n_health_edu_500m"]),
-            "hot500": clean_num(row["n_hotels_500m"]),
-            "d_tr": clean_num(row["d_nearest_rapid_transit_m"]),
-            "tr_name": clean_str(row["nearest_transit_name"]),
-            "tr_mode": clean_str(row["nearest_transit_mode"]),
-            "d_pole": clean_num(row["d_nearest_economic_pole_m"]),
-            "n_poles1k": clean_num(row["n_economic_poles_1km"]),
-            "re_nb": clean_str(row["re_neighborhood_match"]),
-            "price_m2": clean_num(row["est_price_m2_mad"]),
-            "rent_m2": clean_num(row["est_rent_m2_month_mad"], 1),
-            "crent_m2": clean_num(row["est_comm_rent_m2_month_mad"], 1),
-            "wealth": clean_str(row["wealth_tier"]),
-            "foot_m": clean_num(row["osrm_foot_dist_m"]),
-            "foot_min": clean_num(row["osrm_foot_time_min"], 1),
-            "detour": clean_num(row["osrm_foot_detour_ratio"], 2),
-            "car_m": clean_num(row["osrm_car_dist_m"]),
-            "car_min": clean_num(row["osrm_car_time_min"], 1),
+            "src_origin": item["src_origin"],
+            "src_label": item["src_label"],
+            "src_url": item["src_url"],
+            "re_t": re_t,
+            "pop500": pop500,
+            "pop1k": pop1k,
+            "bld500": bld500,
+            "d_same": im["d_same"],
+            "n_same250": im["n_same250"],
+            "n_same500": im["n_same500"],
+            "n_same1k": im["n_same1k"],
+            "d_awb": im["d_awb"],
+            "d_riv": im["d_riv"],
+            "n_riv500": im["n_riv500"],
+            "n_riv1k": im["n_riv1k"],
+            "n_gab500": n_gab500,
+            "n_wafa500": n_wafa500,
+            "d_wafa": d_wafa,
+            "shops500": shops500,
+            "off500": off500,
+            "hlth500": hlth500,
+            "hot500": hot500,
+            "d_tr": d_tr,
+            "tr_name": tr_name,
+            "tr_mode": tr_mode,
+            "d_pole": d_pole,
+            "n_poles1k": n_poles1k,
+            "re_nb": re_nb,
+            "price_m2": price_m2,
+            "rent_m2": rent_m2,
+            "crent_m2": crent_m2,
+            "wealth": wealth,
+            "foot_m": foot_m,
+            "foot_min": foot_min,
+            "detour": detour,
+            "car_m": car_m,
+            "car_min": car_min,
         }
         branch_features.append(
             {
@@ -448,17 +688,26 @@ def main() -> None:
     }
     sz_re = write_json(OUT_DIR / "realestate_2026.json", re_payload)
 
-    # 7. Build meta.json
-    brand_counts = branches_df["brand"].value_counts().to_dict()
-    ring_counts = branches_df["urban_ring"].value_counts().to_dict()
-    fmt_counts = branches_df["branch_format"].value_counts().to_dict()
+    # 7. Build meta.json from unified fixed_branch_rows (BAM + ENRICHED)
+    brand_counts: dict[str, int] = {}
+    ring_counts: dict[str, int] = {}
+    fmt_counts: dict[str, int] = {}
+    awb_total = 0
+    for it in fixed_branch_rows:
+        brand_counts[it["brand"]] = brand_counts.get(it["brand"], 0) + 1
+        ring_counts[it["ring"]] = ring_counts.get(it["ring"], 0) + 1
+        fmt_counts[it["fmt"]] = fmt_counts.get(it["fmt"], 0) + 1
+        if it["brand"] == "Attijariwafa bank":
+            awb_total += 1
+    brand_counts = dict(sorted(brand_counts.items(), key=lambda kv: -kv[1]))
+    fmt_counts = dict(sorted(fmt_counts.items(), key=lambda kv: -kv[1]))
     missing_geom = [r["id"] for r in communes_all if not r["has_geom"]]
 
     ring_summary = {}
     for ring_key in ["0_Core_Casablanca", "1_Inner_Suburbs", "2_Outer_Commuting_Belt"]:
-        sub_b = branches_df[branches_df["urban_ring"] == ring_key]
-        tot_b = int(len(sub_b))
-        awb_b = int((sub_b["brand"] == "Attijariwafa bank").sum())
+        sub_b = [it for it in fixed_branch_rows if it["ring"] == ring_key]
+        tot_b = len(sub_b)
+        awb_b = sum(1 for it in sub_b if it["brand"] == "Attijariwafa bank")
         ring_summary[ring_key] = {
             "branches": tot_b,
             "awb": awb_b,
@@ -466,11 +715,13 @@ def main() -> None:
         }
 
     meta = {
-        "dataset_version": "v1.1-enriched",
+        "dataset_version": "v1.2-enriched-cycle4",
         "totals": {
-            "branches": int(len(branches_df)),
-            "awb_branches": int((branches_df["brand"] == "Attijariwafa bank").sum()),
-            "rival_branches": int((branches_df["brand"] != "Attijariwafa bank").sum()),
+            "branches": int(len(fixed_branch_rows)),
+            "branches_bam_base": int(len(branches_df)),
+            "branches_added_post_bam": int(added_post_bam),
+            "awb_branches": int(awb_total),
+            "rival_branches": int(len(fixed_branch_rows) - awb_total),
             "communes_total": int(len(communes_all)),
             "communes_with_geom": int(len(joined_features)),
             "communes_missing_geom": missing_geom,

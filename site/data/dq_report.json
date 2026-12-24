@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:32:13Z",
+  "generated_at": "2026-12-24T16:19:58Z",
   "scorecard": {
     "communes_polygons": {
       "covered": 69,
@@ -12,14 +12,14 @@
       "pct": 100.0
     },
     "branches_gps_precision_t01": {
-      "covered": 1343,
-      "total": 1356,
-      "pct": 99.04
+      "covered": 1413,
+      "total": 1425,
+      "pct": 99.16
     },
     "branches_realestate_2026": {
-      "covered": 1344,
-      "total": 1356,
-      "pct": 99.12
+      "covered": 1413,
+      "total": 1425,
+      "pct": 99.16
     },
     "grid_250m_pop_coverage": {
       "covered": 5518873,
@@ -28,13 +28,15 @@
     },
     "branch_commune_reconciliation_mismatches": 0,
     "gps_spatial_outliers": 0,
-    "communes_unbanked": 29,
+    "enriched_duplicates": 0,
+    "communes_unbanked": 28,
     "overlays_total": 922
   },
   "enrichments_applied": {
     "osm_polygons_patched": 6,
     "rgph2014_patched": 39,
-    "branch_gps_patched": 45
+    "branch_gps_patched": 292,
+    "branches_added_post_bam": 69
   },
   "open_anomalies_count": 2
 }

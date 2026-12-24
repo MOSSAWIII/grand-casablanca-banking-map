@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Grand Casablanca — Réseau bancaire &amp; dynamiques urbaines (2014–2024)</title>
-  <meta name="description" content="Cartographie analytique interactive du réseau bancaire (1 356 agences dont 239 Attijariwafa bank) et des dynamiques urbaines du Grand Casablanca et de ses périphéries.">
+  <meta name="description" content="Cartographie analytique interactive du réseau bancaire (1 425 agences dont 270 Attijariwafa bank) et des dynamiques urbaines du Grand Casablanca et de ses périphéries.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tiles.openfreemap.org; connect-src 'self' https://tiles.openfreemap.org; font-src 'self' data: https://tiles.openfreemap.org;">
   <link rel="stylesheet" href="./vendor/maplibre-gl.css">
   <link rel="stylesheet" href="./css/style.css">
@@ -132,9 +132,9 @@
           <div class="filter-group">
             <label for="filter-brand" class="field-label">Enseigne bancaire</label>
             <select id="filter-brand" class="select-input">
-              <option value="ALL">Toutes les banques (1 356)</option>
-              <option value="AWB_ONLY">Attijariwafa bank uniquement (239)</option>
-              <option value="RIVALS_ONLY">Concurrents uniquement (1 117)</option>
+              <option value="ALL">Toutes les banques (1 425)</option>
+              <option value="AWB_ONLY">Attijariwafa bank uniquement (270)</option>
+              <option value="RIVALS_ONLY">Concurrents uniquement (1 155)</option>
             </select>
           </div>
 
@@ -266,12 +266,12 @@
           </button>
         </div>
         <div class="about-body">
-          <p>Cette cartographie analytique met face à face l'implantation réelle des <strong>1 356 agences bancaires</strong> du bassin casablancais (dont <strong>239 pour Attijariwafa bank</strong>) et la réalité mesurée du territoire sur six provinces : <strong>Casablanca</strong> (16 arrondissements), <strong>Mohammadia</strong>, <strong>Nouaceur</strong>, <strong>Médiouna</strong>, <strong>Berrechid</strong> et <strong>Benslimane</strong> — soit <strong>5,67 millions d'habitants</strong> et <strong>208 932 entreprises</strong> recensées.</p>
+          <p>Cette cartographie analytique met face à face l'implantation réelle des <strong id="about-total-branches">1 425 agences bancaires</strong> du bassin casablancais (dont <strong id="about-awb-branches">270 pour Attijariwafa bank</strong>) et la réalité mesurée du territoire sur six provinces : <strong>Casablanca</strong> (16 arrondissements), <strong>Mohammadia</strong>, <strong>Nouaceur</strong>, <strong>Médiouna</strong>, <strong>Berrechid</strong> et <strong>Benslimane</strong> — soit <strong>5,67 millions d'habitants</strong> et <strong>208 932 entreprises</strong> recensées.</p>
           <h3>Lecture en trois couronnes</h3>
           <ul>
-            <li><strong>Cœur historique (1 107 agences) :</strong> très dense, cher et en dépeuplement (Anfa, Sidi Belyout, Mers-Sultan, Maârif).</li>
-            <li><strong>Première couronne (145 agences) :</strong> forte expansion résidentielle et industrielle (Dar Bouazza, Bouskoura, Mohammadia, Tit Mellil, Lahraouyine).</li>
-            <li><strong>Grande couronne navetteuse (104 agences) :</strong> plus fortes croissances démographiques de la région (Had Soualem, Deroua, Berrechid, Bouznika).</li>
+            <li><strong>Cœur historique (<span id="about-ring-core">1 168 agences</span>) :</strong> très dense, cher et en dépeuplement (Anfa, Sidi Belyout, Mers-Sultan, Maârif).</li>
+            <li><strong>Première couronne (<span id="about-ring-inner">153 agences</span>) :</strong> forte expansion résidentielle et industrielle (Dar Bouazza, Bouskoura, Mohammadia, Tit Mellil, Lahraouyine).</li>
+            <li><strong>Grande couronne navetteuse (<span id="about-ring-outer">104 agences</span>) :</strong> plus fortes croissances démographiques de la région (Had Soualem, Deroua, Berrechid, Bouznika).</li>
           </ul>
           <h3>Cinq dimensions croisées</h3>
           <ul>
@@ -283,7 +283,7 @@
           </ul>
           <h3>Qualité &amp; Complétude (Scorecard automatisé CI/CD)</h3>
           <div id="dq-scorecard-grid" class="metric-grid"></div>
-          <p class="about-note">Les données brutes restent immuables ; les 6 polygones OSM manquants, les 38 populations officielles HCP RGPH 2014 et la correction GPS d'El Gara sont tracés dans <code>data_enrichment/</code> et contrôlés à chaque déploiement par <code>scripts/dq_audit.py</code>.</p>
+          <p id="about-enrichment-note" class="about-note">Les données brutes restent immuables ; 6 polygones OSM manquants, 39 populations officielles HCP RGPH 2014, 292 corrections GPS et 69 agences vérifiées post-BAM sont tracés dans <code>data_enrichment/</code> et contrôlés à chaque déploiement par <code>scripts/dq_audit.py</code>.</p>
         </div>
       </div>
     </div>

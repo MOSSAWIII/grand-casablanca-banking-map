@@ -23,6 +23,12 @@ META = json.loads((SITE_DIR / "data" / "meta.json").read_text(encoding="utf-8"))
 COMMUNES_ALL = json.loads((SITE_DIR / "data" / "communes_all.json").read_text(encoding="utf-8"))
 BRANCHES_GEO = json.loads((SITE_DIR / "data" / "branches.geojson").read_text(encoding="utf-8"))
 
+TOT_BR = f"{META['totals']['branches']:,}".replace(",", " ")
+AWB_BR = f"{META['totals']['awb_branches']:,}".replace(",", " ")
+RIV_BR = f"{META['totals']['rival_branches']:,}".replace(",", " ")
+AWB_PCT = f"{(META['totals']['awb_branches'] / META['totals']['branches'] * 100):.1f}".replace(".", ",")
+PME_BR = f"{META['formats']['Centre_Affaires_PME']:,}".replace(",", " ")
+
 PORT = 8769
 BASE_URL = f"http://127.0.0.1:{PORT}/"
 
@@ -147,9 +153,9 @@ def run_suite() -> int:
             def norm(s: str | None) -> str:
                 return (s or "").replace("\u202f", " ").replace("\u00a0", " ").strip()
 
-            test("T006", "Initial KPI strip shows 1 356 / 239 (17,6 %) / 5,67 M", lambda: _assert(
-                norm(page.locator("#kpi-branches").text_content()) == "1 356"
-                and "239" in norm(page.locator("#kpi-awb").text_content())
+            test("T006", f"Initial KPI strip shows {TOT_BR} / {AWB_BR} ({AWB_PCT} %) / 5,67 M", lambda: _assert(
+                norm(page.locator("#kpi-branches").text_content()) == TOT_BR
+                and AWB_BR in norm(page.locator("#kpi-awb").text_content())
                 and "5,67 M" in norm(page.locator("#kpi-pop").text_content()),
                 f"KPIs: {page.locator('#kpi-strip').inner_text()}"
             ))
@@ -193,9 +199,9 @@ def run_suite() -> int:
                 set_view("coverage", "awb_share"),
                 _assert("% des agences" in norm(page.locator("#legend-unit").text_content()), "awb_share legend wrong")
             ))
-            test("T016", "Growth: cagr shows hatched Données indisponibles swatch", lambda: (
+            test("T016", "Growth: cagr covers 69/69 communes (no missing hatch)", lambda: (
                 set_view("growth", "cagr"),
-                _assert(page.locator("#legend-body .legend-swatch.hatch").count() == 1 and "indisponibles" in page.locator("#legend-body").inner_text(), "CAGR hatch missing")
+                _assert(page.locator("#legend-body .legend-swatch.hatch").count() == 0 and "69/69" in page.locator("#legend-note").inner_text(), "CAGR 69/69 note missing")
             ))
             test("T017", "Growth: biz_per_1k hides No data hatch", lambda: (
                 set_view("growth", "biz_per_1k"),
@@ -220,14 +226,14 @@ def run_suite() -> int:
             ))
             test("T022", "Branches: awb_vs_rivals categorical legend & overlay disabled", lambda: (
                 set_view("branches", "awb_vs_rivals"),
-                _assert("Attijariwafa bank (239)" in page.locator("#legend-body").inner_text() and page.locator("#toggle-branches-overlay").is_disabled(), "branches view state wrong")
+                _assert(f"Attijariwafa bank ({AWB_BR})" in page.locator("#legend-body").inner_text() and page.locator("#toggle-branches-overlay").is_disabled(), "branches view state wrong")
             ))
             test("T023", "Branches: 2026 wealth tier categorical legend", lambda: (
                 set_view("branches", "wealth"),
                 _assert("Premium" in page.locator("#legend-body").inner_text() and "Non référencé" in page.locator("#legend-body").inner_text(), "wealth legend wrong")
             ))
             test("T024", "Round-trip Coverage -> Grid -> Coverage", lambda: (set_view("coverage"), set_view("grid"), set_view("coverage"), _assert(not page.locator("#toggle-branches-overlay").is_disabled(), "overlay stayed disabled")))
-            test("T025", "Round-trip Growth -> Branches -> Growth", lambda: (set_view("growth"), set_view("branches"), set_view("growth"), _assert(page.locator("#legend-body .legend-swatch.hatch").count() == 1, "hatch not restored")))
+            test("T025", "Round-trip Growth -> Branches -> Growth", lambda: (set_view("growth"), set_view("branches"), set_view("growth"), _assert("69/69" in page.locator("#legend-note").inner_text(), "CAGR note not restored")))
             test("T026", "Round-trip Grid -> Growth -> Branches", lambda: (set_view("grid"), set_view("growth"), set_view("branches"), _assert(page.locator(".desktop-views .view-btn.active").get_attribute("data-view") == "branches", "active view mismatch")))
             test("T027", "Zero errors after rapid view switching", lambda: _assert(len(page_errors) == 0 and len(console_errors) == 0, f"errors: {page_errors} {console_errors}"))
 
@@ -265,13 +271,13 @@ def run_suite() -> int:
             # FAMILY C: All 23 Bank Brands + Special Filters (T035 - T059)
             # =========================================================================
             page.locator("#reset-filters-btn").click()
-            test("T035", "Brand filter: AWB_ONLY -> 239 (100,0 %)", lambda: (
+            test("T035", f"Brand filter: AWB_ONLY -> {AWB_BR} (100,0 %)", lambda: (
                 page.locator("#filter-brand").select_option("AWB_ONLY"),
-                _assert(norm(page.locator("#kpi-branches").text_content()) == "239" and "100,0 %" in norm(page.locator("#kpi-strip").inner_text()), f"got {page.locator('#kpi-strip').inner_text()}")
+                _assert(norm(page.locator("#kpi-branches").text_content()) == AWB_BR and "100,0 %" in norm(page.locator("#kpi-strip").inner_text()), f"got {page.locator('#kpi-strip').inner_text()}")
             ))
-            test("T036", "Brand filter: RIVALS_ONLY -> 1 117 (0,0 %)", lambda: (
+            test("T036", f"Brand filter: RIVALS_ONLY -> {RIV_BR} (0,0 %)", lambda: (
                 page.locator("#filter-brand").select_option("RIVALS_ONLY"),
-                _assert(norm(page.locator("#kpi-branches").text_content()) == "1 117" and "0,0 %" in norm(page.locator("#kpi-strip").inner_text()), f"got {page.locator('#kpi-strip').inner_text()}")
+                _assert(norm(page.locator("#kpi-branches").text_content()) == RIV_BR and "0,0 %" in norm(page.locator("#kpi-strip").inner_text()), f"got {page.locator('#kpi-strip').inner_text()}")
             ))
 
             for idx, binfo in enumerate(META["brands"]):
@@ -290,11 +296,12 @@ def run_suite() -> int:
             # =========================================================================
             # FAMILY D: Urban Rings x Branch Formats x Combos & Reset (T060 - T075)
             # =========================================================================
-            for tid, ring, exp in [
-                ("T060", "0_Core_Casablanca", "1 107"),
-                ("T061", "1_Inner_Suburbs", "145"),
-                ("T062", "2_Outer_Commuting_Belt", "104"),
+            for tid, ring in [
+                ("T060", "0_Core_Casablanca"),
+                ("T061", "1_Inner_Suburbs"),
+                ("T062", "2_Outer_Commuting_Belt"),
             ]:
+                exp = f"{META['ring_summary'][ring]['branches']:,}".replace(",", " ")
                 def _check_ring(r=ring, e=exp):
                     page.locator("#reset-filters-btn").click()
                     page.locator("#filter-ring").select_option(r)
@@ -332,7 +339,7 @@ def run_suite() -> int:
             ))
             test("T075", "Reset button restores all defaults", lambda: (
                 page.locator("#reset-filters-btn").click(),
-                _assert(norm(page.locator("#kpi-branches").text_content()) == "1 356" and page.locator("#filter-brand").input_value() == "ALL", "reset failed")
+                _assert(norm(page.locator("#kpi-branches").text_content()) == TOT_BR and page.locator("#filter-brand").input_value() == "ALL", "reset failed")
             ))
 
             # =========================================================================
@@ -418,13 +425,14 @@ def run_suite() -> int:
                 for bad in ["NaN", "undefined", "null"]:
                     _assert(bad not in txt, f"Found raw '{bad}' in inspector: {txt[:200]}")
 
+            sb_cnt = str(next(c["branches"] for c in COMMUNES_ALL if c["id"] == "Sidi Belyout"))
             commune_checks = [
-                ("T096", "Sidi Belyout", "168"),
+                ("T096", "Sidi Belyout", sb_cnt),
                 ("T097", "Anfa", "-3,5 %"),
                 ("T098", "Bouskoura", "Bouskoura"),
                 ("T099", "Almajjatia Oulad Taleb", "Non bancarisée"),
-                ("T100", "Ben Maachou", "Données indisponibles"),
-                ("T101", "Charrate", "Sans polygone OSM"),
+                ("T100", "Ben Maachou", "Non bancarisée"),
+                ("T101", "Charrate", "BENSLIMANE"),
                 ("T102", "Mohammadia", "MOHAMMADIA"),
                 ("T103", "Berrechid", "BERRECHID"),
             ]
@@ -484,9 +492,9 @@ def run_suite() -> int:
                 page.locator("#open-table-btn").click(),
                 _assert(page.locator("#communes-table-body tr").count() == 69, f"got {page.locator('#communes-table-body tr').count()} rows")
             ))
-            test("T122", "Table shows exactly 6 'No polygon' badges", lambda: _assert(page.locator("#communes-table-body .pill-nopoly").count() == 6, "expected 6 No polygon badges"))
-            test("T123", "Table shows exactly 28 'Unbanked' pills", lambda: _assert(page.locator("#communes-table-body .pill-unbanked").count() == 28, "expected 28 Unbanked pills"))
-            test("T124", "Table shows exactly 38 'No data' CAGR cells", lambda: _assert(page.locator("#communes-table-body .no-data").count() == 38, "expected 38 No data CAGR cells"))
+            test("T122", "Table shows 0 'No polygon' badges (69/69 enriched)", lambda: _assert(page.locator("#communes-table-body .pill-nopoly").count() == 0, "expected 0 No polygon badges"))
+            test("T123", "Table shows exact 'Unbanked' pill count", lambda: _assert(page.locator("#communes-table-body .pill-unbanked").count() == META["totals"]["communes_unbanked"], f"expected {META['totals']['communes_unbanked']} Unbanked pills"))
+            test("T124", "Table shows 0 missing CAGR cells (69/69 enriched)", lambda: _assert(page.locator("#communes-table-body .no-data").count() == 0, "expected 0 No data CAGR cells"))
 
             for idx, col in enumerate(["id", "province", "pop24", "cagr", "biz24", "branches", "br_per_100k", "awb_share"]):
                 tid = f"T{125 + idx:03d}"
@@ -535,10 +543,10 @@ def run_suite() -> int:
             deep_links = [
                 ("T141", "#view=growth&sub=cagr", lambda: page.locator(".desktop-views .view-btn.active").get_attribute("data-view") == "growth"),
                 ("T142", "#view=grid&sub=pop&ring=1_Inner_Suburbs", lambda: page.locator("#filter-ring").input_value() == "1_Inner_Suburbs"),
-                ("T143", "#view=branches&sub=wealth&brand=AWB_ONLY", lambda: norm(page.locator("#kpi-branches").text_content()) == "239"),
+                ("T143", "#view=branches&sub=wealth&brand=AWB_ONLY", lambda: norm(page.locator("#kpi-branches").text_content()) == AWB_BR),
                 ("T144", "#view=coverage&sub=biz_per_br&tr=1&po=1", lambda: page.locator("#toggle-transit").is_checked() and page.locator("#toggle-poles").is_checked()),
                 ("T145", "#view=coverage&br=0", lambda: not page.locator("#toggle-branches-overlay").is_checked()),
-                ("T146", "#view=branches&format=Centre_Affaires_PME", lambda: norm(page.locator("#kpi-branches").text_content()) == "8"),
+                ("T146", "#view=branches&format=Centre_Affaires_PME", lambda: norm(page.locator("#kpi-branches").text_content()) == PME_BR),
                 ("T147", "#view=coverage&z=13.50/33.5900/-7.6150", lambda: "z=13.5" in page.url or "view=coverage" in page.url),
                 ("T148", "#view=invalid_xyz&z=notanumber", lambda: page.locator(".desktop-views .view-btn.active").get_attribute("data-view") == "coverage"),
             ]
@@ -664,14 +672,14 @@ def run_suite() -> int:
             test("T179", "Table modal fits inside 390x844 mobile viewport", lambda: (
                 page.locator("#open-table-btn").click(),
                 page.wait_for_timeout(100),
-                _assert((page.locator(".modal-card").bounding_box() or {}).get("width", 999) <= 390, "table modal overflows 390px"),
+                _assert((page.locator("#table-modal .modal-card").bounding_box() or {}).get("width", 999) <= 390, "table modal overflows 390px"),
                 page.locator("#close-table-btn").click()
             ))
             test("T180", "Table modal fits inside 360x640 small mobile viewport", lambda: (
                 page.set_viewport_size({"width": 360, "height": 640}),
                 page.locator("#open-table-btn").click(),
                 page.wait_for_timeout(100),
-                _assert((page.locator(".modal-card").bounding_box() or {}).get("width", 999) <= 360, "table modal overflows 360px"),
+                _assert((page.locator("#table-modal .modal-card").bounding_box() or {}).get("width", 999) <= 360, "table modal overflows 360px"),
                 page.locator("#close-table-btn").click()
             ))
 
@@ -692,9 +700,9 @@ def run_suite() -> int:
                 page.locator("#legend-body").inner_text().strip() != "",
                 "legend empty"
             ))
-            test("T184", "Caveat banner visible with 63/69 polygon note", lambda: _assert(
-                "63 / 69" in page.locator("#missing-geom-banner").inner_text(),
-                "caveat banner missing"
+            test("T184", "Quality banner visible with 69/69 polygon note", lambda: _assert(
+                "69 / 69" in page.locator("#missing-geom-banner").inner_text(),
+                "quality banner missing"
             ))
             test("T185", "Laptop 1280x720 Inspector does not overlap bottom-right controls", lambda: (
                 page.set_viewport_size({"width": 1280, "height": 720}),
@@ -778,7 +786,7 @@ def run_suite() -> int:
                 page.locator("#filter-brand").select_option("RIVALS_ONLY"),
                 page.locator("#filter-brand").select_option("CIH Bank"),
                 page.locator("#filter-brand").select_option("ALL"),
-                _assert(norm(page.locator("#kpi-branches").text_content()) == "1 356", "rapid filter desynced KPI")
+                _assert(norm(page.locator("#kpi-branches").text_content()) == TOT_BR, "rapid filter desynced KPI")
             ))
             test("T195", "MapLibre zoom-in button works", lambda: (
                 page.locator(".maplibregl-ctrl-zoom-in").click(),

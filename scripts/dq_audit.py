@@ -35,7 +35,12 @@ def haversine_km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
 
 
 def validate_enrichment_provenance() -> dict:
-    summary = {"osm_polygons_patched": 0, "rgph2014_patched": 0, "branch_gps_patched": 0}
+    summary = {
+        "osm_polygons_patched": 0,
+        "rgph2014_patched": 0,
+        "branch_gps_patched": 0,
+        "branches_added_post_bam": 0,
+    }
 
     osm_patch = ENRICH_DIR / "communes_osm_patch.geojson"
     if osm_patch.is_file():
@@ -59,6 +64,13 @@ def validate_enrichment_provenance() -> dict:
         for req in ("branch_name", "brand", "new_lat", "new_lon", "confidence_tier", "source_url", "retrieved_at", "reason"):
             assert req in df.columns and df[req].notna().all(), f"Missing provenance '{req}' in branch_fixes.csv"
         summary["branch_gps_patched"] = int(len(df))
+
+    br_new = ENRICH_DIR / "branches_new.csv"
+    if br_new.is_file():
+        df = pd.read_csv(br_new)
+        for req in ("branch_name", "brand", "branch_format", "commune_hcp", "lat", "lon", "confidence_tier", "source_name", "source_url", "retrieved_at"):
+            assert req in df.columns and df[req].notna().all(), f"Missing provenance '{req}' in branches_new.csv"
+        summary["branches_added_post_bam"] = int(len(df))
 
     return summary
 
@@ -123,7 +135,38 @@ def main() -> None:
         actual_counts[cm] = actual_counts.get(cm, 0) + 1
     mismatches = sum(1 for c in communes_all if c["branches"] != actual_counts.get(c["id"], 0))
 
-    # 4. Grid reconciliation
+    # 4. Duplicate guard for ENRICHED branches (0 exact name+commune dups, 0 <40m same-brand collisions)
+    import re
+    import unicodedata
+
+    def norm_dup(s: str) -> str:
+        t = unicodedata.normalize("NFKD", str(s or ""))
+        t = "".join(ch for ch in t if not unicodedata.combining(ch))
+        t = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", t.lower())
+        return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9]+", " ", t)).strip()
+
+    enriched_dups = []
+    feats = branches_gj["features"]
+    for i, f1 in enumerate(feats):
+        p1 = f1["properties"]
+        if p1.get("src_origin") != "ENRICHED":
+            continue
+        k1 = (p1["brand"], p1["comm"], norm_dup(p1["name"]))
+        for j, f2 in enumerate(feats):
+            if i == j:
+                continue
+            p2 = f2["properties"]
+            if p2["brand"] != p1["brand"]:
+                continue
+            if (p2["brand"], p2["comm"], norm_dup(p2["name"])) == k1:
+                enriched_dups.append((p1["brand"], p1["name"], p2["name"], "exact_name_comm"))
+                break
+            d_m = haversine_km(p1["lat"], p1["lon"], p2["lat"], p2["lon"]) * 1000.0
+            if d_m < 40.0:
+                enriched_dups.append((p1["brand"], p1["name"], p2["name"], f"dist_{d_m:.0f}m"))
+                break
+
+    # 5. Grid reconciliation
     grid_pop_sum = round(sum(grid["pop"]))
     rgph_pop_sum = sum(c["pop24"] for c in communes_all)
     grid_coverage_pct = round(grid_pop_sum / rgph_pop_sum * 100, 2)
@@ -143,6 +186,7 @@ def main() -> None:
             "grid_250m_pop_coverage": {"covered": grid_pop_sum, "total": rgph_pop_sum, "pct": grid_coverage_pct},
             "branch_commune_reconciliation_mismatches": mismatches,
             "gps_spatial_outliers": len(gps_outliers),
+            "enriched_duplicates": len(enriched_dups),
             "communes_unbanked": n_unbanked,
             "overlays_total": len(overlays_gj["features"]),
         },
@@ -156,16 +200,19 @@ def main() -> None:
     # Enforce ratchet thresholds
     assert n_geom >= thresholds["min_communes_with_geom"], f"Polygons {n_geom} < {thresholds['min_communes_with_geom']}"
     assert n_cagr >= thresholds["min_communes_with_cagr"], f"CAGR {n_cagr} < {thresholds['min_communes_with_cagr']}"
-    assert n_branches == thresholds["exact_branches_total"], f"Branches {n_branches} != {thresholds['exact_branches_total']}"
-    assert n_awb == thresholds["exact_awb_branches"], f"AWB {n_awb} != {thresholds['exact_awb_branches']}"
+    assert n_branches >= thresholds["min_branches_total"], f"Branches {n_branches} < {thresholds['min_branches_total']}"
+    assert n_awb >= thresholds["min_awb_branches"], f"AWB {n_awb} < {thresholds['min_awb_branches']}"
+    assert len(enriched_dups) <= thresholds["max_same_brand_exact_duplicates"], f"Enriched dups: {enriched_dups}"
     assert len(gps_outliers) <= thresholds["max_gps_outliers"], f"GPS outliers: {gps_outliers}"
     assert mismatches <= thresholds["max_branch_commune_mismatches"], f"Mismatches: {mismatches}"
     assert gps01_pct >= thresholds["min_gps_tier01_pct"], f"GPS T0+T1 {gps01_pct}% < threshold"
     assert re_pct >= thresholds["min_re_coverage_pct"], f"RE coverage {re_pct}% < threshold"
 
     print(
-        f"[DQ PASS] Polygons: {n_geom}/{n_comm} ({geom_pct}%) | CAGR 14-24: {n_cagr}/{n_comm} ({cagr_pct}%) | "
-        f"GPS T0+1: {gps01_pct}% | RE 2026: {re_pct}% | GPS Outliers: {len(gps_outliers)} | Mismatches: {mismatches}"
+        f"[DQ PASS] Branches: {n_branches} (AWB {n_awb}, +{provenance['branches_added_post_bam']} post-BAM) | "
+        f"Polygons: {n_geom}/{n_comm} ({geom_pct}%) | CAGR 14-24: {n_cagr}/{n_comm} ({cagr_pct}%) | "
+        f"GPS T0+1: {gps01_pct}% | RE 2026: {re_pct}% | Outliers: {len(gps_outliers)} | "
+        f"Dups: {len(enriched_dups)} | Mismatches: {mismatches}"
     )
 
 

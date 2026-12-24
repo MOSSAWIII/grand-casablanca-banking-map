@@ -108,16 +108,6 @@ export function renderCommuneInspector(c, { onFilterCommune }) {
   if (btn && onFilterCommune) {
     btn.addEventListener('click', () => onFilterCommune(c));
   }
-  const gpsBtn = document.getElementById('copy-gps-btn');
-  if (gpsBtn) {
-    gpsBtn.addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText(`${b.lat.toFixed(5)}, ${b.lon.toFixed(5)}`);
-        gpsBtn.textContent = 'Copié !';
-        setTimeout(() => { gpsBtn.textContent = 'Copier'; }, 1400);
-      } catch {}
-    });
-  }
   openInspectorPanel();
 }
 
@@ -149,7 +139,8 @@ export function renderBranchInspector(b, reMedians) {
       <h3>Implantation, Wafacash &amp; Accessibilité</h3>
       <div class="kv-list">
         ${kvRow('Format agence', FORMAT_LABELS[b.fmt] || b.fmt)}
-        ${kvRow('Adresse (BAM)', b.addr)}
+        ${kvRow(b.src_origin === 'ENRICHED' ? 'Adresse (Source officielle)' : 'Adresse (BAM)', b.addr)}
+        ${b.src_origin === 'ENRICHED' ? kvRow('Origine donnée', `Ajout vérifié post-BAM (${b.src_label || 'Source officielle'})`) : ''}
         ${kvRow('Points Wafacash (500 m)', isMissing(b.n_wafa500) ? null : `${fmtInt(b.n_wafa500)} (plus proche : ${fmtDist(b.d_wafa) ?? 'Indisp.'})`)}
         ${kvRow('GAB / guichets (500 m)', fmtInt(b.n_gab500))}
         ${kvRow('Bâtiments OSM (500 m)', fmtInt(b.bld500))}
@@ -176,7 +167,7 @@ export function renderBranchInspector(b, reMedians) {
         ${kvRow('Segment immobilier', WEALTH_LABELS[b.wealth] || b.wealth)}
         ${kvRow('Prix résidentiel (pouvoir d’achat)', isMissing(b.price_m2) ? null : `${fmtInt(b.price_m2)} MAD/m²`)}
         ${kvRow('Loyer résidentiel mensuel', isMissing(b.rent_m2) ? null : `${fmtDec(b.rent_m2)} MAD/m²`)}
-        ${kvRow('Grade GPS', b.gps_grade === 'A' ? 'Grade A — Corroboré OSM / DQ' : b.gps_grade === 'B' ? 'Grade B — Rue vérifiée' : 'Grade C — Approximatif (Tier 2)')}
+        ${kvRow('Grade GPS', b.gps_grade === 'A' ? (b.src_origin === 'ENRICHED' ? 'Grade A — Source officielle / Corroboré' : 'Grade A — Corroboré OSM / DQ') : b.gps_grade === 'B' ? 'Grade B — Rue vérifiée' : 'Grade C — Approximatif (Tier 2)')}
         <div class="kv-row">
           <span class="kv-k">Coordonnées (WGS84)</span>
           <span class="kv-v">
@@ -248,15 +239,5 @@ export function renderGridInspector(cell) {
     </div>
   `;
 
-  const gpsBtn = document.getElementById('copy-gps-btn');
-  if (gpsBtn) {
-    gpsBtn.addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText(`${b.lat.toFixed(5)}, ${b.lon.toFixed(5)}`);
-        gpsBtn.textContent = 'Copié !';
-        setTimeout(() => { gpsBtn.textContent = 'Copier'; }, 1400);
-      } catch {}
-    });
-  }
   openInspectorPanel();
 }
