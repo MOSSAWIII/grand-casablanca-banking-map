@@ -59,7 +59,7 @@ export class CasablancaMap {
       zoom: DEFAULT_VIEW.zoom,
       minZoom: 8.5,
       maxZoom: 17.5,
-      attributionControl: true,
+      attributionControl: false,
       style: {
         version: 8,
         sources: {
