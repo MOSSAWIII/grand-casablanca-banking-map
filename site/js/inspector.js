@@ -185,6 +185,10 @@ export function renderBranchInspector(b, reMedians) {
           </span>
         </div>
       </div>
+      <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">
+        <a class="secondary-btn" style="flex:1;text-align:center;text-decoration:none;display:inline-flex;align-items:center;justify-content:center" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${b.lat},${b.lon}`)}" target="_blank" rel="noopener noreferrer">Ouvrir dans Google Maps ↗</a>
+        <a class="secondary-btn" style="flex:1;text-align:center;text-decoration:none;display:inline-flex;align-items:center;justify-content:center" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${b.brand} ${b.name} ${b.comm} Maroc`)}" target="_blank" rel="noopener noreferrer">Chercher l'agence ↗</a>
+      </div>
     </div>
 
     <div class="detail-block">
@@ -237,6 +241,9 @@ export function renderGridInspector(cell) {
         ${kvRow('Transport lourd le plus proche', fmtDist(cell.dtr))}
         ${kvRow('Indice de sous-bancarisation', fmtInt(Math.round(cell.underserved)))}
         ${kvRow('Indice zone blanche AWB', fmtInt(Math.round(cell.awb_gap)))}
+      </div>
+      <div style="margin-top:10px">
+        <a class="secondary-btn" style="width:100%;text-align:center;text-decoration:none;display:inline-flex;align-items:center;justify-content:center" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${cell.lat},${cell.lon}`)}" target="_blank" rel="noopener noreferrer">Ouvrir ce carreau dans Google Maps ↗</a>
       </div>
     </div>
   `;
