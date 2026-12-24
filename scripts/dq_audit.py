@@ -72,6 +72,34 @@ def validate_enrichment_provenance() -> dict:
             assert req in df.columns and df[req].notna().all(), f"Missing provenance '{req}' in branches_new.csv"
         summary["branches_added_post_bam"] = int(len(df))
 
+    ov_clean = ENRICH_DIR / "overlays_clean.csv"
+    if ov_clean.is_file():
+        df = pd.read_csv(ov_clean)
+        for req in ("layer", "category", "name", "lat", "lon", "source_name", "confidence_tier", "retrieved_at"):
+            assert req in df.columns and df[req].notna().all(), f"Missing provenance '{req}' in overlays_clean.csv"
+        summary["overlays_cleaned"] = int(len(df))
+
+    grid_patch = ENRICH_DIR / "grid_missing_communes_250m.csv"
+    if grid_patch.is_file():
+        df = pd.read_csv(grid_patch)
+        for req in ("commune_hcp", "province", "urban_ring", "lat", "lon", "pop_cell_rgph24_recal", "n_osm_buildings_250m", "source_name", "retrieved_at"):
+            assert req in df.columns and df[req].notna().all(), f"Missing provenance '{req}' in grid_missing_communes_250m.csv"
+        summary["grid_cells_added"] = int(len(df))
+
+    gw = ENRICH_DIR / "osm_gab_wafacash.csv"
+    if gw.is_file():
+        df = pd.read_csv(gw)
+        for req in ("poi_type", "lat", "lon", "osm_id", "retrieved_at"):
+            assert req in df.columns and df[req].notna().all(), f"Missing provenance '{req}' in osm_gab_wafacash.csv"
+        summary["osm_gab_wafacash_pois"] = int(len(df))
+
+    osrm = ENRICH_DIR / "osrm_awb_pairs.csv"
+    if osrm.is_file():
+        df = pd.read_csv(osrm)
+        for req in ("branch_name", "nearest_awb_name", "source_url", "retrieved_at"):
+            assert req in df.columns and df[req].notna().all(), f"Missing provenance '{req}' in osrm_awb_pairs.csv"
+        summary["osrm_awb_pairs_computed"] = int(len(df))
+
     return summary
 
 
@@ -167,10 +195,19 @@ def main() -> None:
                 enriched_dups.append((p1["brand"], p1["name"], p2["name"], f"same_fmt_dist_{d_m:.0f}m"))
                 break
 
-    # 5. Grid reconciliation
+    # 5. Grid, Overlay & OSRM completeness reconciliation
     grid_pop_sum = round(sum(grid["pop"]))
     rgph_pop_sum = sum(c["pop24"] for c in communes_all)
     grid_coverage_pct = round(grid_pop_sum / rgph_pop_sum * 100, 2)
+    grid_comm_count = len(grid["communes"])
+
+    overlays_total = len(overlays_gj["features"])
+    overlays_unnamed = sum(1 for ft in overlays_gj["features"] if not ft["properties"].get("name"))
+
+    osrm_awb_foot = sum(1 for f in feats if f["properties"]["awb"] and f["properties"].get("foot_min") is not None)
+    osrm_awb_car = sum(1 for f in feats if f["properties"]["awb"] and f["properties"].get("car_min") is not None)
+    osrm_foot_pct = round(osrm_awb_foot / n_awb * 100, 1)
+    osrm_car_pct = round(osrm_awb_car / n_awb * 100, 1)
 
     gps01_pct = round(n_gps01 / n_branches * 100, 2)
     re_pct = round(n_re_ok / n_branches * 100, 2)
@@ -185,11 +222,15 @@ def main() -> None:
             "branches_gps_precision_t01": {"covered": n_gps01, "total": n_branches, "pct": gps01_pct},
             "branches_realestate_2026": {"covered": n_re_ok, "total": n_branches, "pct": re_pct},
             "grid_250m_pop_coverage": {"covered": grid_pop_sum, "total": rgph_pop_sum, "pct": grid_coverage_pct},
+            "grid_communes_covered": {"covered": grid_comm_count, "total": n_comm, "pct": round(grid_comm_count / n_comm * 100, 1)},
+            "osrm_awb_foot_coverage": {"covered": osrm_awb_foot, "total": n_awb, "pct": osrm_foot_pct},
+            "osrm_awb_car_coverage": {"covered": osrm_awb_car, "total": n_awb, "pct": osrm_car_pct},
             "branch_commune_reconciliation_mismatches": mismatches,
             "gps_spatial_outliers": len(gps_outliers),
             "enriched_duplicates": len(enriched_dups),
             "communes_unbanked": n_unbanked,
-            "overlays_total": len(overlays_gj["features"]),
+            "overlays_total": overlays_total,
+            "overlays_unnamed": overlays_unnamed,
         },
         "enrichments_applied": provenance,
         "open_anomalies_count": len(anomalies),
@@ -208,12 +249,22 @@ def main() -> None:
     assert mismatches <= thresholds["max_branch_commune_mismatches"], f"Mismatches: {mismatches}"
     assert gps01_pct >= thresholds["min_gps_tier01_pct"], f"GPS T0+T1 {gps01_pct}% < threshold"
     assert re_pct >= thresholds["min_re_coverage_pct"], f"RE coverage {re_pct}% < threshold"
+    if "min_grid_communes" in thresholds:
+        assert grid_comm_count >= thresholds["min_grid_communes"], f"Grid communes {grid_comm_count} < {thresholds['min_grid_communes']}"
+    if "min_grid_pop_coverage_pct" in thresholds:
+        assert grid_coverage_pct >= thresholds["min_grid_pop_coverage_pct"], f"Grid pop coverage {grid_coverage_pct}% < threshold"
+    if "max_unnamed_overlays" in thresholds:
+        assert overlays_unnamed <= thresholds["max_unnamed_overlays"], f"Unnamed overlays {overlays_unnamed} > {thresholds['max_unnamed_overlays']}"
+    if "min_osrm_awb_foot_pct" in thresholds:
+        assert osrm_foot_pct >= thresholds["min_osrm_awb_foot_pct"], f"OSRM foot {osrm_foot_pct}% < threshold"
+    if "min_osrm_awb_car_pct" in thresholds:
+        assert osrm_car_pct >= thresholds["min_osrm_awb_car_pct"], f"OSRM car {osrm_car_pct}% < threshold"
 
     print(
-        f"[DQ PASS] Branches: {n_branches} (AWB {n_awb}, +{provenance['branches_added_post_bam']} post-BAM) | "
-        f"Polygons: {n_geom}/{n_comm} ({geom_pct}%) | CAGR 14-24: {n_cagr}/{n_comm} ({cagr_pct}%) | "
-        f"GPS T0+1: {gps01_pct}% | RE 2026: {re_pct}% | Outliers: {len(gps_outliers)} | "
-        f"Dups: {len(enriched_dups)} | Mismatches: {mismatches}"
+        f"[DQ PASS] Branches: {n_branches} (AWB {n_awb}, +{provenance['branches_added_post_bam']}) | "
+        f"Grid: {grid_comm_count}/{n_comm} ({grid_coverage_pct}% pop) | Overlays: {overlays_total} ({overlays_unnamed} unnamed) | "
+        f"OSRM AWB: foot {osrm_foot_pct}% / car {osrm_car_pct}% | GPS T0+1: {gps01_pct}% | RE: {re_pct}% | "
+        f"Outliers: {len(gps_outliers)} | Dups: {len(enriched_dups)} | Mismatches: {mismatches}"
     )
 
 

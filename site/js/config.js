@@ -164,7 +164,7 @@ export const VIEW_CONFIG = {
       },
       {
         id: 'pop',
-        label: 'Population recalée RGPH 2024 (12 080 carreaux)',
+        label: 'Population recalée RGPH 2024 (69/69 communes)',
         unit: 'hab. / carreau 250 m',
         stops: [
           [20, '#fefce8'],
@@ -175,7 +175,7 @@ export const VIEW_CONFIG = {
           [4500, '#451a03'],
         ],
         labels: ['20', '150', '500', '1,2k', '4,5k+'],
-        note: '12 080 carreaux habités (~250 m) recalés commune par commune sur le RGPH 2024.',
+        note: 'Carreaux habités (~250 m) couvrant 69/69 communes recalés sur le RGPH 2024.',
       },
       {
         id: 'awb_gap',

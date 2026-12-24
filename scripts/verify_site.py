@@ -74,9 +74,13 @@ def verify_data_contracts() -> None:
     assert len(communes_all) == 69, f"Expected 69 total communes, got {len(communes_all)}"
     assert n_branches == meta["totals"]["branches"] and n_branches >= 1356, f"Branch count mismatch: {n_branches} vs {meta['totals']['branches']}"
     assert awb_count == meta["totals"]["awb_branches"] and awb_count >= 239, f"AWB count mismatch: {awb_count} vs {meta['totals']['awb_branches']}"
-    assert grid["n"] == 12080 and len(grid["pop"]) == 12080, "Expected 12,080 grid cells"
+    assert grid["n"] == meta["totals"]["grid_cells"] and grid["n"] >= 12080 and len(grid["pop"]) == grid["n"], f"Grid mismatch: {grid['n']} vs {meta['totals']['grid_cells']}"
+    assert len(grid["communes"]) == 69, f"Expected 69 communes in grid, got {len(grid['communes'])}"
     assert "shops" not in grid, "Constant-zero n_osm_shops_500m should not be emitted"
-    assert len(overlays_gj["features"]) == 922, f"Expected 922 overlays, got {len(overlays_gj['features'])}"
+    expected_ov = meta["totals"]["transit_nodes"] + meta["totals"]["economic_poles"]
+    assert len(overlays_gj["features"]) == expected_ov, f"Expected {expected_ov} overlays, got {len(overlays_gj['features'])}"
+    unnamed_ov = sum(1 for ft in overlays_gj["features"] if not ft["properties"].get("name"))
+    assert unnamed_ov == 0, f"Expected 0 unnamed overlays after P1 cleanup, got {unnamed_ov}"
     assert len(re_data["neighborhoods"]) == 39, "Expected 39 real estate neighborhoods"
 
     # Honest cartography & enriched completeness checks
@@ -88,7 +92,8 @@ def verify_data_contracts() -> None:
 
     print(
         f"[PASS] Data contracts verified: {n_branches} branches ({awb_count} AWB), 69/69 communes "
-        f"(69/69 CAGR, {unbanked} unbanked), 12,080 grid cells, {total_bytes/1024:.1f} KB total"
+        f"(69/69 CAGR, {unbanked} unbanked), {grid['n']} grid cells (69/69 communes), "
+        f"{expected_ov} named overlays (0 unnamed), {total_bytes/1024:.1f} KB total"
     )
 
 

@@ -1,0 +1,13 @@
+branch_name,nearest_awb_name,d_same_m,foot_m,foot_min,detour,car_m,car_min,source_url,retrieved_at
+AG.SIDI RAHAL (Sidi Rahal Chatai) [6250989],TAMARIS (Dar Bouazza) [7921402],10322,,,,14483,14.3,https://routing.openstreetmap.de/routed-foot & routed-car,2026-12-24
+Baladia (Casablanca) [7800005],AG RUE DE ROME (Casablanca) [7800307],543,756,10.1,1.39,830,1.8,https://routing.openstreetmap.de/routed-foot & routed-car,2026-12-24
+Benslimane Hassan Ii [1100954],Hassan II (Benslimane) [1100423],1807,1969,26.3,1.09,2330,2.9,https://routing.openstreetmap.de/routed-foot & routed-car,2026-12-24
+Deroua Expansion [6241270],Deroua [6240729],1563,6798,90.7,4.35,1807,2.1,https://routing.openstreetmap.de/routed-foot & routed-car,2026-12-24
+Deroua [6240729],Deroua Expansion [6241270],1563,6798,90.7,4.35,1807,2.1,https://routing.openstreetmap.de/routed-foot & routed-car,2026-12-24
+El Gara [6220539],Deroua [6240729],30644,35601,474.8,1.16,36280,49.6,https://routing.openstreetmap.de/routed-foot & routed-car,2026-12-24
+Had Soualem Zahra [6321245],Had Soualem [6320588],1785,2148,28.6,1.2,2142,5.5,https://routing.openstreetmap.de/routed-foot & routed-car,2026-12-24
+Had Soualem [6320588],Had Soualem Zahra [6321245],1785,,,,2244,5.6,https://routing.openstreetmap.de/routed-foot & routed-car,2026-12-24
+Hassan II (Benslimane) [1100423],Benslimane Hassan Ii [1100954],1807,1969,26.3,1.09,2330,2.9,https://routing.openstreetmap.de/routed-foot & routed-car,2026-12-24
+Mohamed V (Casablanca) [7800011],Succursale Lahrizi (Casablanca) [7800000],276,328,4.4,1.19,457,1.4,https://routing.openstreetmap.de/routed-foot & routed-car,2026-12-24
+Suc.Entreprises Berrechid [6211443],Berrechid Hay Zahra [6210955],502,609,8.1,1.21,752,1.6,https://routing.openstreetmap.de/routed-foot & routed-car,2026-12-24
+Succursale Lahrizi (Casablanca) [7800000],TAHAR SEBTI (Casablanca) [7800343],43,198,2.6,1.38,46,0.1,https://routing.openstreetmap.de/routed-foot & routed-car,2026-12-24

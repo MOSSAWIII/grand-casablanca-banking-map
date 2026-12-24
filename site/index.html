@@ -169,12 +169,12 @@
             <label class="toggle-row">
               <input type="checkbox" id="toggle-transit">
               <span class="swatch-dot swatch-transit"></span>
-              <span>Transport lourd (261 Tram / ONCF)</span>
+              <span id="toggle-transit-lbl">Transport lourd (Tram / Busway / ONCF)</span>
             </label>
             <label class="toggle-row">
               <input type="checkbox" id="toggle-poles">
               <span class="swatch-dot swatch-pole"></span>
-              <span>Pôles économiques (661 hubs)</span>
+              <span id="toggle-poles-lbl">Pôles économiques nommés</span>
             </label>
           </div>
         </section>
@@ -277,9 +277,9 @@
           <ul>
             <li><strong>Offre bancaire à la rue :</strong> agences retail et formats spécialisés (Centres d'Affaires PME, Dar Al Moukawil), maillage Wafacash et GAB.</li>
             <li><strong>Profil officiel des 69 communes :</strong> RGPH 2024 (croissance 2014–2024, études, activité, pauvreté, propriétaires) et recensement HCP des entreprises 2023–2024.</li>
-            <li><strong>Grille micro-locale 250 m :</strong> 12 080 carreaux habités recalés sur le RGPH 2024 et 71 577 empreintes de bâtiments OSM.</li>
+            <li><strong>Grille micro-locale 250 m :</strong> <span id="about-grid-summary">69/69 communes recalées sur le RGPH 2024 et empreintes de bâtiments OSM.</span></li>
             <li><strong>Repères immobiliers 2026 :</strong> prix résidentiel (pouvoir d'achat) et loyer commercial au m² (pression sur les charges d'exploitation).</li>
-            <li><strong>Accessibilité réelle :</strong> 261 stations de transport lourd (Tram T1–T4, Busway BW1–BW2, ONCF), 661 pôles économiques et temps OSRM marche/voiture.</li>
+            <li><strong>Accessibilité réelle :</strong> <span id="about-infra-summary">stations de transport lourd dédupliquées (Tram T1–T4, Busway BW1–BW2, ONCF), pôles économiques nommés et temps OSRM marche/voiture.</span></li>
           </ul>
           <h3>Qualité &amp; Complétude (Scorecard automatisé CI/CD)</h3>
           <div id="dq-scorecard-grid" class="metric-grid"></div>

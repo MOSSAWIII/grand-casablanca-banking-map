@@ -1,5 +1,22 @@
 # Data Quality & Completeness Audit Changelog
 
+## Cycle 6 — 2026-12-24 (P0 Dynamic Recalculation + P1 Overlays & 69/69 Grid + Honest P2 Nulls)
+Raw data in `data_raw/` remained **100% immutable**. Cycle 6 brought all non-branch layers up to the exact same honesty and completeness standard as the 1,429 bank branches:
+
+| Metric | Before (v1.3) | After (v1.4 en ligne) | Upgrade |
+|---|---:|---:|---|
+| 250 m Grid communes & pop | 61 / 69 (97.4% · 12,080 cells) | **69 / 69 (100.0% · 12,219 cells)** | `data_enrichment/grid_missing_communes_250m.csv` (**+139 cells**, incl. *Almajjatia Oulad Taleb* 95,457 hab.) |
+| Grid bank/AWB/transit distances | Stale (v1.0 1,356 unfixed BAM) | **Freshly recomputed (v1.4 1,429)** | P0 dynamic recalculation in `scripts/prepare_data.py` |
+| Moved BAM branch context (333) | Stale pre-fix pop/RE/POI/OSRM | **Fresh pop/RE/transit/poles + honest nulls** | Stale >300 m POI/OSRM cleared to `null` (never wrong neighborhood!) |
+| Transit overlays | 261 raw (118 dups, 7 unnamed, Skhirat) | **167 clean deduplicated (0 unnamed)** | `data_enrichment/overlays_clean.csv` (19 ONCF + 148 Tram/BW, Latin names) |
+| Economic poles | 661 raw (468 unnamed noise!) | **190 named strategic hubs (+11 2026)** | Dropped unnamed `landuse_*` & retail noise; added *Aeria Mall*, *Tachfine Center*, *Les Myriades*, *Z.I.* |
+| RE 2026 honest coverage | 99.16% (12 unmapped) | **98.95% (15 unmapped)** | 3 moved airport/beach branches stopped inheriting wrong city prices |
+| Total static payload | 2,470.9 KB | **2,387.5 KB (−83 KB)** | Leaner & cleaner after stripping unnamed overlay bloat |
+
+### Honest Pending External Refresh (P2 Rate-Limited / Official Gaps)
+- **OSRM foot/car (`foot 68.2% / car 13.1%` of AWB, +12 verified pairs in `data_enrichment/osrm_awb_pairs.csv`)** and **OSM GAB/Wafacash** for moved/new branches: public `routing.openstreetmap.de` rate-limited after the first batch (`HTTP 429`) and Overpass endpoints returned `502/504`/timeout. `prepare_data.py` automatically ingests additional rows in `data_enrichment/osrm_awb_pairs.csv` and `data_enrichment/osm_gab_wafacash.csv` when public APIs allow; unmeasured values stay honestly displayed as `« Données indisponibles »`.
+- **RGPH 2024 `pct_apartments` / `pct_villas`:** remain honestly `null` on 36 rural/peri-urban communes lacking HCP breakdown (never fabricated `0 %`).
+
 ## Cycle 5 — 2026-12-24 (BAM Address-Conflict Sweep, Attijari Entreprises, CFC Alignment & Quadtree Engine)
 Raw data in `data_raw/` remained **100% immutable**. Cycle 5 combined immediate zero-cost enrichment (Option A) with a production resumable Google Maps Adaptive Quadtree hunter (`scripts/hunt_google_quadtree.py`, Option B) ready to eliminate Google's 20-result cap as soon as billing/daily quota is available.
 

@@ -1,0 +1,358 @@
+layer,category,name,lat,lon,source_name,confidence_tier,retrieved_at
+rapid_transit,rail_oncf,Gare Ennassim,33.5175,-7.65838,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,rail_oncf,Mers Sultan,33.56975,-7.6088,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,rail_oncf,Gare de Bouznika,33.79023,-7.16207,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,rail_oncf,Facultés,33.54127,-7.64992,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Boulevard Bahmad,33.59476,-7.58644,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Facultés Terminus,33.54581,-7.65718,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Ali Yata,33.59147,-7.56996,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Zenith,33.54074,-7.64281,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Bachkou,33.56524,-7.62685,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,La Résistance,33.59345,-7.60316,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Sidi Abderrahmane,33.57196,-7.66938,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Gare Oasis,33.55413,-7.63131,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Anciens Abattoirs,33.59099,-7.57858,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Hay Raja,33.57668,-7.54847,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Faculté de Médecine,33.57493,-7.62582,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Mekka,33.55782,-7.62983,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Cité de l'Air,33.56822,-7.66418,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Littoral,33.58094,-7.6748,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Marche Central,33.5946,-7.61261,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Mohamed Zefzaf,33.58236,-7.50868,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Hôpital Sidi Moumen,33.57658,-7.51774,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Avenue Hassan II,33.58412,-7.62304,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Ennassim,33.58487,-7.50473,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Hay Hassani,33.57657,-7.67293,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Hay Mohammadi,33.58563,-7.56673,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Centre de Maintenance,33.57953,-7.51313,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Attacharouk,33.57406,-7.52431,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Casa Voyageurs,33.59036,-7.59195,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Grande Ceinture,33.59041,-7.57376,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Abdelmoumen,33.57055,-7.62598,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Place des Nations Unies,33.59512,-7.61812,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Panoramique,33.54717,-7.63188,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Ghandi,33.56878,-7.6446,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Forces Auxilliaires,33.57473,-7.53945,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Sidi Moumen Terminus,33.58694,-7.5015,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Ain Diab Plage,33.58743,-7.68081,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Chouhada,33.5885,-7.56777,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Place Al Yassir,33.59291,-7.59695,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Ibn Tachfine,33.58079,-7.56342,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Mohamed Diouri,33.59372,-7.60778,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Okba Ibn Nafii,33.57291,-7.53256,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Place Mohammed V,33.58964,-7.62001,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Les Hôpitaux,33.58002,-7.62484,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Gare Casa Sud,33.54198,-7.65064,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Beauséjour,33.56434,-7.64792,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Riviera,33.57094,-7.63636,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,rail_oncf,Casa Port,33.59938,-7.61231,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Abdellah Ben Cherif,33.56588,-7.66029,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Anfa Clubs,33.56128,-7.653,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Place Financière,33.56231,-7.66092,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Anfa Park,33.55977,-7.65747,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,rail_oncf,Gare de Berrechid,33.2602,-7.59245,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Terminus Kasbat Al Amine,33.5335,-7.685,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,rail_oncf,Gare de Nouaceur,33.37427,-7.62381,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Derb Ghalef,33.57004,-7.63167,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,2 Mars,33.5691,-7.61271,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Gare Aéroport Mohammed V,33.37427,-7.58072,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,rail_oncf,Laassilate,33.36436,-7.79403,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Abou Dhar al-Ghifari,33.60661,-7.51804,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Kissariat Hay Mohammadi,33.5871,-7.56356,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Derb Milan,33.57197,-7.58074,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Anoual,33.56942,-7.62493,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,L'Hermitage,33.5692,-7.61791,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,El Fida,33.56649,-7.60726,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Place Sraghna,33.56961,-7.60214,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Derb Sultan,33.57212,-7.59583,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Hay el Farah,33.57166,-7.58634,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Cimetière Achouhada,33.57657,-7.57441,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Hay Adil,33.57924,-7.56814,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Carrières Centrales,33.59273,-7.56445,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Dar Lamane,33.59378,-7.55746,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Al Wifaq,33.59571,-7.53788,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Al Aman,33.59919,-7.53276,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Préfecture d'Aïn-Sebaâ,33.60212,-7.52993,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Gare d'Aïn-Sebaâ,33.60742,-7.52431,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Terminus Sidi Bernoussi,33.61009,-7.50982,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Al Laymoun,33.5401,-7.66636,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Lissasfa Terminus,33.53505,-7.67008,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,rail_oncf,Sidi Maârouf,33.51272,-7.66089,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,STCR casa voyageurs,33.58889,-7.58648,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,rail_oncf,Casa Voyageurs,33.59036,-7.58966,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Casa Port,33.59828,-7.61195,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Mohamed Smiha,33.59318,-7.6087,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Place de la Victoire,33.58834,-7.60854,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Zerktouni,33.58492,-7.60595,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Habous,33.57897,-7.60073,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Garage Allal,33.57601,-7.59914,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Derb Tolba,33.57121,-7.59682,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Abou Chouaib Doukkali,33.56178,-7.59475,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Derb Chorfa,33.56646,-7.5956,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Ifriquia,33.55497,-7.59259,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Dar Touzani,33.54893,-7.58649,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Mohammed VI,33.54358,-7.58082,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Essahraoui,33.55585,-7.54764,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Avenue du 10 Mars 1982,33.55189,-7.55086,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Hay El Wahda,33.5447,-7.54889,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Lalla Meriem,33.55705,-7.55843,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Jardin Alesco,33.55071,-7.56882,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Mohamed Joudar,33.5684,-7.53624,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,La Gironde,33.58777,-7.60121,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Ifni,33.58477,-7.59813,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Aïn Borja,33.58037,-7.59191,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Gare Routière Ouled Ziane,33.5761,-7.58589,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Jardin Chtaiba,33.56531,-7.57096,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Nil,33.56656,-7.56482,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Hay Salama,33.56806,-7.55877,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Mohamed Bouziane,33.56388,-7.55457,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Hay El Falah,33.56324,-7.54795,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Faculté de Ben M'Sick,33.56608,-7.54301,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Moulay Rachid,33.57152,-7.53128,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Zone industrielle,33.57079,-7.52419,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Mohammed Erradi,33.56926,-7.51823,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Abdessalam Ennaciri,33.54837,-7.57262,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,6 Novembre 1975,33.54642,-7.57594,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,rail_oncf,Gare de Zenata,33.65943,-7.41884,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,rail_oncf,Gare d'El Mansouria,33.73732,-7.28092,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,rail_oncf,Gare de Mohammedia,33.69567,-7.38768,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Pastrama,33.58726,-7.63847,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,rail_oncf,Gare de Bouskoura,33.46127,-7.65174,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Technopark,33.54461,-7.6381,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Parc de la Ligue Arabe,33.58815,-7.62204,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Mers Sultan,33.58784,-7.61707,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Jabar Ibn Hayane,33.58882,-7.60771,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,rail_oncf,Boufarrouj,33.19512,-7.61547,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,rail_oncf,Gare Aéroport Mohammed V,33.37412,-7.57859,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Agence casavoyageurs casatramway,33.59018,-7.59091,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,CTM mohammed V,33.5958,-7.61011,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Gare Maritime de Casablanca,33.61516,-7.6025,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,rail_oncf,Gare d'Aïn-Sebaâ,33.60857,-7.52415,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,rail_oncf,Gare Aéroport Mohammed V,33.38374,-7.60783,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Gare Aéroport Mohammed V,33.38369,-7.60774,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Idriss El Allam,33.56082,-7.55194,RAW_04_OSM,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Salmia 2 Terminus,33.53701,-7.55077,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Stade Tessima,33.54092,-7.55855,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Al Joulane,33.54376,-7.56212,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Lahrizi,33.54,-7.56856,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Jardin Sunday,33.53649,-7.5744,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Amgala,33.53999,-7.57879,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Al Qods,33.54373,-7.58189,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Sefrou,33.54232,-7.58865,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Taza,33.54136,-7.59323,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Al Inara,33.53961,-7.59894,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Oulad Haddou,33.53708,-7.60536,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Hay Chrifa,33.53498,-7.60984,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Taddart,33.53211,-7.61674,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Azzohour,33.53042,-7.62345,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Californie,33.5311,-7.63059,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Casa Nearshore,33.53017,-7.63871,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Al Moustakbal,33.53156,-7.64677,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Sidi Maarouf,33.53283,-7.65131,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Sbata,33.53848,-7.55471,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Oulmès Terminus,33.5716,-7.64857,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,C.I.L.,33.56736,-7.65621,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Les Musees,33.56501,-7.66046,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Oued Oum Rabia,33.56326,-7.665,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Oued Beht,33.55838,-7.67943,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Oued Laou,33.56135,-7.6698,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Moulouya,33.55635,-7.68352,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Haj Fateh,33.55331,-7.68989,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Essafa,33.55088,-7.69607,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Moulay Thami,33.54843,-7.70101,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Riad Al Oulfa,33.54625,-7.70482,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,La Rocade,33.54381,-7.70908,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,La Perception,33.53789,-7.71851,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Yaacoub Al Mansour,33.56965,-7.65233,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,tram_or_station,Aéropostale,33.5656,-7.65916,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+rapid_transit,rail_oncf,Grand stade Hassan-II,33.69421,-7.26308,OSM_Overpass_2026,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,Alpha 55,33.58899,-7.61834,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,Kiabi,33.53777,-7.64313,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Centre consultation et traitement dentaires,33.57308,-7.6206,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,Anoual Capital Centre,33.56916,-7.62635,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,Centre commercial Sorour,33.59174,-7.62701,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,Université hassan II,33.70301,-7.37387,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Hôpital Sidi Othmane,33.55854,-7.5733,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,TBS - Toulouse Business School,33.53519,-7.64026,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,ESIG,33.53529,-7.6398,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Clinique les princes,33.58786,-7.61957,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Laboratory,33.5355,-7.72562,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,Centre Commercial Had Soualem,33.41777,-7.85335,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,BIM Had Soualem,33.41937,-7.85148,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,ENSAM Casablanca,33.5594,-7.56616,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Hospital CNSS,33.61075,-7.5008,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Urgences,33.54918,-7.4853,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,Lycee Charif Al Idrissi,33.60468,-7.10675,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,Ecole Polytechnique de Casablanca,33.54562,-7.66375,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,Faculté des sciences Aïn-Chock,33.5454,-7.65656,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,Bogos .ma,33.56192,-7.59171,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,atat Janat,33.56211,-7.59141,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Clinical Les Fleurs,33.58159,-7.62202,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Centre d'Hémodialyse,33.63086,-7.13485,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Centre Hospitalier Provincial de Benslimane,33.63042,-7.13463,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Kiné oum & co,33.54031,-7.55099,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,Anfaplace Mall,33.59833,-7.66425,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,École Supérieure d’Ingénierie de la Santé et Management de Projets,33.59215,-7.63798,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,Université Mohammed VI des Sciences de la Santé,33.58586,-7.62766,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Hôpital Privé International de Casablanca,33.58198,-7.64031,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,Ghandi Mall,33.57441,-7.65034,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Groupe Akdital,33.56068,-7.62933,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,Institut Supérieur du Génie Appliqué,33.58511,-7.64484,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,Université Mundiapolis,33.58114,-7.63356,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Clinique Attal,33.55864,-7.63768,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,École Marocaine des Sciences de l'Ingénieur,33.58359,-7.64246,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Clinique Socrate,33.57881,-7.6472,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,Californie Mall,33.5447,-7.64051,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,Sela Park,33.50858,-7.66996,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,ISMALA,33.38223,-7.56772,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,Mundiapolis Nouaceur,33.38169,-7.56961,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Clinique Taha,33.55593,-7.62577,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,Institut Supérieur du Génie Appliqué,33.57947,-7.61489,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,Centre Commercial Al Omaraa,33.53008,-7.64875,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,Centre Commercial El Wassia,33.58576,-7.635,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Port de Casablanca,33.60746,-7.60247,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Raffinerie de Mohammedia,33.68647,-7.42254,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Total,33.67557,-7.40668,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Centrale thermique de Tit Mellil,33.54187,-7.50196,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,Université Hassan II Ain Chock,33.54187,-7.65965,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,Ecole Supérieure des Industries du Textile et de l'Habiillement,33.53993,-7.66434,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,École Nationale Supérieure d'Électricité et de Mécanique,33.53976,-7.65718,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,Institut Supérieur d'Etudes Maritimes,33.54585,-7.65396,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,École Normale Supérieure,33.53795,-7.65926,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,École Supérieure de Technologie Casablanca,33.54135,-7.65515,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,École Hassania des Travaux Publics,33.54738,-7.65084,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_commercial,Casablanca Technopark,33.54305,-7.64077,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Centre Hospitalier Universitaire Ibn Rochd,33.57794,-7.62096,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,Morocco Mall,33.57632,-7.70623,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,MidParc,33.37569,-7.56421,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Zone Industriele de Sidi Bernoussi,33.62417,-7.50689,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Zone Industrielle Had Soualem,33.41827,-7.84296,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,Faculté de Médecine et de Pharmacie de Casablanca,33.57457,-7.6223,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Centre De Maintenance Tramway,33.57879,-7.51629,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_commercial,Joutia de Derb Ghallef,33.57099,-7.63006,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Lafarge,33.36743,-7.74875,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Polyclinique CNSS Ziraoui,33.59431,-7.63577,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Abattoir,33.54946,-7.55236,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Clinique Le Littoral,33.58126,-7.67521,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Hopital 20 Aout,33.57513,-7.62105,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Zone Industrielle Berrechid,33.24176,-7.59326,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Zone Industrielle Al Azhar,33.60054,-7.49942,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Zone Industrielle Chellalate,33.63598,-7.43422,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Eddik,33.23943,-7.58596,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,Faculté de Aïn Sebaa,33.59335,-7.53176,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Polyclinique de la Sécurité sociale,33.57077,-7.62307,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Clinique El Amine,33.57042,-7.6205,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Q.I. Mediouna,33.53433,-7.49116,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_commercial,Habous (Nouvelle Médina),33.57468,-7.59713,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_commercial,Casa Nearshore,33.52488,-7.64008,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,Faculté de Lettres et de Sciences Humaines d'Ain Chock,33.54131,-7.59916,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,SBBC - Briqueterie Bati Chaouia,33.23884,-7.54613,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Univers Acier,33.50032,-7.4642,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Hôpital du Cheikh Khalifa Ben Zayd Al-Nahyan,33.552,-7.66831,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Volvo Maroc,33.61609,-7.47405,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,Marjane Sidi Othmane,33.54597,-7.55015,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,Centre Allal Ben Abdellah,33.59589,-7.61438,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Clinique Californie,33.54667,-7.6309,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,ENCG Casablanca,33.59284,-7.5325,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,Faculté des sciences humaines et juridiques,33.70514,-7.35511,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Hôpital Sekkat,33.54621,-7.58863,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Centre de Santé Derb el Kheir,33.54983,-7.59142,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Polyclinique CNSS Sidi Bernoussi,33.61085,-7.50091,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Hopital provincial Errazi,33.26004,-7.58407,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Riaya Industries,33.25008,-7.58703,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Hyundai,33.41465,-7.62427,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Petrom,33.67825,-7.40932,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Afriquia,33.677,-7.40584,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Ajial Hôpital Pédiatrique,33.55212,-7.60827,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,CTM,33.61535,-7.47463,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Polyclinique CNSS,33.70135,-7.3983,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,ISCAE,33.52733,-7.63832,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Centre Hospitalier Préfectoral de Ben M'Sick,33.55233,-7.57804,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,"Faculté des Lettres, Mohammedia",33.70379,-7.37448,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,"École Normale Supérieur de l'Enseignement Technique, Mohammedia",33.70464,-7.36077,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,"Institut spécialisé de technologie appliquée hoteliére et touristique, Mohammedia",33.70493,-7.35563,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Polyclinique CNSS Hay Hassani,33.5669,-7.66848,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_commercial,Royal Air Maroc,33.56185,-7.66582,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,SCANIA,33.61827,-7.47023,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Clinique Al Amal,33.57256,-7.55318,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,SOMACA,33.60392,-7.49753,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Clinique Les Crêtes,33.5495,-7.62411,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,Université Mohammed VI des Sciences de la Santé,33.55139,-7.66726,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Somaca,33.59562,-7.47261,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,O'village,33.5249,-7.6523,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Zone Industrielle Chellalate,33.62846,-7.43419,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Manum,33.51199,-7.75531,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,Ecole Centrale Casablanca,33.48027,-7.61998,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Centre de Maintenance Tramway,33.60977,-7.50891,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,Marina Shopping Center,33.60708,-7.62057,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,Université Internationale de Casablanca,33.49614,-7.61011,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Clinique Green Town,33.49433,-7.59629,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,Tachfine Center,33.5858,-7.59279,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,hopital d'errahma,33.53163,-7.7328,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_retail,Centre Commercial Lina-Sidi Maarouf,33.5189,-7.6448,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,Centre Commercial Ahfad,33.51645,-7.6539,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Moulins du Maghreb,33.25902,-7.59148,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Success Park,33.4263,-7.82357,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Dépôt de bus,33.57513,-7.5753,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Clinique Mersultan,33.58068,-7.6138,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,hopital hassani,33.55841,-7.68739,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Hôpital Mly abdellah,33.69773,-7.38562,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,ATLANTIC CLINIC CASABLANCA,33.59128,-7.5904,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Clinique Al Mouahhidine,33.58021,-7.56672,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Hôpital AL mansour,33.60753,-7.50325,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Centrale thermique de Casablanca,33.60669,-7.57122,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Centrale thermique de Mohammédia,33.68214,-7.43721,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,ESCA École de Management,33.56192,-7.66219,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,Aeria Mall,33.56339,-7.66323,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_retail,Marché de Bournazel,33.57467,-7.5541,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Centre de Maintanance Tramway+BHNS Casablanca,33.54554,-7.55322,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Hôpital Bouafi,33.55918,-7.60982,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_retail,SAHEL,33.41951,-7.85661,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_commercial,SNRT Casablanca Ain Chock,33.53731,-7.58355,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,Centre commercial Yasmina,33.26447,-7.57588,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Centre de santé,33.26985,-7.57419,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Usine ICE,33.2546,-7.58503,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Usine Savola,33.25536,-7.58478,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Kayna Group,33.25602,-7.58554,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,ESEF Berrechid,33.25855,-7.58562,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,Ecole Nationale des Sciences Appliquées Berrechid,33.25851,-7.58377,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Distra Sa,33.25174,-7.58789,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,SORIAC SARL,33.24916,-7.58617,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Usine Fertima,33.2538,-7.5919,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Usine Cobat,33.25165,-7.58686,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,LAMATEM,33.25207,-7.59563,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Usine Electrochimie Africaine,33.25571,-7.58191,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,S.B.N. TEX,33.25353,-7.58924,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Atlas Pharm,33.25303,-7.58644,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Usine Betamar,33.25295,-7.58524,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Centre de Sante Ain Harrouda,33.63995,-7.44898,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Hôpital Sidi El Mekki,33.21198,-7.71206,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,Le Mercato d'Anfa,33.51378,-7.81895,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,Hautes Études de Management,33.53139,-7.62234,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Hôpital Moulay Youssef,33.60258,-7.6325,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_industrial,Dépôt Safi Bains,33.4805,-7.72383,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Hôpital Mohammed V,33.5893,-7.55217,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,hospital,Institut Pasteur,33.57343,-7.62351,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,landuse_retail,Ain Sebaa Retail Park,33.59226,-7.53052,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,SIST British Educaction - Business & Technology School,33.55494,-7.61051,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,university,Collège de Paris,33.57461,-7.68304,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,Kissariat panoramique,33.55701,-7.59569,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,mall,Carrefour Market,33.42271,-7.85264,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,business_district,Casa Finance City (CFC),33.5565,-7.662,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,business_park,Casanearshore Park,33.5262,-7.641,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,business_park,Technopark Casablanca,33.5415,-7.6345,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,industrial_zone,Midparc Aerospace Zone (Nouaceur),33.368,-7.589,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,industrial_zone,Parc Industriel Sapino (Nouaceur),33.381,-7.602,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,major_mall,Morocco Mall,33.5764,-7.7073,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,major_mall,Marina Shopping Center,33.6056,-7.6197,RAW_04_OSM_Cleaned,T1_Official,2026-12-24T17:36:22Z
+economic_pole,major_mall,Aeria Mall,33.56817,-7.6512,Hub stratégique Grand Casablanca 2026,T2_Corroborated,2026-12-24T17:36:22Z
+economic_pole,major_mall,Tachfine Center,33.5916,-7.5818,Hub stratégique Grand Casablanca 2026,T2_Corroborated,2026-12-24T17:36:22Z
+economic_pole,major_mall,Les Myriades Bouskoura,33.43933,-7.63129,Hub stratégique Grand Casablanca 2026,T2_Corroborated,2026-12-24T17:36:22Z
+economic_pole,industrial_zone,Z.I. Aïn Sebaâ,33.6095,-7.532,Hub stratégique Grand Casablanca 2026,T2_Corroborated,2026-12-24T17:36:22Z
+economic_pole,industrial_zone,Z.I. Sidi Bernoussi,33.6195,-7.498,Hub stratégique Grand Casablanca 2026,T2_Corroborated,2026-12-24T17:36:22Z
+economic_pole,industrial_zone,Z.I. Berrechid,33.279,-7.572,Hub stratégique Grand Casablanca 2026,T2_Corroborated,2026-12-24T17:36:22Z
+economic_pole,industrial_zone,Z.I. Had Soualem,33.428,-7.839,Hub stratégique Grand Casablanca 2026,T2_Corroborated,2026-12-24T17:36:22Z
+economic_pole,industrial_zone,Z.I. Bouskoura,33.458,-7.648,Hub stratégique Grand Casablanca 2026,T2_Corroborated,2026-12-24T17:36:22Z
+economic_pole,industrial_zone,Z.I. Zenata,33.6285,-7.515,Hub stratégique Grand Casablanca 2026,T2_Corroborated,2026-12-24T17:36:22Z
+economic_pole,hospital,CHU Ibn Rochd,33.5784,-7.6213,Hub stratégique Grand Casablanca 2026,T2_Corroborated,2026-12-24T17:36:22Z
+economic_pole,hospital,Hôpital Universitaire Cheikh Khalifa,33.5533,-7.6612,Hub stratégique Grand Casablanca 2026,T2_Corroborated,2026-12-24T17:36:22Z

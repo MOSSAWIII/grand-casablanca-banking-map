@@ -406,6 +406,14 @@ function populateFilterOptions() {
   if (VIEW_CONFIG.coverage.submetrics[1]) {
     VIEW_CONFIG.coverage.submetrics[1].note = `Nombre d'entreprises HCP 2023–2024 par agence. ${unb} communes sont non bancarisées (0 agence).`;
   }
+  if (VIEW_CONFIG.grid.submetrics[1]) {
+    VIEW_CONFIG.grid.submetrics[1].label = `Population recalée RGPH 2024 (${fmtInt(tot.grid_cells)} carreaux)`;
+    VIEW_CONFIG.grid.submetrics[1].note = `${fmtInt(tot.grid_cells)} carreaux habités (~250 m) couvrant ${tot.grid_communes_covered || 69}/69 communes recalés sur le RGPH 2024.`;
+  }
+  const trLbl = document.getElementById('toggle-transit-lbl');
+  if (trLbl) trLbl.textContent = `Transport lourd (${fmtInt(tot.transit_nodes)} stations)`;
+  const poLbl = document.getElementById('toggle-poles-lbl');
+  if (poLbl) poLbl.textContent = `Pôles économiques (${fmtInt(tot.economic_poles)} hubs)`;
 }
 
 function bindControls() {
@@ -574,6 +582,14 @@ function renderDqScorecard(dq) {
     if (rs['0_Core_Casablanca']) setTxt('about-ring-core', `${fmtInt(rs['0_Core_Casablanca'].branches)} agences`);
     if (rs['1_Inner_Suburbs']) setTxt('about-ring-inner', `${fmtInt(rs['1_Inner_Suburbs'].branches)} agences`);
     if (rs['2_Outer_Commuting_Belt']) setTxt('about-ring-outer', `${fmtInt(rs['2_Outer_Commuting_Belt'].branches)} agences`);
+    const gridEl = document.getElementById('about-grid-summary');
+    if (gridEl) {
+      gridEl.textContent = `${fmtInt(t.grid_cells)} carreaux habités (${t.grid_communes_covered || 69}/69 communes) recalés sur le RGPH 2024 et croisés avec les empreintes de bâtiments OSM.`;
+    }
+    const infraEl = document.getElementById('about-infra-summary');
+    if (infraEl) {
+      infraEl.textContent = `${fmtInt(t.transit_nodes)} stations de transport lourd dédupliquées (Tram T1–T4, Busway BW1–BW2, ONCF), ${fmtInt(t.economic_poles)} pôles économiques nommés et temps réels OSRM marche/voiture pour ${fmtInt(t.osrm_awb_foot_covered || t.awb_branches)}/${fmtInt(t.awb_branches)} agences AWB.`;
+    }
     const enr = dq?.enrichments_applied;
     if (enr) {
       setTxt(

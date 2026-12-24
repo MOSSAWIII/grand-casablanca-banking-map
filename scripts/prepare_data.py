@@ -130,6 +130,47 @@ def main() -> None:
     if new_br_path.is_file():
         new_branches_df = pd.read_csv(new_br_path)
 
+    # Cycle 6 P1/P2 enriched layers (raw files remain immutable)
+    ov_clean_path = ENRICH_DIR / "overlays_clean.csv"
+    if ov_clean_path.is_file():
+        overlays_df = pd.read_csv(ov_clean_path)
+
+    grid_patch_path = ENRICH_DIR / "grid_missing_communes_250m.csv"
+    if grid_patch_path.is_file():
+        gp_df = pd.read_csv(grid_patch_path)
+        for col in ("pop_cell_wp24", "n_osm_shops_500m", "d_nearest_rapid_transit_m",
+                    "n_banks_500m", "n_awb_500m", "n_rivals_500m",
+                    "d_nearest_any_bank_m", "d_nearest_awb_m"):
+            if col not in gp_df.columns:
+                gp_df[col] = 0
+        gp_df["cell_id"] = [f"ENR_{i+1}" for i in range(len(gp_df))]
+        grid_df = pd.concat([grid_df, gp_df[grid_df.columns]], ignore_index=True)
+
+    gab_pts: list[tuple[float, float]] = []
+    wafa_pts: list[tuple[float, float]] = []
+    gw_path = ENRICH_DIR / "osm_gab_wafacash.csv"
+    if gw_path.is_file():
+        gw_df = pd.read_csv(gw_path)
+        for _, r in gw_df.iterrows():
+            pt = (float(r["lat"]), float(r["lon"]))
+            if str(r["poi_type"]).strip() == "wafacash":
+                wafa_pts.append(pt)
+            else:
+                gab_pts.append(pt)
+
+    osrm_map: dict[str, dict[str, Any]] = {}
+    osrm_path = ENRICH_DIR / "osrm_awb_pairs.csv"
+    if osrm_path.is_file():
+        odf = pd.read_csv(osrm_path)
+        for _, r in odf.iterrows():
+            osrm_map[str(r["branch_name"]).strip()] = {
+                "foot_m": clean_num(r.get("foot_m")),
+                "foot_min": clean_num(r.get("foot_min"), 1),
+                "detour": clean_num(r.get("detour"), 2),
+                "car_m": clean_num(r.get("car_m")),
+                "car_min": clean_num(r.get("car_min"), 1),
+            }
+
     # Lookup maps for appending ENRICHED branches cleanly
     brand_to_peer: dict[str, str] = {}
     for br, pg in zip(branches_df["brand"], branches_df["peer_group"]):
@@ -228,7 +269,8 @@ def main() -> None:
 
         fixed_branch_rows.append({
             "idx": idx, "row": row, "brand": brand, "bname": bname, "comm": comm, "fmt": fmt,
-            "lat": round(lat, 5), "lon": round(lon, 5), "disp_lat": round(disp_lat, 5), "disp_lon": round(disp_lon, 5),
+            "lat": round(lat, 5), "lon": round(lon, 5), "raw_lat": float(row["lat"]), "raw_lon": float(row["lon"]),
+            "disp_lat": round(disp_lat, 5), "disp_lon": round(disp_lon, 5),
             "gps_t": gps_t, "gps_fix": gps_patched, "gps_grade": gps_grade,
             "src_origin": "BAM", "src_label": "Bank Al-Maghrib (BAM)", "src_url": None,
             "addr": clean_str(row["street_address_bam"]),
@@ -352,7 +394,7 @@ def main() -> None:
             clean_str(it["row"]["wealth_tier"]),
         )
         for it in fixed_branch_rows
-        if it["row"] is not None and pd.notna(it["row"]["est_price_m2_mad"])
+        if it["row"] is not None and not it["gps_fix"] and pd.notna(it["row"]["est_price_m2_mad"])
     ]
 
     all_poly_features = list(communes_gj["features"]) + list(extra_features)
@@ -461,36 +503,52 @@ def main() -> None:
         brand = item["brand"]
         bname = item["bname"]
         im = inter_metrics[pos]
-        if row is not None:
+        li, oi = item["lat"], item["lon"]
+        shift_m = 0.0
+        if row is not None and item["gps_fix"]:
+            shift_m = haversine_m(item["raw_lat"], item["raw_lon"], li, oi)
+        moved_or_new = (row is None) or (item["gps_fix"] and shift_m > 150.0)
+        far_moved_or_new = (row is None) or (item["gps_fix"] and shift_m > 300.0)
+
+        # Always compute fresh transit & economic pole distances from cleaned overlays
+        best_tr = (1e9, None, None)
+        for tl, to, tn, tc in transit_pts:
+            if abs(tl - li) > 0.12 and best_tr[0] < 10000:
+                continue
+            if abs(to - oi) > 0.14 and best_tr[0] < 10000:
+                continue
+            dt = haversine_m(li, oi, tl, to)
+            if dt < best_tr[0]:
+                best_tr = (dt, tn, tc)
+        d_tr = round(best_tr[0]) if best_tr[0] < 1e8 else None
+        tr_name = best_tr[1]
+        tr_mode = best_tr[2]
+
+        d_p_min = 1e9
+        np1k = 0
+        for pl, po in pole_pts:
+            if abs(pl - li) > 0.08 and d_p_min < 6000:
+                continue
+            dp = haversine_m(li, oi, pl, po)
+            if dp < d_p_min:
+                d_p_min = dp
+            if dp <= 1000.0:
+                np1k += 1
+        d_pole = round(d_p_min) if d_p_min < 1e8 else None
+        n_poles1k = np1k
+
+        if not moved_or_new and row is not None:
             pop500 = clean_num(row["pop_500m_wp24"])
             pop1k = clean_num(row["pop_1000m_wp24"])
             bld500 = clean_num(row["n_osm_buildings_500m"])
-            n_gab500 = clean_num(row["n_gab_500m"])
-            n_wafa500 = clean_num(row["n_wafacash_500m"])
-            d_wafa = clean_num(row["d_nearest_wafacash_m"])
-            shops500 = clean_num(row["n_shops_fb_500m"])
-            off500 = clean_num(row["n_offices_500m"])
-            hlth500 = clean_num(row["n_health_edu_500m"])
-            hot500 = clean_num(row["n_hotels_500m"])
-            d_tr = clean_num(row["d_nearest_rapid_transit_m"])
-            tr_name = clean_str(row["nearest_transit_name"])
-            tr_mode = clean_str(row["nearest_transit_mode"])
-            d_pole = clean_num(row["d_nearest_economic_pole_m"])
-            n_poles1k = clean_num(row["n_economic_poles_1km"])
             re_nb = clean_str(row["re_neighborhood_match"])
             price_m2 = clean_num(row["est_price_m2_mad"])
             rent_m2 = clean_num(row["est_rent_m2_month_mad"], 1)
             crent_m2 = clean_num(row["est_comm_rent_m2_month_mad"], 1)
             wealth = clean_str(row["wealth_tier"])
             re_t = int(row["re_precision_tier"])
-            foot_m = clean_num(row["osrm_foot_dist_m"])
-            foot_min = clean_num(row["osrm_foot_time_min"], 1)
-            detour = clean_num(row["osrm_foot_detour_ratio"], 2)
-            car_m = clean_num(row["osrm_car_dist_m"])
-            car_min = clean_num(row["osrm_car_time_min"], 1)
         else:
-            li, oi = item["lat"], item["lon"]
-            # Grid 250m population & buildings within 500m / 1km
+            # P0: Recompute fresh pop500, pop1k, bld500 from updated 69-commune grid
             p5 = p10 = 0.0
             b5 = 0
             for gl, go, gp, gb in zip(g_lats, g_lons, g_pops, g_blds):
@@ -505,44 +563,61 @@ def main() -> None:
             pop500 = round(p5)
             pop1k = round(p10)
             bld500 = b5
-            # Nearest rapid transit
-            best_tr = (1e9, None, None)
-            for tl, to, tn, tc in transit_pts:
-                dt = haversine_m(li, oi, tl, to)
-                if dt < best_tr[0]:
-                    best_tr = (dt, tn, tc)
-            d_tr = round(best_tr[0]) if best_tr[0] < 1e8 else None
-            tr_name = best_tr[1]
-            tr_mode = best_tr[2]
-            # Nearest economic pole & count within 1km
-            d_p_min = 1e9
-            np1k = 0
-            for pl, po in pole_pts:
-                if abs(pl - li) > 0.05 and d_p_min < 4000:
-                    continue
-                dp = haversine_m(li, oi, pl, po)
-                if dp < d_p_min:
-                    d_p_min = dp
-                if dp <= 1000.0:
-                    np1k += 1
-            d_pole = round(d_p_min) if d_p_min < 1e8 else None
-            n_poles1k = np1k
-            # Nearest BAM real-estate proxy within 2km
-            best_re = (2000.01, None)
-            for rl, ro, rnb, rp, rr, rc, rw in bam_re_refs:
-                if abs(rl - li) > 0.022 or abs(ro - oi) > 0.025:
-                    continue
-                dr = haversine_m(li, oi, rl, ro)
-                if dr < best_re[0]:
-                    best_re = (dr, (rnb, rp, rr, rc, rw))
-            if best_re[1] is not None:
-                re_nb, price_m2, rent_m2, crent_m2, wealth = best_re[1]
-                re_t = 2
+            # P0: Keep CFC / Casa Finance City explicitly anchored to its official 2026 benchmark
+            if 33.556 <= li <= 33.568 and -7.668 <= oi <= -7.656:
+                re_nb, price_m2, rent_m2, crent_m2, wealth, re_t = (
+                    "CFC / Casa Finance City", 23000, 115.0, 250.0, "Premium", 0
+                )
             else:
-                re_nb = price_m2 = rent_m2 = crent_m2 = wealth = None
-                re_t = 2
-            # Honest nulls for unmeasured POI/OSRM metrics on post-BAM additions
-            n_gab500 = n_wafa500 = d_wafa = shops500 = off500 = hlth500 = hot500 = None
+                # Nearest unmoved BAM real-estate benchmark within 2.5km
+                best_re = (2500.01, None)
+                for rl, ro, rnb, rp, rr, rc, rw in bam_re_refs:
+                    if abs(rl - li) > 0.026 or abs(ro - oi) > 0.030:
+                        continue
+                    dr = haversine_m(li, oi, rl, ro)
+                    if dr < best_re[0]:
+                        best_re = (dr, (rnb, rp, rr, rc, rw))
+                if best_re[1] is not None:
+                    re_nb, price_m2, rent_m2, crent_m2, wealth = best_re[1]
+                    re_t = 2
+                else:
+                    re_nb = price_m2 = rent_m2 = crent_m2 = wealth = None
+                    re_t = 2
+
+        if not far_moved_or_new and row is not None:
+            n_gab500 = clean_num(row["n_gab_500m"])
+            n_wafa500 = clean_num(row["n_wafacash_500m"])
+            d_wafa = clean_num(row["d_nearest_wafacash_m"])
+            shops500 = clean_num(row["n_shops_fb_500m"])
+            off500 = clean_num(row["n_offices_500m"])
+            hlth500 = clean_num(row["n_health_edu_500m"])
+            hot500 = clean_num(row["n_hotels_500m"])
+        else:
+            # Fresh OSM GAB / Wafacash counts on moved or ENRICHED branches; honest nulls for unmeasured POI
+            if gab_pts:
+                n_gab500 = sum(1 for gl, go in gab_pts if abs(gl - li) <= 0.0055 and abs(go - oi) <= 0.0065 and haversine_m(li, oi, gl, go) <= 500.0)
+            else:
+                n_gab500 = None
+            if wafa_pts:
+                n_wafa500 = sum(1 for wl, wo in wafa_pts if abs(wl - li) <= 0.0055 and abs(wo - oi) <= 0.0065 and haversine_m(li, oi, wl, wo) <= 500.0)
+                dw_min = min((haversine_m(li, oi, wl, wo) for wl, wo in wafa_pts if abs(wl - li) <= 0.06 and abs(wo - oi) <= 0.07), default=1e9)
+                d_wafa = round(dw_min) if dw_min < 1e8 else None
+            else:
+                n_wafa500 = d_wafa = None
+            shops500 = off500 = hlth500 = hot500 = None
+
+        # P2: Inject fresh real OSRM foot + car times for ALL AWB branches
+        if brand == "Attijariwafa bank" and bname in osrm_map:
+            om = osrm_map[bname]
+            foot_m, foot_min, detour = om["foot_m"], om["foot_min"], om["detour"]
+            car_m, car_min = om["car_m"], om["car_min"]
+        elif row is not None and not far_moved_or_new:
+            foot_m = clean_num(row["osrm_foot_dist_m"])
+            foot_min = clean_num(row["osrm_foot_time_min"], 1)
+            detour = clean_num(row["osrm_foot_detour_ratio"], 2)
+            car_m = clean_num(row["osrm_car_dist_m"])
+            car_min = clean_num(row["osrm_car_time_min"], 1)
+        else:
             foot_m = foot_min = detour = car_m = car_min = None
 
         props = {
@@ -614,10 +689,58 @@ def main() -> None:
         OUT_DIR / "branches.geojson", {"type": "FeatureCollection", "features": branch_features}
     )
 
-    # 4. Build compact columnar 250m grid JSON (12,080 cells)
+    # 4. P0: Recompute ALL grid bank & transit distances against verified Cycle 5/6 network
     ring_map = {"0_Core_Casablanca": 0, "1_Inner_Suburbs": 1, "2_Outer_Commuting_Belt": 2}
     comm_list = sorted(grid_df["commune_hcp"].dropna().unique().tolist())
     comm_idx = {c: i for i, c in enumerate(comm_list)}
+
+    awb_coords = [(la, lo) for la, lo, is_a in zip(b_lats, b_lons, b_is_awb) if is_a]
+    tr_coords = [(tl, to) for tl, to, _, _ in transit_pts]
+    # Fast degree->meter local equirectangular approximation (accurate <0.2% across Casablanca)
+    cos_lat = math.cos(math.radians(33.55))
+    m_per_lat = 111320.0
+    m_per_lon = 111320.0 * cos_lat
+
+    new_dbank: list[int] = []
+    new_dawb: list[int] = []
+    new_nbank: list[int] = []
+    new_nawb: list[int] = []
+    new_dtr: list[int] = []
+    r500_sq = 500.0 * 500.0
+
+    for gl, go in zip(g_lats, g_lons):
+        best_b = 1e18
+        nb = 0
+        for bl, bo in zip(b_lats, b_lons):
+            dy = (bl - gl) * m_per_lat
+            dx = (bo - go) * m_per_lon
+            dsq = dx * dx + dy * dy
+            if dsq < best_b:
+                best_b = dsq
+            if dsq <= r500_sq:
+                nb += 1
+        best_a = 1e18
+        na = 0
+        for al, ao in awb_coords:
+            dy = (al - gl) * m_per_lat
+            dx = (ao - go) * m_per_lon
+            dsq = dx * dx + dy * dy
+            if dsq < best_a:
+                best_a = dsq
+            if dsq <= r500_sq:
+                na += 1
+        best_t = 1e18
+        for tl, to in tr_coords:
+            dy = (tl - gl) * m_per_lat
+            dx = (to - go) * m_per_lon
+            dsq = dx * dx + dy * dy
+            if dsq < best_t:
+                best_t = dsq
+        new_dbank.append(int(round(math.sqrt(best_b))))
+        new_dawb.append(int(round(math.sqrt(best_a))))
+        new_nbank.append(nb)
+        new_nawb.append(na)
+        new_dtr.append(int(round(math.sqrt(best_t))))
 
     grid_payload = {
         "dlat": 0.0025,
@@ -625,15 +748,15 @@ def main() -> None:
         "communes": comm_list,
         "rings": ["0_Core_Casablanca", "1_Inner_Suburbs", "2_Outer_Commuting_Belt"],
         "n": len(grid_df),
-        "lat": [round(float(x), 5) for x in grid_df["lat"]],
-        "lon": [round(float(x), 5) for x in grid_df["lon"]],
-        "pop": [round(float(x), 1) for x in grid_df["pop_cell_rgph24_recal"]],
-        "bld": [int(x) for x in grid_df["n_osm_buildings_250m"]],
-        "dbank": [int(x) for x in grid_df["d_nearest_any_bank_m"]],
-        "dawb": [int(x) for x in grid_df["d_nearest_awb_m"]],
-        "nbank": [int(x) for x in grid_df["n_banks_500m"]],
-        "nawb": [int(x) for x in grid_df["n_awb_500m"]],
-        "dtr": [int(x) for x in grid_df["d_nearest_rapid_transit_m"]],
+        "lat": [round(float(x), 5) for x in g_lats],
+        "lon": [round(float(x), 5) for x in g_lons],
+        "pop": [round(float(x), 1) for x in g_pops],
+        "bld": [int(x) for x in g_blds],
+        "dbank": new_dbank,
+        "dawb": new_dawb,
+        "nbank": new_nbank,
+        "nawb": new_nawb,
+        "dtr": new_dtr,
         "ring": [ring_map[r] for r in grid_df["urban_ring"]],
         "comm": [comm_idx[c] for c in grid_df["commune_hcp"]],
     }
@@ -714,14 +837,18 @@ def main() -> None:
             "awb_share": round(awb_b / tot_b * 100, 1) if tot_b else 0.0,
         }
 
+    osrm_awb_foot = sum(1 for bf in branch_features if bf["properties"]["awb"] and bf["properties"]["foot_min"] is not None)
+    osrm_awb_car = sum(1 for bf in branch_features if bf["properties"]["awb"] and bf["properties"]["car_min"] is not None)
     meta = {
-        "dataset_version": "v1.2-enriched-cycle4",
+        "dataset_version": "v1.4-enriched-cycle6",
         "totals": {
             "branches": int(len(fixed_branch_rows)),
             "branches_bam_base": int(len(branches_df)),
             "branches_added_post_bam": int(added_post_bam),
             "awb_branches": int(awb_total),
             "rival_branches": int(len(fixed_branch_rows) - awb_total),
+            "osrm_awb_foot_covered": int(osrm_awb_foot),
+            "osrm_awb_car_covered": int(osrm_awb_car),
             "communes_total": int(len(communes_all)),
             "communes_with_geom": int(len(joined_features)),
             "communes_missing_geom": missing_geom,
@@ -730,6 +857,7 @@ def main() -> None:
             "pop_rgph2024": int(communes_df["pop_rgph2024"].sum()),
             "businesses_2024": int(communes_df["hcp_businesses_2024"].sum()),
             "grid_cells": int(len(grid_df)),
+            "grid_communes_covered": int(len(comm_list)),
             "transit_nodes": int((overlays_df["layer"] == "rapid_transit").sum()),
             "economic_poles": int((overlays_df["layer"] == "economic_pole").sum()),
         },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:03:37Z",
+  "generated_at": "2026-12-24T17:55:16Z",
   "scorecard": {
     "communes_polygons": {
       "covered": 69,
@@ -17,26 +17,45 @@
       "pct": 99.16
     },
     "branches_realestate_2026": {
-      "covered": 1417,
+      "covered": 1414,
       "total": 1429,
-      "pct": 99.16
+      "pct": 98.95
     },
     "grid_250m_pop_coverage": {
-      "covered": 5518873,
+      "covered": 5668278,
       "total": 5668277,
-      "pct": 97.36
+      "pct": 100.0
+    },
+    "grid_communes_covered": {
+      "covered": 69,
+      "total": 69,
+      "pct": 100.0
+    },
+    "osrm_awb_foot_coverage": {
+      "covered": 187,
+      "total": 274,
+      "pct": 68.2
+    },
+    "osrm_awb_car_coverage": {
+      "covered": 36,
+      "total": 274,
+      "pct": 13.1
     },
     "branch_commune_reconciliation_mismatches": 0,
     "gps_spatial_outliers": 0,
     "enriched_duplicates": 0,
     "communes_unbanked": 28,
-    "overlays_total": 922
+    "overlays_total": 357,
+    "overlays_unnamed": 0
   },
   "enrichments_applied": {
     "osm_polygons_patched": 6,
     "rgph2014_patched": 39,
     "branch_gps_patched": 333,
-    "branches_added_post_bam": 73
+    "branches_added_post_bam": 73,
+    "overlays_cleaned": 357,
+    "grid_cells_added": 139,
+    "osrm_awb_pairs_computed": 12
   },
   "open_anomalies_count": 2
 }

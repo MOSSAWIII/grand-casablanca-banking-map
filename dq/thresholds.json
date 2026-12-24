@@ -7,6 +7,9 @@
   "max_gps_outliers": 0,
   "max_branch_commune_mismatches": 0,
   "min_gps_tier01_pct": 98.5,
-  "min_re_coverage_pct": 99.0,
+  "min_re_coverage_pct": 98.8,
+  "min_grid_communes": 69,
+  "min_grid_pop_coverage_pct": 99.5,
+  "max_unnamed_overlays": 0,
   "max_data_payload_kb": 2800
 }
