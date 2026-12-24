@@ -1,8 +1,8 @@
 {
   "min_communes_with_geom": 69,
   "min_communes_with_cagr": 69,
-  "min_branches_total": 1425,
-  "min_awb_branches": 270,
+  "min_branches_total": 1429,
+  "min_awb_branches": 274,
   "max_same_brand_exact_duplicates": 0,
   "max_gps_outliers": 0,
   "max_branch_commune_mismatches": 0,

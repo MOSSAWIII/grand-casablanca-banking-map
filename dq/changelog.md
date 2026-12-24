@@ -1,5 +1,26 @@
 # Data Quality & Completeness Audit Changelog
 
+## Cycle 5 — 2026-12-24 (BAM Address-Conflict Sweep, Attijari Entreprises, CFC Alignment & Quadtree Engine)
+Raw data in `data_raw/` remained **100% immutable**. Cycle 5 combined immediate zero-cost enrichment (Option A) with a production resumable Google Maps Adaptive Quadtree hunter (`scripts/hunt_google_quadtree.py`, Option B) ready to eliminate Google's 20-result cap as soon as billing/daily quota is available.
+
+| Metric | Before (v1.2) | After (v1.3 en ligne) | Patch Artifact |
+|---|---:|---:|---|
+| Total real bank branches | 1,425 (270 AWB) | **1,429 (274 AWB)** | `data_enrichment/branches_new.csv` (**+73 post-BAM** net after deduplicating 3 newly-resolved BAM rows) |
+| Verified branch GPS fixes | 292 | **333 (+41 Cycle 5)** | `data_enrichment/branch_fixes.csv` (BAM address conflicts, BCP/Umnia/Al Yousr Google matches, CIH CASA CFC Tour 33) |
+| GPS Grade A (corroborated / official) | 959 (67.3%) | **983 (68.8%)** | Grade B: 437 (30.6%) · Grade C: 9 (0.6%) |
+| Format-aware duplicate guard | Strict `<40 m` all formats | **Format-aware `<40 m`** | Allows `Retail_Standard` + `Centre_Affaires_PME` co-located; caught & removed 3 newly-resolved same-format dups |
+| Option B Google Quadtree engine | Not built | **`scripts/hunt_google_quadtree.py`** | Adaptive subdivision (zero 20-cap truncation), checkpointed `HTTP 429` resume, 14 brand×format text queries |
+
+### Cycle 5 Additions & Key Fixes
+- **Casablanca Finance City (1-for-1 match with Google Maps):**
+  - Added *Attijariwafa bank — Anfa City (CFC)* (`Retail_Standard`, Main St / CFC Tower) and *Attijariwafa bank — Centre d'Affaires CFC* (`Centre_Affaires_PME`, Bd Moulay Abdellah Cherif) alongside *Borj Attijari (CFC)*.
+  - Fixed *CIH Bank — CASA CFC [7800379]* from Al-Fida (6 km off) to Tour 33 (angle Bd Moulay Abdellah Cherif & Bd de l'Aéropostale).
+- **Corporate (`attijarientreprises.com`) & Banque Populaire:**
+  - Added standalone corporate centers *Centre Entreprises Zenata* and *Centre Entreprises Casa Moulay Ali Kettani*.
+  - Added 3 verified *Banque Populaire* agencies (*Agence Al Bassatine* Bouznika, *Agence Sikiliya* Hay-Hassani, *Moulay Islimane* Aïn-Sebaâ).
+  - Corrected 41 mis-geocoded BAM branches (up to 19.3 km off): *BCP SAAD EL KHEIR* (19.3 km), *BCP Al Qods* (16.5 km), *BCP ANASSI* (13.4 km), *BOA Zenith Millenium* (11–12 km), *CIH Riyad Al Oulfa* (10.5 km), *BCP AIN SEBAA* (9.8 km), *BCP Oulad Haddou* (9.4 km), *BCP MABROUKA* (8.7 km), *Umnia Casablanca El Oulfa* (7.8 km), *BCP Hay Chrifa* (5.4 km, moved out of CFC), *AWB Shopping Bank Casa Marina* (3.5 km), *BCP ATTAWFIK* (4.2 km), *BCP IBNOU TACHFINE* (8.7 km), etc.
+- **Deduplication integrity:** removing 3 Cycle 4 rows (*BOA Ain Sebaa Bd Ali Yaata*, *CIH Barnossi Al Amal*, *CIH Bernoussi Al Boustane*) that resolved cleanly onto the original BAM IDs once those BAM rows were fixed.
+
 ## Cycle 4 — 2026-12-24 (Exhaustive Official Bank Feeds + Zero-False-Positive Hunt)
 Raw data in `data_raw/` remained **100% immutable**. We extracted **1,052 live official branch records** directly from the 7 major Moroccan bank locators inside the 69 Grand Casablanca polygons (`Attijariwafa bank`, `Bank of Africa`, `BMCI`, `Crédit du Maroc`, `CIH Bank`, `Al Barid Bank`, `Saham Bank (ex-SG)`), excluding all ATMs/GABs/ELS, cash-transfer networks (`Wafacash`, `Barid Cash`, `Lana Cash`, `Cash Plus`), closed branches, subsidiaries, and non-branch hubs.
 

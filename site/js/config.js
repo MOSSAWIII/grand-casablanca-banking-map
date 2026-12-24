@@ -215,9 +215,9 @@ export const VIEW_CONFIG = {
       {
         id: 'awb_vs_rivals',
         label: 'Attijariwafa bank vs concurrents',
-        unit: '1 425 agences',
+        unit: '1 429 agences',
         categorical: [
-          { color: '#d97706', label: 'Attijariwafa bank (270)' },
+          { color: '#d97706', label: 'Attijariwafa bank (274)' },
           { color: '#475569', label: 'Concurrents (1 155)' },
         ],
         note: 'AWB en or-ambre avec halo. Cliquez une agence pour voir Wafacash, GAB, loyers 2026 et temps OSRM.',

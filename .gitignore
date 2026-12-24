@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+dq/google_quadtree_cache.json
+dq/quadtree_reconcile_report.json
+dq/official_*.json
+dq/strict_*.json

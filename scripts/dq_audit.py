@@ -162,8 +162,9 @@ def main() -> None:
                 enriched_dups.append((p1["brand"], p1["name"], p2["name"], "exact_name_comm"))
                 break
             d_m = haversine_km(p1["lat"], p1["lon"], p2["lat"], p2["lon"]) * 1000.0
-            if d_m < 40.0:
-                enriched_dups.append((p1["brand"], p1["name"], p2["name"], f"dist_{d_m:.0f}m"))
+            # Format-aware: allow distinct formats (e.g. Retail + Centre d'Affaires PME) in same building
+            if d_m < 40.0 and p2.get("fmt") == p1.get("fmt"):
+                enriched_dups.append((p1["brand"], p1["name"], p2["name"], f"same_fmt_dist_{d_m:.0f}m"))
                 break
 
     # 5. Grid reconciliation
