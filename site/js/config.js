@@ -36,6 +36,21 @@ export const WEALTH_COLORS = {
   Unmapped_Secondary: '#94a3b8',
 };
 
+export const OVERLAY_CAT_LABELS = {
+  tram_or_station: 'Station Tram / Busway',
+  rail_oncf: 'Gare ONCF',
+  landuse_industrial: 'Zone industrielle',
+  landuse_commercial: 'Zone commerciale',
+  landuse_retail: 'Zone retail',
+  hospital: 'Hôpital / Clinique',
+  university: 'Université / Campus',
+  mall: 'Centre commercial',
+  major_mall: 'Centre commercial majeur',
+  business_park: "Parc d'activités",
+  industrial_zone: 'Zone industrielle majeure',
+  business_district: "Quartier d'affaires",
+};
+
 export const VIEW_CONFIG = {
   coverage: {
     label: 'Couverture bancaire',
@@ -103,13 +118,13 @@ export const VIEW_CONFIG = {
           [-1.5, '#af8dc3'],
           [-0.2, '#e7d4e8'],
           [0.0, '#f7f7f7'],
-          [1.5, '#a6dba0'],
-          [3.5, '#1b9e77'],
-          [7.0, '#005a32'],
+          [2.0, '#a6dba0'],
+          [6.0, '#1b9e77'],
+          [12.0, '#00441b'],
         ],
-        labels: ['-3,5 %', '-1,5 %', '0 %', '+3,5 %', '+7,4 %'],
-        hasNoData: true,
-        note: 'Violet = dépeuplement du cœur ; vert = expansion périphérique. 38 communes sans base 2014 sont hachurées (jamais 0 %).',
+        labels: ['-3,5 %', '-1,5 %', '0 %', '+6 %', '+14 %'],
+        hasNoData: false,
+        note: '69/69 communes couvertes (RGPH 2014→2024 HCP). Violet = dépeuplement du cœur ; vert foncé = boom périphérique.',
       },
       {
         id: 'biz_per_1k',

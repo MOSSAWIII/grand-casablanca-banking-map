@@ -1,0 +1,12 @@
+[
+  {
+    "severity": "P2",
+    "type": "GPS_TIER_2_COARSE",
+    "count": 16
+  },
+  {
+    "severity": "P2",
+    "type": "UNMAPPED_REAL_ESTATE",
+    "count": 12
+  }
+]

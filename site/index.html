@@ -179,9 +179,9 @@
           </div>
         </section>
 
-        <!-- Transparent Coverage Note -->
+        <!-- Data Quality & Completeness Status -->
         <div class="caveat-banner" id="missing-geom-banner">
-          <strong>63 / 69 polygones cartographiés.</strong> 6 communes (dont <em>Almajjatia Oulad Taleb</em>, 95,5k hab., 0 agence) sont consultables via le tableau.
+          <strong>Qualité vérifiée : 69 / 69 communes</strong> (100 % polygones &amp; TCAM 2014–2024) · 0 outlier GPS.
         </div>
       </div>
     </aside>
@@ -281,8 +281,9 @@
             <li><strong>Repères immobiliers 2026 :</strong> prix résidentiel (pouvoir d'achat) et loyer commercial au m² (pression sur les charges d'exploitation).</li>
             <li><strong>Accessibilité réelle :</strong> 261 stations de transport lourd (Tram T1–T4, Busway BW1–BW2, ONCF), 661 pôles économiques et temps OSRM marche/voiture.</li>
           </ul>
-          <h3>Limites transparentes du jeu de données</h3>
-          <p class="about-note">63 communes sur 69 disposent d'un polygone OSM (les 6 autres, dont <em>Almajjatia Oulad Taleb</em> — 95 457 hab., 0 agence — sont accessibles dans le tableau). 38 communes n'ont pas de base démographique 2014 comparable (hachurées « Données indisponibles »). 28 communes comptent 0 agence (distinguées comme « Non bancarisée »).</p>
+          <h3>Qualité &amp; Complétude (Scorecard automatisé CI/CD)</h3>
+          <div id="dq-scorecard-grid" class="metric-grid"></div>
+          <p class="about-note">Les données brutes restent immuables ; les 6 polygones OSM manquants, les 38 populations officielles HCP RGPH 2014 et la correction GPS d'El Gara sont tracés dans <code>data_enrichment/</code> et contrôlés à chaque déploiement par <code>scripts/dq_audit.py</code>.</p>
         </div>
       </div>
     </div>

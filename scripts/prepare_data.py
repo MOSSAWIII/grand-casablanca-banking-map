@@ -1,15 +1,8 @@
 #!/usr/bin/env python3
 """
-Pre-processes grand_casablanca_master_data_v1.zip (or data_raw/) into
+Pre-processes immutable grand_casablanca_master_data_v1.zip (or data_raw/)
+combined with versioned, provenance-tracked patches in data_enrichment/ into
 lightweight, validated static web assets under site/data/ for GitHub Pages.
-
-Honest cartography guarantees:
-- Missing / NaN numeric values are serialized as JSON null (never 0).
-- Zero-branch communes are explicitly flagged (is_unbanked = True) so
-  businesses_per_bank_branch = null is distinguished from missing data.
-- 63/69 GeoJSON polygon coverage is preserved cleanly alongside a full
-  69-commune table so the 6 non-polygon communes remain visible & searchable.
-- Grid column n_osm_shops_500m (constant 0 across all 12,080 rows) is excluded.
 """
 
 from __future__ import annotations
@@ -25,6 +18,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parent.parent
 ZIP_PATH = ROOT / "grand_casablanca_master_data_v1.zip"
 RAW_DIR = ROOT / "data_raw"
+ENRICH_DIR = ROOT / "data_enrichment"
 OUT_DIR = ROOT / "site" / "data"
 
 
@@ -83,7 +77,7 @@ def main() -> None:
     raw = ensure_raw_data()
     OUT_DIR.mkdir(parents=True, exist_ok=True)
 
-    # 1. Load source tables
+    # 1. Load immutable raw tables
     branches_df = pd.read_csv(raw / "01_branches_grand_casa.csv")
     communes_df = pd.read_csv(raw / "02_communes_rgph2024_grand_casa.csv")
     with (raw / "03_communes_grand_casa.geojson").open("r", encoding="utf-8") as f:
@@ -92,8 +86,38 @@ def main() -> None:
     re_df = pd.read_csv(raw / "05_realestate_res_comm_grand_casa_2026.csv")
     grid_df = pd.read_csv(raw / "06_grid_250m_grand_casa.csv")
 
-    # 2. Build communes lookup & GeoJSON (63 matched polygons + 69 full table)
-    geom_names = {ft["properties"]["commune_hcp"] for ft in communes_gj["features"]}
+    # 1b. Load versioned enrichment patches (raw stays untouched)
+    osm_patch_path = ENRICH_DIR / "communes_osm_patch.geojson"
+    extra_features = []
+    if osm_patch_path.is_file():
+        patch_gj = json.loads(osm_patch_path.read_text(encoding="utf-8"))
+        extra_features = patch_gj.get("features", [])
+
+    rgph_patch_map: dict[str, dict[str, Any]] = {}
+    rgph_patch_path = ENRICH_DIR / "rgph2014_hcp_patch.csv"
+    if rgph_patch_path.is_file():
+        rp = pd.read_csv(rgph_patch_path)
+        for _, r in rp.iterrows():
+            rgph_patch_map[str(r["commune_short"]).strip()] = {
+                "pop14": int(r["pop_rgph2014_verified"]),
+                "tier": str(r["confidence_tier"]),
+            }
+
+    branch_fix_map: dict[tuple[str, str], dict[str, Any]] = {}
+    br_patch_path = ENRICH_DIR / "branch_fixes.csv"
+    if br_patch_path.is_file():
+        bf = pd.read_csv(br_patch_path)
+        for _, r in bf.iterrows():
+            branch_fix_map[(str(r["brand"]).strip(), str(r["branch_name"]).strip())] = {
+                "lat": float(r["new_lat"]),
+                "lon": float(r["new_lon"]),
+                "tier": str(r["confidence_tier"]),
+            }
+
+    all_poly_features = list(communes_gj["features"]) + list(extra_features)
+    geom_names = {ft["properties"]["commune_hcp"] for ft in all_poly_features}
+
+    # 2. Build communes lookup & GeoJSON (69/69 matched polygons + 69 full table)
     commune_records: dict[str, dict[str, Any]] = {}
     communes_all: list[dict[str, Any]] = []
 
@@ -105,6 +129,15 @@ def main() -> None:
         pop24 = int(row["pop_rgph2024"])
         biz24 = int(row["hcp_businesses_2024"])
 
+        pop14 = clean_num(row["pop_rgph2014_est"])
+        cagr = clean_num(row["pop_cagr_2014_2024_pct"], 2)
+        cagr_src = "HCP_CSV" if cagr is not None else None
+
+        if cagr is None and key in rgph_patch_map:
+            pop14 = rgph_patch_map[key]["pop14"]
+            cagr = round(((pop24 / pop14) ** 0.1 - 1.0) * 100.0, 2)
+            cagr_src = f"HCP_RGPH2014_{rgph_patch_map[key]['tier']}"
+
         rec = {
             "id": key,
             "name": clean_str(row["commune_name_hcp"]),
@@ -112,10 +145,11 @@ def main() -> None:
             "type": clean_str(row["commune_type"]),
             "has_geom": key in geom_names,
             "pop24": pop24,
-            "pop14": clean_num(row["pop_rgph2014_est"]),
+            "pop14": pop14,
             "hh24": int(row["households_2024"]),
             "hh_size": clean_num(row["avg_household_size"], 2),
-            "cagr": clean_num(row["pop_cagr_2014_2024_pct"], 2),
+            "cagr": cagr,
+            "cagr_src": cagr_src,
             "work_age": clean_num(row["pct_working_age_15_59"], 1),
             "hi_edu": clean_num(row["pct_higher_education"], 1),
             "illit": clean_num(row["pct_illiteracy_10plus"], 1),
@@ -145,15 +179,20 @@ def main() -> None:
         communes_all.append(rec)
 
     joined_features = []
-    for idx, ft in enumerate(communes_gj["features"]):
+    seen_poly = set()
+    for idx, ft in enumerate(all_poly_features):
         props = ft["properties"]
         key = props["commune_hcp"]
         if key not in commune_records:
             raise ValueError(f"Unmatched GeoJSON commune: {key}")
+        if key in seen_poly:
+            continue
+        seen_poly.add(key)
         rec = dict(commune_records[key])
         rec["name_ar"] = clean_str(props.get("name_ar"))
         rec["clat"] = clean_num(props.get("centroid_lat"), 5)
         rec["clon"] = clean_num(props.get("centroid_lon"), 5)
+        rec["geom_src"] = "OSM_Patch_T1" if props.get("source_url") else "OSM_Base"
         joined_features.append(
             {
                 "type": "Feature",
@@ -170,13 +209,23 @@ def main() -> None:
     sz_comm_gj = write_json(OUT_DIR / "communes.geojson", communes_out)
     sz_comm_all = write_json(OUT_DIR / "communes_all.json", communes_all)
 
-    # 3. Build branches GeoJSON (1,356 features)
+    # 3. Build branches GeoJSON (1,356 features + cannibalisation + POI 500m + GPS fix)
     branch_features = []
     for idx, row in branches_df.iterrows():
         brand = clean_str(row["brand"]) or "Unknown"
+        bname = clean_str(row["branch_name"]) or brand
+        lat = float(row["lat"])
+        lon = float(row["lon"])
+        gps_patched = False
+        if (brand, bname) in branch_fix_map:
+            fix = branch_fix_map[(brand, bname)]
+            lat = fix["lat"]
+            lon = fix["lon"]
+            gps_patched = True
+
         props = {
             "id": idx + 1,
-            "name": clean_str(row["branch_name"]),
+            "name": bname,
             "brand": brand,
             "awb": brand == "Attijariwafa bank",
             "peer": clean_str(row["peer_group"]),
@@ -186,10 +235,15 @@ def main() -> None:
             "prov": clean_str(row["province"]),
             "ring": clean_str(row["urban_ring"]),
             "gps_t": int(row["gps_precision_tier"]),
+            "gps_fix": gps_patched,
+            "re_t": int(row["re_precision_tier"]),
             "pop500": clean_num(row["pop_500m_wp24"]),
             "pop1k": clean_num(row["pop_1000m_wp24"]),
             "bld500": clean_num(row["n_osm_buildings_500m"]),
             "d_same": clean_num(row["d_nearest_same_brand_m"]),
+            "n_same250": clean_num(row["n_same_brand_250m"]),
+            "n_same500": clean_num(row["n_same_brand_500m"]),
+            "n_same1k": clean_num(row["n_same_brand_1000m"]),
             "d_awb": clean_num(row["d_nearest_awb_m"]),
             "d_riv": clean_num(row["d_nearest_rival_m"]),
             "n_riv500": clean_num(row["n_rivals_500m"]),
@@ -197,6 +251,10 @@ def main() -> None:
             "n_gab500": clean_num(row["n_gab_500m"]),
             "n_wafa500": clean_num(row["n_wafacash_500m"]),
             "d_wafa": clean_num(row["d_nearest_wafacash_m"]),
+            "shops500": clean_num(row["n_shops_fb_500m"]),
+            "off500": clean_num(row["n_offices_500m"]),
+            "hlth500": clean_num(row["n_health_edu_500m"]),
+            "hot500": clean_num(row["n_hotels_500m"]),
             "d_tr": clean_num(row["d_nearest_rapid_transit_m"]),
             "tr_name": clean_str(row["nearest_transit_name"]),
             "tr_mode": clean_str(row["nearest_transit_mode"]),
@@ -209,6 +267,7 @@ def main() -> None:
             "wealth": clean_str(row["wealth_tier"]),
             "foot_m": clean_num(row["osrm_foot_dist_m"]),
             "foot_min": clean_num(row["osrm_foot_time_min"], 1),
+            "detour": clean_num(row["osrm_foot_detour_ratio"], 2),
             "car_m": clean_num(row["osrm_car_dist_m"]),
             "car_min": clean_num(row["osrm_car_time_min"], 1),
         }
@@ -219,7 +278,7 @@ def main() -> None:
                 "properties": props,
                 "geometry": {
                     "type": "Point",
-                    "coordinates": [round(float(row["lon"]), 5), round(float(row["lat"]), 5)],
+                    "coordinates": [round(lon, 5), round(lat, 5)],
                 },
             }
         )
@@ -319,7 +378,7 @@ def main() -> None:
         }
 
     meta = {
-        "dataset_version": "v1.0",
+        "dataset_version": "v1.1-enriched",
         "totals": {
             "branches": int(len(branches_df)),
             "awb_branches": int((branches_df["brand"] == "Attijariwafa bank").sum()),

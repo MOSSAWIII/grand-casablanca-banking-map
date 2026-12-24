@@ -6,6 +6,7 @@ import {
   fmtInt,
   fmtSignedPct,
   isMissing,
+  OVERLAY_CAT_LABELS,
   VIEW_CONFIG,
   WEALTH_COLORS,
 } from './config.js';
@@ -490,8 +491,9 @@ export class CasablancaMap {
       if (f.layer.id === 'branches-awb' || f.layer.id === 'branches-rivals') {
         html = `<strong>${escapeHtml(p.name || p.brand)}</strong><span class="tt-muted">${escapeHtml(p.brand)} · ${escapeHtml(p.comm)}</span>`;
       } else if (f.layer.id === 'transit-layer' || f.layer.id === 'poles-layer') {
-        const label = p.name || p.cat.replaceAll('_', ' ');
-        html = `<strong>${escapeHtml(label)}</strong><span class="tt-muted">${escapeHtml(p.cat.replaceAll('_', ' '))}</span>`;
+        const catLabel = OVERLAY_CAT_LABELS[p.cat] || p.cat.replaceAll('_', ' ');
+        const label = p.name || catLabel;
+        html = `<strong>${escapeHtml(label)}</strong><span class="tt-muted">${escapeHtml(catLabel)}</span>`;
       } else if (f.layer.id === 'grid-fill') {
         html = `<strong>${escapeHtml(p.commune)} (carreau 250 m)</strong><span class="tt-muted">Pop : ${fmtInt(Math.round(p.pop))} · Banque : ${fmtDist(p.dbank)}</span>`;
       } else if (f.layer.id === 'communes-fill') {

@@ -34,6 +34,9 @@ jobs:
       - name: Pre-process dataset into static web assets
         run: python scripts/prepare_data.py
 
+      - name: Run automated Data Quality & Completeness audit
+        run: python scripts/dq_audit.py
+
       - name: Run automated data-contract & integrity checks
         run: python scripts/verify_site.py
 

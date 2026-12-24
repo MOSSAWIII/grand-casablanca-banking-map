@@ -1,0 +1,173 @@
+#!/usr/bin/env python3
+"""
+Deterministic Data Quality & Completeness Auditor for Grand Casablanca Banking Map.
+Reads immutable data_raw/ + versioned data_enrichment/ + generated site/data/,
+validates provenance on all enrichment patches, computes completeness scorecards,
+enforces ratchet thresholds (dq/thresholds.json), and writes:
+  - site/data/dq_report.json (consumed by the live UI Scorecard)
+  - dq/anomalies_queue.json (open backlog for future AI-augmented hunting cycles)
+"""
+
+from __future__ import annotations
+
+import json
+import math
+from datetime import datetime, timezone
+from pathlib import Path
+
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parent.parent
+RAW_DIR = ROOT / "data_raw"
+ENRICH_DIR = ROOT / "data_enrichment"
+SITE_DATA = ROOT / "site" / "data"
+DQ_DIR = ROOT / "dq"
+THRESHOLDS_PATH = DQ_DIR / "thresholds.json"
+
+
+def haversine_km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
+    r = 6371.0
+    p1, p2 = math.radians(lat1), math.radians(lat2)
+    dp = math.radians(lat2 - lat1)
+    dl = math.radians(lon2 - lon1)
+    a = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
+    return 2 * r * math.asin(math.sqrt(a))
+
+
+def validate_enrichment_provenance() -> dict:
+    summary = {"osm_polygons_patched": 0, "rgph2014_patched": 0, "branch_gps_patched": 0}
+
+    osm_patch = ENRICH_DIR / "communes_osm_patch.geojson"
+    if osm_patch.is_file():
+        gj = json.loads(osm_patch.read_text(encoding="utf-8"))
+        for ft in gj.get("features", []):
+            pr = ft.get("properties", {})
+            for req in ("commune_hcp", "osm_id", "source_url", "retrieved_at", "confidence_tier"):
+                assert pr.get(req), f"Missing provenance '{req}' in communes_osm_patch.geojson"
+            summary["osm_polygons_patched"] += 1
+
+    rgph_patch = ENRICH_DIR / "rgph2014_hcp_patch.csv"
+    if rgph_patch.is_file():
+        df = pd.read_csv(rgph_patch)
+        for req in ("commune_short", "pop_rgph2014_verified", "confidence_tier", "source_url", "retrieved_at"):
+            assert req in df.columns and df[req].notna().all(), f"Missing provenance '{req}' in rgph2014_hcp_patch.csv"
+        summary["rgph2014_patched"] = int(len(df))
+
+    br_patch = ENRICH_DIR / "branch_fixes.csv"
+    if br_patch.is_file():
+        df = pd.read_csv(br_patch)
+        for req in ("branch_name", "brand", "new_lat", "new_lon", "confidence_tier", "source_url", "retrieved_at", "reason"):
+            assert req in df.columns and df[req].notna().all(), f"Missing provenance '{req}' in branch_fixes.csv"
+        summary["branch_gps_patched"] = int(len(df))
+
+    return summary
+
+
+def main() -> None:
+    DQ_DIR.mkdir(parents=True, exist_ok=True)
+    thresholds = json.loads(THRESHOLDS_PATH.read_text(encoding="utf-8"))
+    provenance = validate_enrichment_provenance()
+
+    communes_gj = json.loads((SITE_DATA / "communes.geojson").read_text(encoding="utf-8"))
+    communes_all = json.loads((SITE_DATA / "communes_all.json").read_text(encoding="utf-8"))
+    branches_gj = json.loads((SITE_DATA / "branches.geojson").read_text(encoding="utf-8"))
+    grid = json.loads((SITE_DATA / "grid_250m.json").read_text(encoding="utf-8"))
+    overlays_gj = json.loads((SITE_DATA / "overlays.geojson").read_text(encoding="utf-8"))
+
+    # Commune centroid lookup for GPS outlier detection (> 22 km from declared commune centroid)
+    centroids = {
+        ft["properties"]["id"]: (ft["properties"]["clat"], ft["properties"]["clon"])
+        for ft in communes_gj["features"]
+        if ft["properties"].get("clat") is not None
+    }
+
+    anomalies: list[dict] = []
+
+    # 1. Commune completeness
+    n_comm = len(communes_all)
+    n_geom = len(communes_gj["features"])
+    n_cagr = sum(1 for c in communes_all if c["cagr"] is not None)
+    n_unbanked = sum(1 for c in communes_all if c["unbanked"])
+
+    # 2. Branch quality & spatial outlier check
+    n_branches = len(branches_gj["features"])
+    n_awb = sum(1 for f in branches_gj["features"] if f["properties"]["awb"])
+    n_gps01 = sum(1 for f in branches_gj["features"] if f["properties"]["gps_t"] in (0, 1))
+    n_gps2 = n_branches - n_gps01
+    n_re_ok = sum(1 for f in branches_gj["features"] if f["properties"]["price_m2"] is not None)
+    n_re_missing = n_branches - n_re_ok
+
+    gps_outliers = []
+    for f in branches_gj["features"]:
+        p = f["properties"]
+        lon, lat = f["geometry"]["coordinates"]
+        if p["comm"] in centroids:
+            clat, clon = centroids[p["comm"]]
+            dist_km = haversine_km(lat, lon, clat, clon)
+            if dist_km > 22.0:
+                gps_outliers.append(
+                    {"branch": p["name"], "brand": p["brand"], "commune": p["comm"], "dist_km": round(dist_km, 1)}
+                )
+
+    for o in gps_outliers:
+        anomalies.append({"severity": "P0", "type": "GPS_OUTLIER", **o})
+    if n_gps2 > 0:
+        anomalies.append({"severity": "P2", "type": "GPS_TIER_2_COARSE", "count": n_gps2})
+    if n_re_missing > 0:
+        anomalies.append({"severity": "P2", "type": "UNMAPPED_REAL_ESTATE", "count": n_re_missing})
+
+    # 3. Reconciliation: branches in 01 vs 02
+    actual_counts: dict[str, int] = {}
+    for f in branches_gj["features"]:
+        cm = f["properties"]["comm"]
+        actual_counts[cm] = actual_counts.get(cm, 0) + 1
+    mismatches = sum(1 for c in communes_all if c["branches"] != actual_counts.get(c["id"], 0))
+
+    # 4. Grid reconciliation
+    grid_pop_sum = round(sum(grid["pop"]))
+    rgph_pop_sum = sum(c["pop24"] for c in communes_all)
+    grid_coverage_pct = round(grid_pop_sum / rgph_pop_sum * 100, 2)
+
+    gps01_pct = round(n_gps01 / n_branches * 100, 2)
+    re_pct = round(n_re_ok / n_branches * 100, 2)
+    geom_pct = round(n_geom / n_comm * 100, 1)
+    cagr_pct = round(n_cagr / n_comm * 100, 1)
+
+    report = {
+        "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "scorecard": {
+            "communes_polygons": {"covered": n_geom, "total": n_comm, "pct": geom_pct},
+            "communes_cagr_2014_2024": {"covered": n_cagr, "total": n_comm, "pct": cagr_pct},
+            "branches_gps_precision_t01": {"covered": n_gps01, "total": n_branches, "pct": gps01_pct},
+            "branches_realestate_2026": {"covered": n_re_ok, "total": n_branches, "pct": re_pct},
+            "grid_250m_pop_coverage": {"covered": grid_pop_sum, "total": rgph_pop_sum, "pct": grid_coverage_pct},
+            "branch_commune_reconciliation_mismatches": mismatches,
+            "gps_spatial_outliers": len(gps_outliers),
+            "communes_unbanked": n_unbanked,
+            "overlays_total": len(overlays_gj["features"]),
+        },
+        "enrichments_applied": provenance,
+        "open_anomalies_count": len(anomalies),
+    }
+
+    (SITE_DATA / "dq_report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    (DQ_DIR / "anomalies_queue.json").write_text(json.dumps(anomalies, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    # Enforce ratchet thresholds
+    assert n_geom >= thresholds["min_communes_with_geom"], f"Polygons {n_geom} < {thresholds['min_communes_with_geom']}"
+    assert n_cagr >= thresholds["min_communes_with_cagr"], f"CAGR {n_cagr} < {thresholds['min_communes_with_cagr']}"
+    assert n_branches == thresholds["exact_branches_total"], f"Branches {n_branches} != {thresholds['exact_branches_total']}"
+    assert n_awb == thresholds["exact_awb_branches"], f"AWB {n_awb} != {thresholds['exact_awb_branches']}"
+    assert len(gps_outliers) <= thresholds["max_gps_outliers"], f"GPS outliers: {gps_outliers}"
+    assert mismatches <= thresholds["max_branch_commune_mismatches"], f"Mismatches: {mismatches}"
+    assert gps01_pct >= thresholds["min_gps_tier01_pct"], f"GPS T0+T1 {gps01_pct}% < threshold"
+    assert re_pct >= thresholds["min_re_coverage_pct"], f"RE coverage {re_pct}% < threshold"
+
+    print(
+        f"[DQ PASS] Polygons: {n_geom}/{n_comm} ({geom_pct}%) | CAGR 14-24: {n_cagr}/{n_comm} ({cagr_pct}%) | "
+        f"GPS T0+1: {gps01_pct}% | RE 2026: {re_pct}% | GPS Outliers: {len(gps_outliers)} | Mismatches: {mismatches}"
+    )
+
+
+if __name__ == "__main__":
+    main()

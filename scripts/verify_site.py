@@ -58,7 +58,7 @@ def verify_data_contracts() -> None:
         assert ":NaN" not in raw_text and "Infinity" not in raw_text, f"Invalid JSON numeric literal in {fn}"
         total_bytes += len(raw_text.encode("utf-8"))
 
-    assert total_bytes < 2.5 * 1024 * 1024, f"Data payload too large: {total_bytes / 1024:.1f} KB"
+    assert total_bytes < 2.6 * 1024 * 1024, f"Data payload too large: {total_bytes / 1024:.1f} KB"
 
     communes_gj = json.loads((DATA / "communes.geojson").read_text(encoding="utf-8"))
     communes_all = json.loads((DATA / "communes_all.json").read_text(encoding="utf-8"))
@@ -67,7 +67,7 @@ def verify_data_contracts() -> None:
     overlays_gj = json.loads((DATA / "overlays.geojson").read_text(encoding="utf-8"))
     re_data = json.loads((DATA / "realestate_2026.json").read_text(encoding="utf-8"))
 
-    assert len(communes_gj["features"]) == 63, f"Expected 63 commune polygons, got {len(communes_gj['features'])}"
+    assert len(communes_gj["features"]) == 69, f"Expected 69 commune polygons, got {len(communes_gj['features'])}"
     assert len(communes_all) == 69, f"Expected 69 total communes, got {len(communes_all)}"
     assert len(branches_gj["features"]) == 1356, f"Expected 1356 branches, got {len(branches_gj['features'])}"
     awb_count = sum(1 for f in branches_gj["features"] if f["properties"]["awb"])
@@ -77,16 +77,16 @@ def verify_data_contracts() -> None:
     assert len(overlays_gj["features"]) == 922, f"Expected 922 overlays, got {len(overlays_gj['features'])}"
     assert len(re_data["neighborhoods"]) == 39, "Expected 39 real estate neighborhoods"
 
-    # Honest cartography checks
+    # Honest cartography & enriched completeness checks
     null_cagr = sum(1 for c in communes_all if c["cagr"] is None)
     unbanked = sum(1 for c in communes_all if c["unbanked"] is True)
-    assert null_cagr == 38, f"Expected 38 null CAGR communes, got {null_cagr}"
+    assert null_cagr == 0, f"Expected 0 null CAGR communes after RGPH 2014 enrichment, got {null_cagr}"
     assert unbanked == 28, f"Expected 28 unbanked communes, got {unbanked}"
     assert (SITE / ".nojekyll").is_file(), "Missing site/.nojekyll for GitHub Pages"
 
     print(
-        f"[PASS] Data contracts verified: 1,356 branches (239 AWB), 63/69 communes "
-        f"(38 null CAGR, 28 unbanked), 12,080 grid cells, {total_bytes/1024:.1f} KB total"
+        f"[PASS] Data contracts verified: 1,356 branches (239 AWB), 69/69 communes "
+        f"(69/69 CAGR, 28 unbanked), 12,080 grid cells, {total_bytes/1024:.1f} KB total"
     )
 
 

@@ -34,6 +34,7 @@ let communesGeo = null;
 let branchesGeo = null;
 let overlaysGeo = null;
 let realEstate = null;
+let dqReport = null;
 let casaMap = null;
 
 function showToast(msg) {
@@ -537,6 +538,24 @@ function bindControls() {
   });
 }
 
+function renderDqScorecard(dq) {
+  const el = document.getElementById('dq-scorecard-grid');
+  if (!el || !dq?.scorecard) return;
+  const s = dq.scorecard;
+  const cards = [
+    ['Polygones communes', `${s.communes_polygons.covered} / ${s.communes_polygons.total}`, `${s.communes_polygons.pct} %`],
+    ['TCAM RGPH 2014–2024', `${s.communes_cagr_2014_2024.covered} / ${s.communes_cagr_2014_2024.total}`, `${s.communes_cagr_2014_2024.pct} %`],
+    ['Précision GPS (Tier 0+1)', `${s.branches_gps_precision_t01.pct} %`, `${s.gps_spatial_outliers} outlier spatial`],
+    ['Couverture Immo 2026', `${s.branches_realestate_2026.pct} %`, `${s.branch_commune_reconciliation_mismatches} écart inter-tables`],
+  ];
+  el.innerHTML = cards
+    .map(
+      ([lbl, val, sub]) =>
+        `<div class="metric-card"><span class="m-lbl">${escapeHtml(lbl)}</span><span class="m-val">${escapeHtml(val)}</span><span class="m-sub">${escapeHtml(sub)}</span></div>`
+    )
+    .join('');
+}
+
 async function boot() {
   const initialCamera = readUrlHash();
 
@@ -547,27 +566,30 @@ async function boot() {
   });
 
   try {
-    const [mRes, cAllRes, cGeoRes, bRes, oRes, reRes] = await Promise.all([
+    const [mRes, cAllRes, cGeoRes, bRes, oRes, reRes, dqRes] = await Promise.all([
       fetch(`${BASE_PATH}data/meta.json`),
       fetch(`${BASE_PATH}data/communes_all.json`),
       fetch(`${BASE_PATH}data/communes.geojson`),
       fetch(`${BASE_PATH}data/branches.geojson`),
       fetch(`${BASE_PATH}data/overlays.geojson`),
       fetch(`${BASE_PATH}data/realestate_2026.json`),
+      fetch(`${BASE_PATH}data/dq_report.json`),
     ]);
 
-    if (![mRes, cAllRes, cGeoRes, bRes, oRes, reRes].every((r) => r.ok)) {
+    if (![mRes, cAllRes, cGeoRes, bRes, oRes, reRes, dqRes].every((r) => r.ok)) {
       throw new Error('Échec de chargement des fichiers statiques.');
     }
 
-    [meta, communesAll, communesGeo, branchesGeo, overlaysGeo, realEstate] = await Promise.all([
+    [meta, communesAll, communesGeo, branchesGeo, overlaysGeo, realEstate, dqReport] = await Promise.all([
       mRes.json(),
       cAllRes.json(),
       cGeoRes.json(),
       bRes.json(),
       oRes.json(),
       reRes.json(),
+      dqRes.json(),
     ]);
+    renderDqScorecard(dqReport);
 
     await casaMap.whenReady();
     casaMap.initDataLayers({ communesGeo, branchesGeo, overlaysGeo });

@@ -1,0 +1,2 @@
+branch_name,brand,old_lat,old_lon,new_lat,new_lon,confidence_tier,source_url,retrieved_at,reason
+El Gara [6220542],Al Barid Bank,33.37501,-7.99389,33.27636,-7.23170,T1_Official,https://nominatim.openstreetmap.org/search?q=El+Gara+Berrechid+Morocco,2026-12-24T12:34:00Z,Original coordinate fell 72 km west on coast near Azemmour instead of El Gara town center (Berrechid)

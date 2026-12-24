@@ -149,12 +149,24 @@ export function renderBranchInspector(b, reMedians) {
     </div>
 
     <div class="detail-block">
-      <h3>Repères immobiliers 2026</h3>
+      <h3>Cannibalisation interne &amp; Environnement (500 m)</h3>
+      <div class="kv-list">
+        ${kvRow('Même enseigne (250 m / 500 m / 1 km)', `${fmtInt(b.n_same250) ?? '0'} / ${fmtInt(b.n_same500) ?? '0'} / ${fmtInt(b.n_same1k) ?? '0'}`)}
+        ${kvRow('Commerces & restauration (500 m)', fmtInt(b.shops500))}
+        ${kvRow('Bureaux (500 m)', fmtInt(b.off500))}
+        ${kvRow('Santé & éducation (500 m)', fmtInt(b.hlth500))}
+        ${kvRow('Hôtels (500 m)', fmtInt(b.hot500))}
+      </div>
+    </div>
+
+    <div class="detail-block">
+      <h3>Repères immobiliers 2026 &amp; Fiabilité</h3>
       <div class="kv-list">
         ${kvRow('Quartier de référence', b.re_nb)}
         ${kvRow('Segment immobilier', WEALTH_LABELS[b.wealth] || b.wealth)}
         ${kvRow('Prix résidentiel (pouvoir d’achat)', isMissing(b.price_m2) ? null : `${fmtInt(b.price_m2)} MAD/m²`)}
         ${kvRow('Loyer résidentiel mensuel', isMissing(b.rent_m2) ? null : `${fmtDec(b.rent_m2)} MAD/m²`)}
+        ${kvRow('Précision GPS', b.gps_fix ? 'Corrigée & vérifiée (DQ T1)' : b.gps_t === 0 ? 'Exacte rue / POI (Tier 0)' : b.gps_t === 1 ? 'Quartier / voie (Tier 1)' : 'Approximative (Tier 2)')}
       </div>
     </div>
 
@@ -163,6 +175,7 @@ export function renderBranchInspector(b, reMedians) {
       <div class="kv-list">
         ${kvRow('Distance à pied', fmtDist(b.foot_m))}
         ${kvRow('Temps de marche', isMissing(b.foot_min) ? null : `${fmtDec(b.foot_min)} min`)}
+        ${kvRow('Ratio de détour piéton', isMissing(b.detour) ? null : `${fmtDec(b.detour)}×`)}
         ${kvRow('Distance en voiture', fmtDist(b.car_m))}
         ${kvRow('Temps de conduite', isMissing(b.car_min) ? null : `${fmtDec(b.car_min)} min`)}
       </div>

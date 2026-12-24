@@ -1,0 +1,11 @@
+{
+  "min_communes_with_geom": 69,
+  "min_communes_with_cagr": 69,
+  "exact_branches_total": 1356,
+  "exact_awb_branches": 239,
+  "max_gps_outliers": 0,
+  "max_branch_commune_mismatches": 0,
+  "min_gps_tier01_pct": 98.5,
+  "min_re_coverage_pct": 99.0,
+  "max_data_payload_kb": 2600
+}
