@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Pre-processes immutable grand_casablanca_master_data_v1.zip (or data_raw/)
+Pre-processes immutable source files in data_raw/
 combined with versioned, provenance-tracked patches in data_enrichment/ into
 lightweight, validated static web assets under site/data/ for GitHub Pages.
 """
@@ -9,14 +9,12 @@ from __future__ import annotations
 
 import json
 import math
-import zipfile
 from pathlib import Path
 from typing import Any
 
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
-ZIP_PATH = ROOT / "grand_casablanca_master_data_v1.zip"
 RAW_DIR = ROOT / "data_raw"
 ENRICH_DIR = ROOT / "data_enrichment"
 OUT_DIR = ROOT / "site" / "data"
@@ -31,13 +29,9 @@ def ensure_raw_data() -> Path:
         "05_realestate_res_comm_grand_casa_2026.csv",
         "06_grid_250m_grand_casa.csv",
     ]
-    if all((RAW_DIR / f).is_file() for f in required):
-        return RAW_DIR
-    if not ZIP_PATH.is_file():
-        raise FileNotFoundError(f"Missing both {RAW_DIR} and {ZIP_PATH}")
-    RAW_DIR.mkdir(parents=True, exist_ok=True)
-    with zipfile.ZipFile(ZIP_PATH, "r") as zf:
-        zf.extractall(RAW_DIR)
+    missing = [f for f in required if not (RAW_DIR / f).is_file()]
+    if missing:
+        raise FileNotFoundError(f"Missing raw files in {RAW_DIR}: {missing}")
     return RAW_DIR
 
 

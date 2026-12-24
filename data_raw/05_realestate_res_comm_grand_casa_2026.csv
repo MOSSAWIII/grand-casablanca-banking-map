@@ -1,0 +1,40 @@
+city,neighborhood,price_m2_min_mad,price_m2_max_mad,price_m2_mid_mad,rent_m2_min_mad,rent_m2_max_mad,rent_m2_mid_mad,source,rent_source,comm_rent_m2_mid_mad
+CASABLANCA,Anfa Supérieur / Ain Diab,22000,28000,25000,100.0,140.0,120.0,ReaConsult 2026,ReaConsult_Abraj_Observed,250.0
+CASABLANCA,CFC / Casa Finance City,19500,26500,23000,95.0,135.0,115.0,ReaConsult 2026,ReaConsult_Abraj_Observed,250.0
+CASABLANCA,Gauthier / Bd d Anfa,17000,21800,19400,85.0,115.0,100.0,ReaConsult 2026,ReaConsult_Abraj_Observed,250.0
+CASABLANCA,Racine / El Hank,16600,21600,19100,85.0,115.0,100.0,ReaConsult 2026,ReaConsult_Abraj_Observed,240.0
+CASABLANCA,Maarif / Palmier,14000,18400,16200,65.0,90.0,77.5,ReaConsult 2026,ReaConsult_Abraj_Observed,191.0
+CASABLANCA,Bourgogne / Oasis,14000,18000,16000,65.0,90.0,77.5,ReaConsult 2026,ReaConsult_Abraj_Observed,184.0
+CASABLANCA,Californie / Sidi Maarouf,10000,17000,13500,50.0,75.0,62.5,ReaConsult 2026,ReaConsult_Abraj_Observed,125.0
+CASABLANCA,2 Mars / Derb Sultan / Centre,10400,13800,12100,55.0,70.0,62.5,ReaConsult 2026,ReaConsult_Abraj_Observed,139.0
+CASABLANCA,Bouskoura / Ville Verte,9000,13000,11000,45.0,65.0,55.0,ReaConsult 2026,ReaConsult_Abraj_Observed,81.4
+CASABLANCA,Ain Sebaa / Roches Noires,8600,12000,10300,45.0,65.0,55.0,ReaConsult 2026,ReaConsult_Abraj_Observed,61.0
+CASABLANCA,Hay Hassani / Oulfa / Lissasfa,8500,11500,10000,40.0,55.0,47.5,ReaConsult 2026,ReaConsult_Abraj_Observed,173.0
+CASABLANCA,Sidi Moumen / Moulay Rachid / Sbata,6300,8500,7400,30.0,45.0,37.5,ReaConsult 2026,ReaConsult_Abraj_Observed,55.5
+MOHAMMEDIA,Quartier du Parc / Mannesmann,12900,16700,14800,62.0,80.0,71.0,ReaConsult 2026,ReaConsult_Abraj_Observed,105.1
+MOHAMMEDIA,La Siesta / Monica,11500,14900,13200,58.0,76.0,67.0,ReaConsult 2026,ReaConsult_Abraj_Observed,99.2
+MOHAMMEDIA,Centre-ville / Bd Mohammed VI,11200,14500,12850,63.0,81.0,72.0,ReaConsult 2026,ReaConsult_Abraj_Observed,106.6
+MOHAMMEDIA,Al Wafae / Facultes,10300,13400,11850,52.0,68.0,60.0,ReaConsult 2026,ReaConsult_Abraj_Observed,88.8
+MOHAMMEDIA,Kasba / Hay Salam / El Alia,8000,11600,9800,41.0,59.0,50.0,ReaConsult 2026,ReaConsult_Abraj_Observed,74.0
+MOHAMMEDIA,Hassania / El Bradaa,6000,9400,7700,30.0,48.0,39.0,ReaConsult 2026,ReaConsult_Abraj_Observed,57.7
+DAR BOUAZZA,Tamaris,10500,13600,12050,58.0,76.0,67.0,ReaConsult 2026,ReaConsult_Abraj_Observed,99.2
+DAR BOUAZZA,Ben Abid / Centre,7700,10000,8850,43.0,56.0,49.5,ReaConsult 2026,ReaConsult_Abraj_Observed,73.3
+DAR BOUAZZA,Errahma / Ouled Ahmed,5400,7000,6200,30.0,39.0,34.5,ReaConsult 2026,ReaConsult_Abraj_Observed,51.1
+CASABLANCA,Casablanca (Moyenne Ville),9000,16000,12500,50.0,80.0,65.0,Abraj 2026,ReaConsult_Abraj_Observed,96.2
+MOHAMMEDIA,Mohammedia (Moyenne Ville),8000,14000,11000,45.0,70.0,57.5,Abraj 2026,ReaConsult_Abraj_Observed,85.1
+BOUSKOURA,Bouskoura (Moyenne),9000,13000,11000,45.0,65.0,55.0,ReaConsult 2026,ReaConsult_Abraj_Observed,81.4
+DAR BOUAZZA,Dar Bouazza (Moyenne),7700,10000,8850,43.0,56.0,49.5,ReaConsult 2026,ReaConsult_Abraj_Observed,73.3
+BERRECHID,Berrechid (Moyenne Ville),4530,6128,5329,20.7,28.1,24.4,Yakeey 2026,Derived_5.5pct_Yield,36.1
+BENSLIMANE,Benslimane (Moyenne Ville),4876,6596,5736,22.4,30.2,26.3,Yakeey 2026,Derived_5.5pct_Yield,38.9
+BOUZNIKA,Bouznika (Moyenne Ville),6490,8780,7635,29.8,40.2,35.0,Yakeey 2026,Derived_5.5pct_Yield,51.8
+NOUACEUR,Nouaceur (Moyenne Ville),6248,8454,7351,28.6,38.8,33.7,Yakeey 2026,Derived_5.5pct_Yield,49.9
+MEDIOUNA,Mediouna (Moyenne Ville),4837,6545,5691,22.2,30.0,26.1,Yakeey 2026,Derived_5.5pct_Yield,38.6
+HAD SOUALEM,Soualem (Moyenne Ville),4678,6330,5504,21.4,29.0,25.2,Yakeey 2026,Derived_5.5pct_Yield,37.3
+SIDI RAHAL,Sidi Rahal (Moyenne Ville),6141,8309,7225,28.1,38.1,33.1,Yakeey 2026,Derived_5.5pct_Yield,49.0
+AIN HARROUDA,Ain Harrouda (Moyenne Ville),6588,8912,7750,30.2,40.8,35.5,Yakeey 2026,Derived_5.5pct_Yield,52.5
+BNI YAKHLEF,Bni Yakhlef (Moyenne Ville),4359,5897,5128,20.0,27.0,23.5,Yakeey 2026,Derived_5.5pct_Yield,34.8
+EL MANSOURIA,El Mansouria (Moyenne Ville),8978,12146,10562,41.1,55.7,48.4,Yakeey 2026,Derived_5.5pct_Yield,71.6
+TIT MELLIL,Tit Mellil (AlerteImmo 2026),5610,7589,6600,39.9,54.0,47.0,AlerteImmo Dec 2026 (229+77 annonces),Observed_Listing_Median,69.6
+DEROUA,Deroua (FeenWay 2026),5100,6899,6000,38.2,51.7,45.0,FeenWay 2026 (482 annonces),Observed_Listing_Median,66.6
+LAHRAOUYINE,Lahraouyine / Mediouna (Yakeey 2026),4837,6544,5691,22.2,30.0,26.1,Yakeey 2026 (Mediouna proxy),Derived_5.5pct_Yield,38.6
+OULAD SALAH,Oulad Salah / Nouaceur (Yakeey 2026),6248,8453,7351,28.6,38.8,33.7,Yakeey 2026 (Nouaceur proxy),Derived_5.5pct_Yield,49.9

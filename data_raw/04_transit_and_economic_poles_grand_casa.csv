@@ -1,0 +1,923 @@
+osm_id,layer,category,name,lat,lon
+n485940044,rapid_transit,rail_oncf,Gare Ennassim,33.517503,-7.65838
+n485949418,rapid_transit,rail_oncf,Mers Sultan,33.569746,-7.608796
+n1481425129,rapid_transit,rail_oncf,Gare de Bouznika,33.790228,-7.162071
+n1540573047,rapid_transit,rail_oncf,Facultés,33.54127,-7.649924
+n1867480200,rapid_transit,rail_oncf,Gare Skhirat,33.85455,-7.039286
+n2235605385,rapid_transit,tram_or_station,Boulevard Bahmad,33.594764,-7.586443
+n2235605392,rapid_transit,tram_or_station,Facultés Terminus,33.545812,-7.657178
+n2235605394,rapid_transit,tram_or_station,Ali Yata علي يعتة,33.591473,-7.569957
+n2235605401,rapid_transit,tram_or_station,Zenith,33.540737,-7.642815
+n2235605408,rapid_transit,tram_or_station,Bachkou,33.565237,-7.626854
+n2235605416,rapid_transit,tram_or_station,La Résistance,33.593449,-7.603162
+n2235605418,rapid_transit,tram_or_station,Sidi Abderrahmane,33.571956,-7.669382
+n2235605421,rapid_transit,tram_or_station,Facultés,33.545847,-7.65717
+n2235605426,rapid_transit,tram_or_station,Gare Oasis,33.554127,-7.631312
+n2235605430,rapid_transit,tram_or_station,Sidi Abderrahmane,33.571941,-7.669419
+n2235605431,rapid_transit,tram_or_station,Anciens Abattoirs,33.590991,-7.578581
+n2235605454,rapid_transit,tram_or_station,Hay Raja,33.576682,-7.548467
+n2235605472,rapid_transit,tram_or_station,Faculté de Médecine,33.574927,-7.625824
+n2235605474,rapid_transit,tram_or_station,Mekka,33.557824,-7.629831
+n2235605477,rapid_transit,tram_or_station,Cité de l'Air,33.568223,-7.664184
+n2235605483,rapid_transit,tram_or_station,Boulevard Bahmad,33.59483,-7.58649
+n2235605581,rapid_transit,tram_or_station,Littoral,33.580943,-7.6748
+n2235605616,rapid_transit,tram_or_station,Marche Central,33.5946,-7.612611
+n2235605622,rapid_transit,tram_or_station,Mohamed Zefzaf,33.582363,-7.508678
+n2235605636,rapid_transit,tram_or_station,Bachkou,33.565236,-7.626805
+n2235605643,rapid_transit,tram_or_station,Hôpital Sidi Moumen,33.576584,-7.517745
+n2235605648,rapid_transit,tram_or_station,Zenith,33.540771,-7.642804
+n2235605651,rapid_transit,tram_or_station,Avenue Hassan II,33.584116,-7.623041
+n2235605654,rapid_transit,tram_or_station,Ennassim,33.584866,-7.504731
+n2235605660,rapid_transit,tram_or_station,Hay Hassani,33.576567,-7.672926
+n2235605663,rapid_transit,tram_or_station,Hay Mohammadi,33.585634,-7.566729
+n2235605664,rapid_transit,tram_or_station,Cité de l'Air,33.568168,-7.664208
+n2235605681,rapid_transit,tram_or_station,Littoral,33.580937,-7.674844
+n2235605682,rapid_transit,tram_or_station,Centre de Maintenance,33.579532,-7.513126
+n2235605686,rapid_transit,tram_or_station,Hay Mohammadi,33.585596,-7.566824
+n2235605690,rapid_transit,tram_or_station,Attacharouk,33.574056,-7.52431
+n2235605694,rapid_transit,tram_or_station,Casa Voyageurs,33.590358,-7.591948
+n2235605718,rapid_transit,tram_or_station,La Résistance,33.593479,-7.603154
+n2235605719,rapid_transit,tram_or_station,Grande Ceinture,33.590407,-7.573765
+n2235605753,rapid_transit,tram_or_station,Abdelmoumen,33.570553,-7.625982
+n2235605755,rapid_transit,tram_or_station,Place des Nations Unies,33.595121,-7.618117
+n2235605765,rapid_transit,tram_or_station,Panoramique,33.547167,-7.631885
+n2235605781,rapid_transit,tram_or_station,Ghandi,33.568775,-7.644603
+n2235605791,rapid_transit,tram_or_station,Panoramique,33.547182,-7.631861
+n2235605803,rapid_transit,tram_or_station,Forces Auxilliaires,33.574729,-7.539451
+n2235605807,rapid_transit,tram_or_station,Sidi Moumen Terminus,33.586942,-7.501496
+n2235605809,rapid_transit,tram_or_station,Hay Hassani,33.576552,-7.672968
+n2235605816,rapid_transit,tram_or_station,Ghandi,33.568797,-7.644635
+n2235605817,rapid_transit,tram_or_station,Hay Raja,33.576635,-7.548512
+n2235605822,rapid_transit,tram_or_station,Avenue Hassan II,33.584125,-7.623075
+n2235605828,rapid_transit,tram_or_station,Ain Diab Plage,33.587432,-7.680807
+n2235605835,rapid_transit,tram_or_station,Mekka,33.557817,-7.629775
+n2235605840,rapid_transit,tram_or_station,Forces Auxilliaires,33.574681,-7.539461
+n2238332082,rapid_transit,tram_or_station,Chouhada,33.588496,-7.56777
+n2238332146,rapid_transit,tram_or_station,Chouhada,33.588544,-7.567694
+n2238332160,rapid_transit,tram_or_station,Casa Voyageurs,33.590318,-7.591981
+n2238332192,rapid_transit,tram_or_station,Place Al Yassir,33.592909,-7.59695
+n2238332258,rapid_transit,tram_or_station,Ibn Tachfine,33.580794,-7.563419
+n2238332260,rapid_transit,tram_or_station,Ibn Tachfine,33.580841,-7.563389
+n2238332263,rapid_transit,tram_or_station,Mohamed Diouri,33.593722,-7.607775
+n2238332342,rapid_transit,tram_or_station,Okba Ibn Nafii,33.572911,-7.532559
+n2238332361,rapid_transit,tram_or_station,Anciens Abattoirs,33.590946,-7.578587
+n2238332373,rapid_transit,tram_or_station,Mohamed Diouri,33.593688,-7.60776
+n2238332391,rapid_transit,tram_or_station,Place Al Yassir,33.592931,-7.596913
+n2238332442,rapid_transit,tram_or_station,Ali Yata علي يعتة,33.591424,-7.569951
+n2238332460,rapid_transit,tram_or_station,Grande Ceinture,33.590367,-7.573755
+n2238332466,rapid_transit,tram_or_station,Okba Ibn Nafii,33.572858,-7.532592
+n2238405493,rapid_transit,tram_or_station,Marche Central,33.594574,-7.612657
+n2238405596,rapid_transit,tram_or_station,Place des Nations Unies,33.595114,-7.618082
+n2238405601,rapid_transit,tram_or_station,Place Mohammed V,33.589638,-7.620009
+n2238447172,rapid_transit,tram_or_station,Faculté de Médecine,33.574915,-7.625773
+n2238447184,rapid_transit,tram_or_station,Les Hôpitaux,33.580016,-7.624839
+n2238447186,rapid_transit,tram_or_station,Les Hôpitaux,33.580008,-7.624808
+n2238483722,rapid_transit,tram_or_station,Gare Oasis,33.554312,-7.631175
+n2238483732,rapid_transit,tram_or_station,Abdelmoumen,33.570563,-7.625933
+n2238568797,rapid_transit,tram_or_station,Gare Casa Sud,33.541977,-7.650645
+n2238568803,rapid_transit,tram_or_station,Gare Casa Sud,33.541943,-7.650658
+n2238613690,rapid_transit,tram_or_station,Beauséjour,33.564339,-7.64792
+n2238613698,rapid_transit,tram_or_station,Beauséjour,33.56432,-7.64786
+n2238635740,rapid_transit,tram_or_station,Riviera,33.570944,-7.636355
+n2238635742,rapid_transit,tram_or_station,Riviera,33.570971,-7.636352
+n2248652103,rapid_transit,tram_or_station,Sidi Moumen Terminus,33.586973,-7.501547
+n2429582026,rapid_transit,rail_oncf,Casa Port الدار البيضاء الميناء,33.599382,-7.612313
+n2508393233,rapid_transit,tram_or_station,Ain Diab Plage,33.587419,-7.680853
+n3484336100,rapid_transit,tram_or_station,Abdellah Ben Cherif,33.565883,-7.660293
+n3484336101,rapid_transit,tram_or_station,Abdellah Ben Cherif,33.565862,-7.660312
+n3484336121,rapid_transit,tram_or_station,Anfa Clubs,33.561279,-7.653002
+n3484336128,rapid_transit,tram_or_station,Place Financière,33.562315,-7.660917
+n3484336159,rapid_transit,tram_or_station,Anfa Park,33.559766,-7.657472
+n3484336164,rapid_transit,tram_or_station,Anfa Park,33.559725,-7.657504
+n3484336168,rapid_transit,tram_or_station,Anfa Clubs,33.561278,-7.652972
+n3484336170,rapid_transit,tram_or_station,Place Financière,33.5623,-7.660874
+n3827702078,rapid_transit,rail_oncf,Berrechid برشيد,33.260205,-7.592453
+n4213171046,rapid_transit,tram_or_station,Terminus Kasbat Al Amine,33.533495,-7.685004
+n4215515532,rapid_transit,rail_oncf,النواصر,33.374268,-7.623807
+n4244309716,rapid_transit,tram_or_station,Derb Ghalef درب غلف,33.570037,-7.63167
+n4244309717,rapid_transit,tram_or_station,Derb Ghalef درب غلف,33.570068,-7.631664
+n4360005391,rapid_transit,tram_or_station,2 Mars,33.569098,-7.612706
+n4591181359,rapid_transit,tram_or_station,Place Mohammed V,33.589629,-7.619977
+n4591435479,rapid_transit,tram_or_station,Attacharouk,33.574095,-7.524317
+n4592227165,rapid_transit,tram_or_station,Centre de Maintenance,33.5795,-7.513102
+n4592227166,rapid_transit,tram_or_station,Ennassim,33.584847,-7.504711
+n4592227167,rapid_transit,tram_or_station,Hôpital Sidi Moumen,33.576549,-7.517723
+n4592227168,rapid_transit,tram_or_station,Mohamed Zefzaf,33.582334,-7.508656
+n4686787790,rapid_transit,tram_or_station,Aéroport Mohammed V,33.374273,-7.580718
+n4717157258,rapid_transit,rail_oncf,Laassilate,33.364355,-7.794025
+n5327871967,rapid_transit,tram_or_station,Abou Dhar al-Ghifari,33.606608,-7.518045
+n5327872002,rapid_transit,tram_or_station,Kissariat Hay Mohammadi,33.587099,-7.563555
+n5327872136,rapid_transit,tram_or_station,Derb Milan,33.571966,-7.580742
+n5599986587,rapid_transit,tram_or_station,Anoual,33.569421,-7.624931
+n5599986588,rapid_transit,tram_or_station,L'Hermitage,33.569196,-7.617907
+n5599986590,rapid_transit,tram_or_station,El Fida,33.566494,-7.607259
+n5599986591,rapid_transit,tram_or_station,Place Sraghna,33.569612,-7.602143
+n5599986592,rapid_transit,tram_or_station,Derb Sultan,33.572125,-7.595833
+n5599986593,rapid_transit,tram_or_station,Hay el Farah,33.57166,-7.586345
+n5599986595,rapid_transit,tram_or_station,Cimetière Achouhada,33.576575,-7.574412
+n5599986596,rapid_transit,tram_or_station,Hay Adil,33.579239,-7.568144
+n5599986597,rapid_transit,tram_or_station,Mdakra,33.581196,-7.563404
+n5599986598,rapid_transit,tram_or_station,Carrières Centrales,33.592731,-7.564447
+n5599986599,rapid_transit,tram_or_station,Dar Lamane,33.593776,-7.557455
+n5599986600,rapid_transit,tram_or_station,Al Wifaq,33.595709,-7.537881
+n5599986601,rapid_transit,tram_or_station,Al Aman,33.599192,-7.532763
+n5599986602,rapid_transit,tram_or_station,Préfecture d'Aïn-Sebaâ,33.60212,-7.52993
+n5599987244,rapid_transit,tram_or_station,Gare d'Aïn-Sebaâ,33.607424,-7.524306
+n5599987245,rapid_transit,tram_or_station,Terminus Sidi Bernoussi,33.610086,-7.509819
+n5977956517,rapid_transit,tram_or_station,,33.609536,-7.510467
+n5977956525,rapid_transit,tram_or_station,,33.60994,-7.510303
+n6128450133,rapid_transit,tram_or_station,Al Laymoun,33.540095,-7.66636
+n6128450134,rapid_transit,tram_or_station,Lissasfa Terminus,33.535051,-7.670077
+n6128450146,rapid_transit,tram_or_station,Lissasfa Terminus,33.535047,-7.670035
+n6128450147,rapid_transit,tram_or_station,Al Laymoun,33.540079,-7.666338
+n6205371673,rapid_transit,tram_or_station,,33.606176,-7.573273
+n6205371674,rapid_transit,rail_oncf,Sidi Maârouf,33.512721,-7.660889
+n6315414385,rapid_transit,tram_or_station,STCR  casa voyageurs,33.588892,-7.586482
+n6429440057,rapid_transit,tram_or_station,El Fida,33.566522,-7.607288
+n6429440058,rapid_transit,tram_or_station,Place Sraghna,33.569655,-7.602182
+n6429440059,rapid_transit,tram_or_station,Derb Sultan,33.57217,-7.59585
+n6429440060,rapid_transit,tram_or_station,Hay el Farah,33.571709,-7.586372
+n6429440061,rapid_transit,tram_or_station,Cimetière Achouhada,33.576621,-7.574437
+n6429440062,rapid_transit,tram_or_station,Hay Adil,33.579285,-7.568157
+n6429440063,rapid_transit,tram_or_station,Mdakra,33.581255,-7.563452
+n6429440064,rapid_transit,tram_or_station,Carrières Centrales,33.592771,-7.564462
+n6429440065,rapid_transit,tram_or_station,Préfecture d'Aïn-Sebaâ,33.602105,-7.529968
+n6429440066,rapid_transit,tram_or_station,Gare d'Aïn-Sebaâ,33.607449,-7.524342
+n6429440586,rapid_transit,tram_or_station,Terminus Sidi Bernoussi,33.61012,-7.509833
+n6429440587,rapid_transit,tram_or_station,,33.609979,-7.510295
+n6429440611,rapid_transit,tram_or_station,Abou Dhar al-Ghifari,33.606648,-7.51807
+n6429440694,rapid_transit,tram_or_station,Al Aman,33.599219,-7.532794
+n6429440707,rapid_transit,tram_or_station,Al Wifaq,33.595744,-7.537907
+n6429440745,rapid_transit,tram_or_station,Dar Lamane,33.593821,-7.557467
+n6429440773,rapid_transit,tram_or_station,Kissariat Hay Mohammadi,33.587089,-7.563597
+n6429440854,rapid_transit,tram_or_station,Derb Milan,33.571997,-7.580719
+n6429440986,rapid_transit,tram_or_station,2 Mars,33.569144,-7.612695
+n6429441007,rapid_transit,tram_or_station,L'Hermitage,33.569238,-7.617904
+n6429441024,rapid_transit,tram_or_station,Anoual,33.569463,-7.624926
+n7055155496,rapid_transit,rail_oncf,Casa Voyageurs,33.590357,-7.589664
+n10127198114,rapid_transit,tram_or_station,Casa Port,33.598281,-7.611946
+n10127198115,rapid_transit,tram_or_station,Casa Port,33.598241,-7.611962
+n10127198116,rapid_transit,tram_or_station,Mohamed Smiha,33.593183,-7.608704
+n10127222017,rapid_transit,tram_or_station,Mohamed Smiha,33.593163,-7.608734
+n10127222018,rapid_transit,tram_or_station,Place de la Victoire,33.588338,-7.608543
+n10127222019,rapid_transit,tram_or_station,Place de la Victoire,33.588324,-7.608579
+n10127222020,rapid_transit,tram_or_station,Zerktouni,33.584918,-7.605946
+n10127222021,rapid_transit,tram_or_station,Zerktouni,33.584968,-7.605927
+n10127222022,rapid_transit,tram_or_station,Habous,33.57897,-7.600729
+n10127222023,rapid_transit,tram_or_station,Habous,33.578952,-7.600691
+n10127222024,rapid_transit,tram_or_station,Garage Allal,33.576005,-7.599135
+n10127222025,rapid_transit,tram_or_station,Garage Allal,33.576057,-7.599121
+n10127222026,rapid_transit,tram_or_station,Derb Tolba,33.571209,-7.596821
+n10127222027,rapid_transit,tram_or_station,Derb Tolba,33.571214,-7.596787
+n10127222028,rapid_transit,tram_or_station,Abou Chouaib Doukkali,33.561777,-7.594749
+n10127222029,rapid_transit,tram_or_station,Abou Chouaib Doukkali,33.561773,-7.594782
+n10127222030,rapid_transit,tram_or_station,Derb Chorfa,33.566463,-7.595604
+n10127222031,rapid_transit,tram_or_station,Derb Chorfa,33.566525,-7.595567
+n10127222032,rapid_transit,tram_or_station,Ifriquia,33.554975,-7.592594
+n10127222033,rapid_transit,tram_or_station,Ifriquia,33.554962,-7.592659
+n10127222034,rapid_transit,tram_or_station,Dar Touzani,33.548927,-7.586488
+n10127222035,rapid_transit,tram_or_station,Dar Touzani,33.548905,-7.586563
+n10127222037,rapid_transit,tram_or_station,Mohammed VI,33.543577,-7.580824
+n10127222042,rapid_transit,tram_or_station,Essahraoui,33.555847,-7.547638
+n10127222043,rapid_transit,tram_or_station,Essahraoui,33.555849,-7.547578
+n10127222044,rapid_transit,tram_or_station,Avenue du 10 Mars 1982,33.551886,-7.550863
+n10127222045,rapid_transit,tram_or_station,Avenue du 10 Mars 1982,33.551887,-7.550797
+n10127222046,rapid_transit,tram_or_station,Hay El Wahda,33.544696,-7.548892
+n10127222047,rapid_transit,tram_or_station,Hay El Wahda,33.544733,-7.548918
+n10127222048,rapid_transit,tram_or_station,Lalla Meriem,33.557045,-7.558427
+n10127222049,rapid_transit,tram_or_station,Lalla Meriem,33.557015,-7.558392
+n10127222050,rapid_transit,tram_or_station,Jardin Alesco,33.550711,-7.56882
+n10127222051,rapid_transit,tram_or_station,Jardin Alesco,33.550698,-7.568778
+n10963462857,rapid_transit,tram_or_station,Mohamed Joudar,33.568401,-7.536243
+n10963462858,rapid_transit,tram_or_station,Mohamed Joudar,33.568431,-7.536277
+n10963477163,rapid_transit,tram_or_station,Place de la Victoire,33.588867,-7.608198
+n10963477164,rapid_transit,tram_or_station,La Gironde,33.58777,-7.601212
+n10963477165,rapid_transit,tram_or_station,La Gironde,33.587788,-7.601165
+n10963477166,rapid_transit,tram_or_station,Ifni,33.584767,-7.598133
+n10963477167,rapid_transit,tram_or_station,Ifni,33.584805,-7.598129
+n10963477168,rapid_transit,tram_or_station,Aïn Borja,33.580367,-7.591909
+n10963477169,rapid_transit,tram_or_station,Aïn Borja,33.580375,-7.591855
+n10963477170,rapid_transit,tram_or_station,Gare Routière Ouled Ziane,33.576101,-7.585892
+n10963477171,rapid_transit,tram_or_station,Gare Routière Ouled Ziane,33.576138,-7.58586
+n10963477172,rapid_transit,tram_or_station,Hay Tissir,33.572404,-7.580577
+n10963477173,rapid_transit,tram_or_station,Hay Tissir,33.57245,-7.58058
+n10963477174,rapid_transit,tram_or_station,Jardin Chtaiba,33.565306,-7.570957
+n10963477175,rapid_transit,tram_or_station,Jardin Chtaiba,33.565337,-7.570928
+n10963477176,rapid_transit,tram_or_station,Nil,33.566555,-7.564823
+n10963477177,rapid_transit,tram_or_station,Nil,33.566565,-7.564792
+n10963477178,rapid_transit,tram_or_station,Hay Salama,33.568057,-7.558767
+n10963477179,rapid_transit,tram_or_station,Hay Salama,33.568034,-7.558675
+n10963477180,rapid_transit,tram_or_station,Mohamed Bouziane,33.563879,-7.554566
+n10963477181,rapid_transit,tram_or_station,Mohamed Bouziane,33.563913,-7.554539
+n10963477182,rapid_transit,tram_or_station,Hay El Falah,33.56324,-7.547951
+n10963477183,rapid_transit,tram_or_station,Hay El Falah,33.563248,-7.547983
+n10963477184,rapid_transit,tram_or_station,Faculté de Ben M'Sick,33.566079,-7.543007
+n10963477185,rapid_transit,tram_or_station,Faculté de Ben M'Sick,33.566089,-7.543059
+n10963477186,rapid_transit,tram_or_station,Moulay Rachid,33.571519,-7.531283
+n10963477187,rapid_transit,tram_or_station,Moulay Rachid,33.571492,-7.531258
+n10963477188,rapid_transit,tram_or_station,Zone industrielle,33.570794,-7.524187
+n10963477189,rapid_transit,tram_or_station,Zone industrielle,33.570819,-7.524116
+n10963477190,rapid_transit,tram_or_station,Mohammed Erradi,33.569257,-7.518228
+n10963477191,rapid_transit,tram_or_station,Mohammed Erradi,33.569215,-7.518203
+n11050720827,rapid_transit,tram_or_station,Abdessalam Ennaciri,33.548374,-7.572616
+n11050720828,rapid_transit,tram_or_station,Abdessalam Ennaciri,33.5484,-7.572665
+n11050720829,rapid_transit,tram_or_station,6 Novembre 1975,33.546416,-7.575941
+n11050720830,rapid_transit,tram_or_station,6 Novembre 1975,33.546414,-7.576027
+n11220851565,rapid_transit,tram_or_station,نهاية طريق الترام,33.587975,-7.499781
+n11333160669,rapid_transit,tram_or_station,,33.59606,-7.611435
+n11630739028,rapid_transit,tram_or_station,,33.609545,-7.510525
+n11630739036,rapid_transit,tram_or_station,,33.609727,-7.511087
+n11954370885,rapid_transit,tram_or_station,Police Tramway,33.565734,-7.626977
+n11992660875,rapid_transit,rail_oncf,Zenata,33.659428,-7.418843
+n11992660876,rapid_transit,rail_oncf,El Mansouria,33.737317,-7.280916
+n12101757865,rapid_transit,rail_oncf,Mohammedia,33.695668,-7.387676
+n12144692152,rapid_transit,tram_or_station,Pastrama,33.587263,-7.638466
+n12173906766,rapid_transit,rail_oncf,Casa Voyageurs,33.58982,-7.590277
+n12173906767,rapid_transit,rail_oncf,Laassilate,33.364343,-7.793831
+n12182250868,rapid_transit,tram_or_station,Terminus Kasbat Al Amine,33.533635,-7.68492
+n12188302082,rapid_transit,rail_oncf,Casa Port,33.598992,-7.612029
+n12188628879,rapid_transit,rail_oncf,Bouskoura,33.461272,-7.651744
+n12197144355,rapid_transit,tram_or_station,Technopark,33.544611,-7.638096
+n12197144356,rapid_transit,tram_or_station,Technopark,33.544597,-7.63807
+n12202794581,rapid_transit,rail_oncf,Casa Voyageurs,33.589996,-7.590047
+n12212880493,rapid_transit,tram_or_station,Mohammed VI,33.543538,-7.580809
+n12212952901,rapid_transit,tram_or_station,Parc de la Ligue Arabe,33.588146,-7.622042
+n12212952902,rapid_transit,tram_or_station,Parc de la Ligue Arabe,33.588076,-7.622068
+n12212952903,rapid_transit,tram_or_station,Mers Sultan,33.587842,-7.617066
+n12212952904,rapid_transit,tram_or_station,Mers Sultan,33.587872,-7.617107
+n12212952905,rapid_transit,tram_or_station,Jabar Ibn Hayane,33.588824,-7.60771
+n12212952906,rapid_transit,tram_or_station,Jabar Ibn Hayane,33.588768,-7.60774
+n12335229618,rapid_transit,rail_oncf,Boufarrouj بو فروج,33.195119,-7.615475
+n12343533989,rapid_transit,rail_oncf,Aeroport Mohammed V,33.374123,-7.578588
+n13006174973,rapid_transit,tram_or_station,Agence casavoyageurs casatramway,33.590185,-7.590912
+n13006210826,rapid_transit,tram_or_station,CTM mohammed V,33.595795,-7.610107
+n13006243854,rapid_transit,tram_or_station,Agence Achouhada tramway,33.588701,-7.567595
+n13271307132,rapid_transit,tram_or_station,Gare Maritime de Casablanca المحطة البحرية للدار البيضاء,33.615159,-7.602501
+n13427453625,rapid_transit,rail_oncf,Aïn-Sebaâ,33.608569,-7.524147
+n14008729905,rapid_transit,rail_oncf,Gare TGV Aéroport international Mohammed V محطة القطار فائق السرعة مطار محمد الخامس الدولي,33.383744,-7.607829
+n14008729906,rapid_transit,tram_or_station,Gare TGV Aéroport international Mohammed V محطة القطار فائق السرعة مطار محمد الخامس الدولي,33.383691,-7.607744
+n14505261853,rapid_transit,tram_or_station,Idriss El Allam,33.56082,-7.551942
+n14505261854,rapid_transit,tram_or_station,Idriss El Allam,33.560714,-7.55197
+n14505261855,rapid_transit,tram_or_station,Driss El Harti,33.560981,-7.551882
+n14505261856,rapid_transit,tram_or_station,Driss El Harti,33.560877,-7.551918
+n2121564108,economic_pole,mall,Alpha 55,33.588987,-7.618344
+n2382145125,economic_pole,mall,Kiabi,33.537771,-7.643134
+n2902579703,economic_pole,hospital,Centre consultation et traitement dentaires,33.573077,-7.620601
+n2903627419,economic_pole,mall,Anoual Capital Centre,33.569159,-7.626351
+n2916714198,economic_pole,mall,Centre commercial Sorour,33.591737,-7.62701
+n3908234058,economic_pole,university,كلية العلوم و التقنيات المحمدية,33.706402,-7.353347
+n3908234585,economic_pole,university,Université hassan II,33.703007,-7.373866
+n4057991325,economic_pole,hospital,Hôpital Sidi Othmane,33.558542,-7.573301
+n5422740635,economic_pole,university,TBS - Toulouse Business School,33.535192,-7.64026
+n5422740637,economic_pole,university,ESIG,33.535292,-7.639798
+n5636207705,economic_pole,hospital,Clinique les princes مصحة الأمراء,33.587862,-7.61957
+n6411403481,economic_pole,hospital,Laboratory,33.5355,-7.725621
+n6433075914,economic_pole,mall,Centre Commercial Had Soualem,33.417774,-7.853347
+n6433096080,economic_pole,mall,BIM Had Soualem,33.41937,-7.851477
+n6575655585,economic_pole,university,ENSAM Casablanca,33.559396,-7.56616
+n7168679411,economic_pole,hospital,Hospital CNSS,33.610752,-7.500803
+n7728916299,economic_pole,hospital,Urgences,33.549182,-7.485296
+n7853259084,economic_pole,hospital,,33.614087,-7.126414
+n7853395645,economic_pole,university,Lycee Charif Al Idrissi,33.604676,-7.10675
+n7853414602,economic_pole,university,مدرسة تكوين المعلمين,33.606954,-7.110952
+n8755743384,economic_pole,university,Ecole Polytechnique de Casablanca,33.545617,-7.663752
+n8756483702,economic_pole,university,Faculté des sciences Aïn-Chock,33.545402,-7.656563
+n8758981928,economic_pole,mall,Bogos .ma,33.56192,-7.59171
+n8758981929,economic_pole,mall,atat Janat,33.562112,-7.591409
+n9613551606,economic_pole,hospital,Clinical Les Fleurs,33.581587,-7.622023
+n9983928969,economic_pole,hospital,,33.855121,-7.03393
+n9985889508,economic_pole,hospital,,33.841194,-7.047727
+n10073064473,economic_pole,hospital,Centre d'Hémodialyse,33.630864,-7.134853
+n10073071769,economic_pole,hospital,Centre Hospitalier Provincial de Benslimane,33.630421,-7.134626
+n11045850259,economic_pole,hospital,Kiné oum & co,33.540311,-7.55099
+n11214370265,economic_pole,hospital,مستشفى مولاي الحسن,33.604603,-7.634032
+n12381200814,economic_pole,mall,Anfaplace Mall,33.598333,-7.664251
+n12794329314,economic_pole,university,École Supérieure d’Ingénierie de la Santé et Management de Projets,33.592148,-7.637985
+n12878733295,economic_pole,university,Université Mohammed VI des Sciences de la Santé ⵜⴰⵙⴷⴰⵡⵉⵜ ⵎⵓⵃⴰⵎⵎⴷ ⵡⵉⵙⵙ ⵚⴹⵉⵚ ⵏ ⵜⵓⵙⵏⵉⵡⵉⵏ ⴷ ⵜⴷⵓⵙⵉ جامعة محمد السادس للعلوم والصحة,33.585861,-7.627656
+n12915652612,economic_pole,hospital,Hôpital Privé International de Casablanca المستشفى الخاص الدولي للدار البيضاء,33.581978,-7.64031
+n12921746833,economic_pole,mall,Ghandi Mall,33.574413,-7.650335
+n13006074098,economic_pole,hospital,Groupe Akdital,33.560681,-7.629328
+n13073335847,economic_pole,university,Institut Supérieur du Génie Appliqué المعهد العالي للهندسة التطبيقية,33.585109,-7.644844
+n13107612252,economic_pole,university,Université Mundiapolis,33.581138,-7.633562
+n13179386469,economic_pole,hospital,Clinique Attal,33.55864,-7.637683
+n13192337322,economic_pole,university,École Marocaine des Sciences de l'Ingénieur,33.583588,-7.642456
+n13205221671,economic_pole,hospital,Clinique Socrate,33.578806,-7.647201
+n13235327145,economic_pole,mall,Californie Mall,33.544704,-7.640508
+n13309605688,economic_pole,mall,Sela Park,33.508584,-7.669957
+n13852171718,economic_pole,university,ISMALA,33.382229,-7.567716
+n13852186612,economic_pole,university,Mundiapolis Nouaceur,33.381689,-7.569606
+n13920299775,economic_pole,hospital,Clinique Taha مصحة طه,33.555929,-7.625772
+n13948452263,economic_pole,university,Institut Supérieur du Génie Appliqué المعهد العلي للهندسة التطبيقية,33.579473,-7.614885
+n13957960229,economic_pole,mall,قسار‏ية المامون,33.590093,-7.644275
+n14156541786,economic_pole,mall,Centre Commercial Al Omaraa,33.530081,-7.648752
+n14357429950,economic_pole,mall,Centre Commercial El Wassia,33.585762,-7.635004
+a116432762,economic_pole,landuse_industrial,Port de Casablanca ميناء الدار البيضاء,33.607462,-7.602474
+a116433496,economic_pole,landuse_industrial,Raffinerie de Mohammedia,33.686472,-7.422541
+a116806592,economic_pole,landuse_industrial,Total طوطال,33.675574,-7.406681
+a116806606,economic_pole,landuse_industrial,,33.671634,-7.414551
+a117568622,economic_pole,landuse_industrial,,33.688569,-7.397055
+a117568684,economic_pole,landuse_industrial,,33.684399,-7.407374
+a121785806,economic_pole,landuse_industrial,,33.716278,-7.39598
+a174834698,economic_pole,landuse_industrial,,33.604592,-7.475879
+a174834770,economic_pole,landuse_industrial,,33.612927,-7.465549
+a255373744,economic_pole,landuse_industrial,,33.367522,-7.56819
+a255503892,economic_pole,landuse_commercial,,33.380826,-7.568514
+a263805882,economic_pole,landuse_industrial,Centrale thermique de Tit Mellil,33.541875,-7.501961
+a281309692,economic_pole,university,Université Hassan II Ain Chock جامعة الحسن الثاني عين الشق,33.541868,-7.659645
+a281309718,economic_pole,university,Ecole Supérieure des Industries du Textile et de l'Habiillement,33.53993,-7.664338
+a281309730,economic_pole,university,École Nationale Supérieure d'Électricité et de Mécanique,33.539764,-7.657179
+a281309732,economic_pole,university,Institut Supérieur d'Etudes Maritimes,33.545853,-7.653963
+a281309734,economic_pole,university,École Normale Supérieure,33.537948,-7.659258
+a281309738,economic_pole,university,École Supérieure de Technologie Casablanca,33.541354,-7.655146
+a281309746,economic_pole,university,École Hassania des Travaux Publics المدرسة الحسنية للأشغال العمومية,33.547385,-7.650844
+a281314996,economic_pole,landuse_commercial,Casablanca Technopark,33.543052,-7.640774
+a301558400,economic_pole,hospital,Centre Hospitalier Universitaire Ibn Rochd المركز الإستشفائي الجامعي إبن رشد,33.577942,-7.620962
+a331103606,economic_pole,landuse_industrial,,33.676093,-7.432135
+a331103614,economic_pole,landuse_industrial,,33.673967,-7.439505
+a348855304,economic_pole,landuse_industrial,,33.797125,-7.155966
+a349160394,economic_pole,mall,Morocco Mall,33.576325,-7.706228
+a13322519,economic_pole,landuse_industrial,MidParc,33.375686,-7.564212
+a372485148,economic_pole,landuse_industrial,Zone Industriele de Sidi Bernoussi,33.624166,-7.506891
+a409319488,economic_pole,landuse_industrial,,33.440286,-7.645336
+a414249410,economic_pole,landuse_industrial,Zone Industrielle Had Soualem,33.418272,-7.842959
+a428535618,economic_pole,university,Faculté de Médecine et de Pharmacie de Casablanca,33.574568,-7.6223
+a428602790,economic_pole,landuse_industrial,Centre De Maintenance Tramway,33.57879,-7.516286
+a428971868,economic_pole,landuse_commercial,Joutia de Derb Ghallef جوطية درب غلف,33.570987,-7.630058
+a432035422,economic_pole,landuse_industrial,Lafarge,33.367427,-7.748747
+a445606742,economic_pole,hospital,,33.557712,-7.623844
+a459409022,economic_pole,hospital,Polyclinique CNSS Ziraoui,33.594311,-7.635771
+a464341768,economic_pole,landuse_industrial,Abattoir,33.54946,-7.552357
+a468385522,economic_pole,landuse_industrial,,33.495808,-7.720568
+a486861106,economic_pole,hospital,Clinique Le Littoral,33.581263,-7.67521
+a490089964,economic_pole,landuse_commercial,,33.503336,-7.630064
+a497196534,economic_pole,landuse_industrial,,33.420045,-7.642809
+a500853286,economic_pole,hospital,Hopital 20 Aout,33.575126,-7.621053
+a503607932,economic_pole,landuse_industrial,Zone Industrielle Berrechid,33.241764,-7.593258
+a505086860,economic_pole,landuse_industrial,Zone Industrielle Al Azhar,33.600543,-7.499424
+a505087032,economic_pole,landuse_industrial,,33.596866,-7.540916
+a523944146,economic_pole,landuse_industrial,,33.531222,-7.667922
+a523944148,economic_pole,landuse_industrial,,33.520178,-7.65491
+a523944166,economic_pole,landuse_industrial,,33.530329,-7.664335
+a523944196,economic_pole,landuse_industrial,,33.50466,-7.708604
+a523944200,economic_pole,landuse_industrial,,33.506125,-7.661517
+a524296736,economic_pole,landuse_industrial,,33.593645,-7.483674
+a524296744,economic_pole,landuse_industrial,Zone Industrielle Chellalate,33.63598,-7.434217
+a524296748,economic_pole,landuse_industrial,,33.596536,-7.489781
+a524296798,economic_pole,landuse_industrial,,33.592813,-7.477846
+a524296804,economic_pole,landuse_industrial,,33.603656,-7.470539
+a524296808,economic_pole,landuse_industrial,,33.634016,-7.472069
+a524296842,economic_pole,landuse_industrial,,33.690751,-7.392272
+a525368414,economic_pole,landuse_industrial,Eddik,33.239428,-7.585963
+a529286958,economic_pole,hospital,Hopital 20 Aout,33.574576,-7.619916
+a571146550,economic_pole,university,Faculté de Aïn Sebaa,33.593352,-7.531757
+a573370806,economic_pole,hospital,Polyclinique de la Sécurité sociale,33.570767,-7.62307
+a581205942,economic_pole,landuse_industrial,,33.596746,-7.579102
+a583572280,economic_pole,landuse_industrial,,33.247725,-7.597801
+a598539950,economic_pole,hospital,Clinique El Amine,33.570416,-7.6205
+a601667476,economic_pole,landuse_industrial,,33.614521,-7.474593
+a603945936,economic_pole,landuse_industrial,,33.660835,-7.435996
+a605932542,economic_pole,landuse_industrial,,33.312774,-7.593121
+a605937850,economic_pole,landuse_industrial,,33.521204,-7.561612
+a605937852,economic_pole,landuse_industrial,,33.514389,-7.570086
+a630941808,economic_pole,landuse_industrial,,33.503146,-7.496054
+a630941830,economic_pole,landuse_industrial,Q.I. Mediouna,33.534334,-7.491156
+a661967190,economic_pole,landuse_commercial,Habous (Nouvelle Médina),33.574677,-7.597127
+a663441378,economic_pole,landuse_commercial,Casa Nearshore,33.524876,-7.640079
+a690717004,economic_pole,landuse_industrial,,33.186143,-7.446798
+a690717036,economic_pole,landuse_industrial,,33.214593,-7.507639
+a750751978,economic_pole,landuse_industrial,,33.449655,-7.906413
+a750758406,economic_pole,landuse_industrial,,33.49704,-7.803542
+a750758420,economic_pole,landuse_industrial,,33.504055,-7.750161
+a750768468,economic_pole,landuse_industrial,,33.687177,-7.294536
+a750768496,economic_pole,landuse_industrial,,33.793595,-7.025854
+a758803894,economic_pole,university,Faculté de Lettres et de Sciences Humaines d'Ain Chock كلية الآداب و العلوم الإنسانية عين الشق,33.541307,-7.59916
+a775234206,economic_pole,landuse_industrial,,33.242718,-7.538397
+a775234214,economic_pole,landuse_industrial,,33.226783,-7.565115
+a775234216,economic_pole,landuse_industrial,,33.244408,-7.57511
+a775234230,economic_pole,landuse_industrial,,33.246701,-7.583729
+a775234272,economic_pole,landuse_industrial,,33.21878,-7.610279
+a775234282,economic_pole,landuse_industrial,,33.245175,-7.557727
+a775234294,economic_pole,landuse_industrial,,33.243311,-7.58338
+a775234314,economic_pole,landuse_industrial,SBBC - Briqueterie Bati Chaouia,33.238844,-7.546129
+a775256150,economic_pole,landuse_industrial,,33.162021,-7.401023
+a775256218,economic_pole,landuse_industrial,,33.165711,-7.403616
+a775418302,economic_pole,landuse_industrial,,33.524585,-7.666215
+a775418312,economic_pole,landuse_industrial,,33.495435,-7.683929
+a775418316,economic_pole,landuse_industrial,,33.49062,-7.680757
+a775418318,economic_pole,landuse_industrial,,33.490758,-7.70264
+a775420914,economic_pole,landuse_industrial,,33.502117,-7.570489
+a775420924,economic_pole,landuse_industrial,,33.498208,-7.571921
+a775420938,economic_pole,landuse_industrial,,33.504431,-7.56874
+a775509464,economic_pole,landuse_industrial,,33.699738,-7.30495
+a777927248,economic_pole,landuse_industrial,Univers Acier,33.500318,-7.464199
+a780651830,economic_pole,landuse_industrial,,33.628581,-7.449846
+a783273392,economic_pole,landuse_commercial,,33.478708,-7.636988
+a783296674,economic_pole,landuse_industrial,,33.479702,-7.676262
+a783296746,economic_pole,landuse_industrial,,33.4751,-7.677925
+a783296796,economic_pole,landuse_industrial,,33.483559,-7.678361
+a783298532,economic_pole,landuse_industrial,,33.484541,-7.683147
+a783298538,economic_pole,landuse_industrial,,33.502366,-7.688977
+a783299324,economic_pole,landuse_industrial,,33.469261,-7.691423
+a783299326,economic_pole,landuse_industrial,,33.471298,-7.688854
+a783337398,economic_pole,landuse_industrial,,33.503138,-7.562081
+a783337452,economic_pole,landuse_industrial,,33.507406,-7.556082
+a783533178,economic_pole,landuse_industrial,,33.433567,-7.827737
+a783533204,economic_pole,landuse_industrial,,33.389876,-7.852261
+a783696832,economic_pole,landuse_industrial,,33.516039,-7.562296
+a783696882,economic_pole,landuse_industrial,,33.51166,-7.55756
+a784001700,economic_pole,landuse_industrial,,33.665268,-7.445698
+a784001716,economic_pole,landuse_industrial,,33.671914,-7.419255
+a784001768,economic_pole,landuse_industrial,,33.662147,-7.422415
+a784001782,economic_pole,landuse_industrial,,33.65836,-7.459346
+a784275090,economic_pole,landuse_industrial,,33.655773,-7.386422
+a784275092,economic_pole,landuse_industrial,,33.654384,-7.350631
+a784275104,economic_pole,landuse_industrial,,33.658663,-7.380725
+a784322550,economic_pole,landuse_retail,,33.574878,-7.490546
+a784374308,economic_pole,landuse_industrial,,33.498593,-7.544064
+a784677892,economic_pole,landuse_industrial,,33.518321,-7.484761
+a784681894,economic_pole,landuse_industrial,,33.491663,-7.540816
+a784681912,economic_pole,landuse_industrial,,33.509661,-7.558501
+a784681924,economic_pole,landuse_industrial,,33.505969,-7.564978
+a785070094,economic_pole,landuse_industrial,,33.52129,-7.686653
+a785080132,economic_pole,landuse_industrial,,33.46151,-7.758632
+a785324520,economic_pole,landuse_industrial,,33.552827,-7.445502
+a785324522,economic_pole,landuse_industrial,,33.557406,-7.453534
+a785324540,economic_pole,landuse_industrial,,33.54766,-7.45298
+a785324552,economic_pole,landuse_industrial,,33.558974,-7.458473
+a785324576,economic_pole,landuse_industrial,,33.556198,-7.450209
+a785324578,economic_pole,landuse_industrial,,33.559442,-7.463565
+a785347942,economic_pole,landuse_industrial,,33.543781,-7.434229
+a788456288,economic_pole,landuse_industrial,,33.847674,-7.010334
+a790000650,economic_pole,landuse_industrial,,33.525058,-7.734673
+a795129344,economic_pole,landuse_industrial,,33.83021,-7.084342
+a795315314,economic_pole,hospital,Hôpital du Cheikh Khalifa Ben Zayd Al-Nahyan,33.552001,-7.66831
+a800850166,economic_pole,landuse_industrial,,33.609319,-7.475334
+a800850286,economic_pole,landuse_industrial,Volvo Maroc,33.616086,-7.474052
+a800850292,economic_pole,landuse_industrial,,33.607557,-7.476671
+a800941902,economic_pole,landuse_industrial,,33.440726,-7.523171
+a800941904,economic_pole,landuse_industrial,,33.432902,-7.523286
+a800941906,economic_pole,landuse_industrial,,33.434039,-7.520876
+a800941908,economic_pole,landuse_industrial,,33.426553,-7.522204
+a800941910,economic_pole,landuse_industrial,,33.436874,-7.523335
+a806901668,economic_pole,mall,Marjane Sidi Othmane,33.545969,-7.550152
+a814344912,economic_pole,landuse_industrial,,33.590765,-7.58406
+a835937562,economic_pole,mall,Centre Allal Ben Abdellah,33.595895,-7.614378
+a839090092,economic_pole,landuse_industrial,,33.580897,-7.580991
+a840245848,economic_pole,hospital,Clinique Californie,33.546674,-7.630898
+a844897060,economic_pole,university,ENCG Casablanca,33.592839,-7.532504
+a845768502,economic_pole,university,Faculté des sciences humaines et juridiques,33.705137,-7.355107
+a848646636,economic_pole,hospital,,33.558551,-7.572941
+a848648480,economic_pole,hospital,Hôpital Sekkat,33.546211,-7.588633
+a848649618,economic_pole,hospital,,33.540453,-7.597856
+a850189652,economic_pole,hospital,Centre de Santé Derb el Kheir,33.549828,-7.591422
+a861930234,economic_pole,hospital,Polyclinique ِCNSS Sidi Bernoussi,33.61085,-7.500907
+a903598376,economic_pole,hospital,Hopital provincial Errazi مستشفى الرازي,33.260035,-7.584068
+a912426976,economic_pole,landuse_industrial,Riaya Industries,33.250082,-7.587028
+a934053790,economic_pole,landuse_industrial,,33.527374,-7.492008
+a935573508,economic_pole,landuse_industrial,,33.449707,-7.76446
+a935573522,economic_pole,landuse_industrial,,33.438946,-7.764521
+a935573528,economic_pole,landuse_industrial,,33.439902,-7.760287
+a939963362,economic_pole,landuse_industrial,,33.400322,-7.542353
+a939963442,economic_pole,landuse_industrial,Hyundai,33.414649,-7.624274
+a940156002,economic_pole,landuse_industrial,,33.493557,-7.725186
+a940156026,economic_pole,landuse_industrial,,33.494053,-7.72317
+a941621030,economic_pole,landuse_industrial,,33.508028,-7.562315
+a941621032,economic_pole,landuse_industrial,,33.536961,-7.519936
+a941621134,economic_pole,landuse_industrial,,33.533025,-7.525903
+a949675840,economic_pole,landuse_industrial,,33.478461,-7.759755
+a949675952,economic_pole,landuse_industrial,,33.477966,-7.761403
+a950341580,economic_pole,landuse_industrial,,33.411487,-7.76954
+a951736282,economic_pole,landuse_industrial,,33.250164,-7.636349
+a951736296,economic_pole,landuse_industrial,,33.247258,-7.637065
+a951736384,economic_pole,landuse_industrial,,33.249588,-7.630026
+a953436240,economic_pole,landuse_industrial,,33.455531,-7.757587
+a953436242,economic_pole,landuse_industrial,,33.45405,-7.755802
+a953451680,economic_pole,landuse_industrial,,33.433457,-7.823102
+a953451716,economic_pole,landuse_industrial,,33.430862,-7.816158
+a953934610,economic_pole,landuse_industrial,,33.515783,-7.822477
+a953934772,economic_pole,landuse_industrial,,33.513308,-7.823692
+a955111064,economic_pole,landuse_retail,,33.561665,-7.593488
+a955111066,economic_pole,landuse_industrial,,33.56139,-7.595812
+a955111068,economic_pole,landuse_industrial,,33.560951,-7.591549
+a958357562,economic_pole,landuse_industrial,,33.388216,-7.695204
+a966672540,economic_pole,landuse_industrial,Petrom بتروم,33.678252,-7.409322
+a966672542,economic_pole,landuse_industrial,Afriquia أفريقيا,33.676996,-7.405838
+a967124874,economic_pole,hospital,Ajial Hôpital Pédiatrique,33.552119,-7.608274
+a967403204,economic_pole,landuse_industrial,CTM,33.61535,-7.474626
+a1008811340,economic_pole,hospital,Polyclinique CNSS,33.701345,-7.398305
+a1031060386,economic_pole,university,ISCAE,33.527334,-7.638322
+a1032902914,economic_pole,landuse_commercial,,33.575609,-7.611098
+a1033232840,economic_pole,landuse_industrial,,33.424245,-7.517502
+a1038123694,economic_pole,hospital,Centre Hospitalier Préfectoral de Ben M'Sick,33.55233,-7.578037
+a1041111442,economic_pole,hospital,,33.580614,-7.54415
+a1042519456,economic_pole,university,"Faculté des Lettres, Mohammedia",33.70379,-7.374476
+a1042522980,economic_pole,university,"École Normale Supérieur de l'Enseignement Technique, Mohammedia",33.704644,-7.360768
+a1042532752,economic_pole,university,"Institut spécialisé de technologie appliquée hoteliére et touristique, Mohammedia",33.704935,-7.355627
+a1042952708,economic_pole,hospital,Polyclinique CNSS Hay Hassani مصحة الضمان الإجتماعي الحي الحسني,33.566901,-7.668482
+a1042975672,economic_pole,landuse_commercial,Royal Air Maroc الخطوط الملكية المغربية,33.56185,-7.665824
+a1043724914,economic_pole,landuse_retail,,33.598547,-7.631265
+a1095326826,economic_pole,landuse_industrial,SCANIA,33.618266,-7.470225
+a1177572494,economic_pole,landuse_industrial,,33.50403,-7.470539
+a1179812328,economic_pole,hospital,Clinique Al Amal,33.572555,-7.553175
+a1181632992,economic_pole,landuse_industrial,SOMACA,33.603919,-7.497525
+a1182148330,economic_pole,landuse_industrial,,33.850947,-7.004064
+a1182148338,economic_pole,landuse_commercial,,33.858821,-7.02781
+a1182148370,economic_pole,landuse_commercial,,33.846683,-7.047357
+a1183364400,economic_pole,landuse_industrial,,33.525693,-7.683547
+a1184232884,economic_pole,hospital,Clinique Les Crêtes,33.549501,-7.62411
+a1184265346,economic_pole,hospital,,33.554378,-7.610961
+a1189535884,economic_pole,landuse_industrial,,33.455487,-7.798571
+a1189535900,economic_pole,landuse_industrial,,33.458253,-7.797779
+a1189535932,economic_pole,landuse_industrial,,33.445503,-7.75786
+a1190367884,economic_pole,university,Université Mohammed VI des Sciences de la Santé ⵜⴰⵙⴷⴰⵡⵉⵜ ⵎⵓⵃⴰⵎⵎⴷ ⵡⵉⵙⵙ ⵚⴹⵉⵚ ⵏ ⵜⵓⵙⵏⵉⵡⵉⵏ ⴷ ⵜⴷⵓⵙⵉ جامعة محمد السادس للعلوم والصحة,33.551388,-7.667257
+a1191342788,economic_pole,landuse_industrial,,33.571481,-7.486134
+a1191354012,economic_pole,landuse_industrial,,33.531107,-7.566873
+a1191354016,economic_pole,landuse_industrial,,33.561653,-7.476901
+a1191354020,economic_pole,landuse_industrial,,33.528592,-7.569305
+a1191354024,economic_pole,landuse_industrial,,33.614169,-7.480202
+a1191354028,economic_pole,landuse_industrial,,33.607628,-7.490912
+a1191354030,economic_pole,landuse_industrial,,33.539267,-7.493013
+a1191354034,economic_pole,landuse_industrial,,33.578738,-7.550963
+a1191354036,economic_pole,landuse_industrial,,33.559391,-7.472348
+a1191354038,economic_pole,landuse_industrial,,33.52617,-7.57288
+a1191354046,economic_pole,landuse_industrial,Somaca,33.595624,-7.472613
+a1193365030,economic_pole,landuse_industrial,,33.699083,-7.313507
+a1194884442,economic_pole,university,,33.534186,-7.645739
+a1196453994,economic_pole,landuse_industrial,,33.645853,-7.456232
+a1196454014,economic_pole,landuse_industrial,,33.617004,-7.501215
+a1196454048,economic_pole,landuse_industrial,,33.60188,-7.464014
+a1202822594,economic_pole,mall,O'village,33.524895,-7.652303
+a1202827286,economic_pole,landuse_industrial,,33.605257,-7.455883
+a1202827288,economic_pole,landuse_industrial,,33.600351,-7.45516
+a1202827290,economic_pole,landuse_industrial,,33.60043,-7.452995
+a1202827292,economic_pole,landuse_industrial,,33.601581,-7.457598
+a1202827298,economic_pole,landuse_industrial,Zone Industrielle Chellalate,33.628462,-7.43419
+a1202827304,economic_pole,landuse_industrial,,33.572393,-7.487952
+a1207971824,economic_pole,landuse_industrial,,33.484304,-7.820434
+a1207971858,economic_pole,landuse_industrial,,33.471089,-7.80535
+a1207971878,economic_pole,landuse_industrial,,33.474796,-7.814849
+a1207971906,economic_pole,landuse_industrial,,33.525175,-7.740457
+a1207971916,economic_pole,landuse_industrial,Manum,33.511985,-7.755312
+a1208164414,economic_pole,landuse_industrial,,33.462816,-7.794967
+a1208164438,economic_pole,landuse_industrial,,33.502088,-7.703524
+a1208164452,economic_pole,landuse_industrial,,33.511938,-7.706674
+a1208164548,economic_pole,landuse_industrial,,33.50963,-7.70186
+a1208164566,economic_pole,landuse_industrial,,33.430955,-7.82696
+a1208164576,economic_pole,landuse_industrial,,33.509641,-7.708586
+a1229501394,economic_pole,landuse_commercial,,33.528278,-7.638105
+a1251731726,economic_pole,university,Ecole Centrale Casablanca,33.480268,-7.619977
+a1266523642,economic_pole,landuse_industrial,Centre de Maintenance Tramway,33.609768,-7.50891
+a1291034514,economic_pole,landuse_industrial,,33.529849,-7.547849
+a1291034516,economic_pole,landuse_industrial,,33.529736,-7.550955
+a1321547408,economic_pole,mall,Marina Shopping Center,33.607081,-7.620572
+a1326590340,economic_pole,university,Université Internationale de Casablanca ⵜⴰⵙⴷⴰⵡⵉⵜ ⵜⴰⴳⵔⴰ ⵍⴰⵏⵜ ⵏ ⴷⴰⵔⵍⴱⵉⴹⴰ الجامعة الدولية للدار البيضاء,33.496141,-7.610114
+a1326590342,economic_pole,hospital,Clinique Green Town,33.494326,-7.596292
+a1341869250,economic_pole,mall,Tachfine Center,33.585799,-7.592795
+a1368772404,economic_pole,hospital,hopital d'errahma,33.531633,-7.732802
+a1380156580,economic_pole,landuse_industrial,,33.517781,-7.696714
+a1380156726,economic_pole,landuse_industrial,,33.51201,-7.666234
+a1380156732,economic_pole,landuse_industrial,,33.521058,-7.692008
+a1388294802,economic_pole,landuse_industrial,,33.47423,-7.844727
+a1388294820,economic_pole,landuse_industrial,,33.478703,-7.809899
+a1388294826,economic_pole,landuse_industrial,,33.567822,-7.457131
+a1388294834,economic_pole,landuse_industrial,,33.559876,-7.454091
+a1388294844,economic_pole,landuse_industrial,,33.476035,-7.765335
+a1388294864,economic_pole,landuse_industrial,,33.470173,-7.779762
+a1388294890,economic_pole,landuse_industrial,,33.472669,-7.841856
+a1388294892,economic_pole,landuse_industrial,,33.5643,-7.476959
+a1388294898,economic_pole,landuse_industrial,,33.552307,-7.451941
+a1388294914,economic_pole,landuse_industrial,,33.474214,-7.769776
+a1388294958,economic_pole,landuse_industrial,,33.561811,-7.455123
+a1388294984,economic_pole,landuse_industrial,,33.552476,-7.451119
+a1388294994,economic_pole,landuse_industrial,,33.55867,-7.453472
+a1398731340,economic_pole,landuse_retail,Centre Commercial Lina-Sidi Maarouf,33.518897,-7.644803
+a1404186108,economic_pole,mall,Centre Commercial Ahfad,33.516446,-7.653896
+a1484682366,economic_pole,landuse_industrial,Moulins du Maghreb مطاحن المغرب,33.259018,-7.591479
+a1490034432,economic_pole,landuse_industrial,,33.472792,-7.514411
+a1490034434,economic_pole,landuse_industrial,,33.472547,-7.518223
+a1490034436,economic_pole,landuse_industrial,,33.467675,-7.512848
+a1531349194,economic_pole,landuse_industrial,Success Park سكسس بارك,33.426297,-7.823574
+a1534735838,economic_pole,landuse_industrial,Dépôt de bus,33.575126,-7.575299
+a1535620824,economic_pole,mall,,33.60922,-7.506828
+a1535648522,economic_pole,mall,,33.616686,-7.492245
+a1535728548,economic_pole,landuse_industrial,,33.620143,-7.489853
+a1535743274,economic_pole,mall,,33.604663,-7.506786
+a1578346100,economic_pole,hospital,Clinique Mersultan,33.580679,-7.613799
+a1578346798,economic_pole,hospital,hopital hassani,33.558414,-7.687393
+a1578397004,economic_pole,hospital,Hôpital Mly abdellah,33.69773,-7.385621
+a1578461194,economic_pole,hospital,ATLANTIC CLINIC CASABLANCA,33.591283,-7.5904
+a1578531502,economic_pole,hospital,Clinique Al Mouahhidine,33.580206,-7.566719
+a1578592028,economic_pole,hospital,مستشفى اهل الغلام الأزهر,33.598378,-7.489047
+a1579598076,economic_pole,hospital,Hôpital AL mansour,33.607528,-7.503254
+a1668133830,economic_pole,landuse_industrial,Centrale thermique de Casablanca,33.60669,-7.571223
+a1668133910,economic_pole,landuse_industrial,Centrale thermique de Mohammédia,33.682135,-7.437209
+a1743225824,economic_pole,university,ESCA École de Management,33.561921,-7.662194
+a1743225838,economic_pole,mall,Aeria Mall,33.563389,-7.663228
+a1771922306,economic_pole,landuse_industrial,,33.287071,-7.664938
+a1780268098,economic_pole,landuse_commercial,,33.475262,-7.606819
+a1792511758,economic_pole,landuse_industrial,,33.789776,-7.136728
+a1798516408,economic_pole,landuse_industrial,,33.827489,-7.077112
+a1798516410,economic_pole,landuse_industrial,Label'vie Skhirat,33.826992,-7.075058
+a1798521328,economic_pole,landuse_industrial,,33.659138,-7.371815
+a1798521370,economic_pole,landuse_industrial,,33.660342,-7.374407
+a1809238120,economic_pole,landuse_industrial,,33.483407,-7.741174
+a1809238124,economic_pole,landuse_industrial,,33.472082,-7.753719
+a1809238152,economic_pole,landuse_industrial,,33.501868,-7.722951
+a1809238188,economic_pole,landuse_industrial,,33.537757,-7.721001
+a1809238194,economic_pole,landuse_industrial,,33.560804,-7.720111
+a1809238204,economic_pole,landuse_industrial,,33.508205,-7.703343
+a1809238236,economic_pole,landuse_industrial,,33.505957,-7.700283
+a1809238242,economic_pole,landuse_industrial,,33.464664,-7.763025
+a1809238244,economic_pole,landuse_industrial,,33.491348,-7.722352
+a1809238250,economic_pole,landuse_industrial,,33.479961,-7.751299
+a1809238252,economic_pole,landuse_industrial,,33.474853,-7.743825
+a1809238256,economic_pole,landuse_industrial,,33.541784,-7.711356
+a1809238262,economic_pole,landuse_industrial,,33.474718,-7.756207
+a1944030038,economic_pole,landuse_industrial,,33.397334,-7.608153
+a2210076458,economic_pole,landuse_retail,Marché de Bournazel,33.574668,-7.554101
+a2210412682,economic_pole,hospital,,33.575021,-7.553781
+a2210725712,economic_pole,landuse_retail,,33.571451,-7.555849
+a2210726152,economic_pole,landuse_retail,,33.57233,-7.554513
+a2213418838,economic_pole,landuse_industrial,Centre de Maintanance Tramway+BHNS Casablanca,33.545541,-7.553218
+a2213655194,economic_pole,hospital,,33.572501,-7.546984
+a2223107062,economic_pole,landuse_industrial,,33.6215,-7.4585
+a2223809274,economic_pole,landuse_industrial,,33.472702,-7.526692
+a2223809286,economic_pole,landuse_industrial,,33.512364,-7.548542
+a2224600106,economic_pole,hospital,Hôpital Bouafi,33.559185,-7.609819
+a2225555124,economic_pole,landuse_industrial,Fourrière Ben M'Sik,33.566991,-7.577732
+a2302411016,economic_pole,landuse_industrial,,33.498952,-7.481619
+a2349475448,economic_pole,landuse_industrial,,33.429668,-7.811893
+a2436234936,economic_pole,landuse_commercial,,33.585368,-7.560817
+a2484951148,economic_pole,landuse_commercial,,33.544447,-7.640423
+a2518873274,economic_pole,landuse_retail,SAHEL,33.419507,-7.856606
+a2519465988,economic_pole,landuse_commercial,,33.416246,-7.858176
+a2521090664,economic_pole,landuse_commercial,SNRT Casablanca Ain Chock,33.537312,-7.583546
+a2555720092,economic_pole,landuse_industrial,,33.271918,-7.592429
+a2556549192,economic_pole,mall,Centre commercial Yasmina المركز التجاري الياسمينة,33.264472,-7.575879
+a2558891616,economic_pole,landuse_industrial,,33.252883,-7.598683
+a2580866338,economic_pole,hospital,Centre de santé,33.269846,-7.574191
+a2598141852,economic_pole,landuse_industrial,,33.26149,-7.600875
+a2600800032,economic_pole,landuse_retail,,33.280715,-7.59086
+a2602800038,economic_pole,landuse_industrial,,33.253969,-7.585566
+a2602800054,economic_pole,landuse_industrial,Usine ICE,33.254599,-7.585029
+a2602800056,economic_pole,landuse_industrial,Usine Savola,33.255363,-7.584777
+a2602800060,economic_pole,landuse_industrial,Kayna Group,33.256022,-7.585545
+a2602800066,economic_pole,landuse_industrial,,33.256422,-7.586475
+a2602800068,economic_pole,landuse_industrial,,33.25727,-7.58493
+a2602800074,economic_pole,university,ESEF Berrechid,33.258549,-7.585624
+a2602800110,economic_pole,university,Ecole Nationale des Sciences Appliquées Berrechid,33.258513,-7.583766
+a2603184714,economic_pole,landuse_industrial,Distra Sa,33.251739,-7.587893
+a2603184796,economic_pole,landuse_industrial,,33.247911,-7.58784
+a2603184804,economic_pole,landuse_industrial,SORIAC SARL,33.24916,-7.586172
+a2603184858,economic_pole,landuse_industrial,Usine Fertima,33.253801,-7.591901
+a2603184956,economic_pole,landuse_industrial,Usine Cobat,33.251648,-7.586863
+a2603184974,economic_pole,landuse_industrial,LAMATEM,33.252068,-7.595627
+a2603185050,economic_pole,landuse_industrial,Usine Electrochimie Africaine,33.255708,-7.581913
+a2603185348,economic_pole,landuse_industrial,S.B.N. TEX,33.253535,-7.589241
+a2603185418,economic_pole,landuse_industrial,Atlas Pharm,33.253026,-7.586443
+a2603185420,economic_pole,landuse_industrial,Usine Betamar,33.252953,-7.585236
+a2603647042,economic_pole,landuse_industrial,,33.247875,-7.590702
+a2603647044,economic_pole,landuse_industrial,,33.247836,-7.589933
+a2603647046,economic_pole,landuse_industrial,,33.250014,-7.59093
+a2603647048,economic_pole,landuse_industrial,,33.249343,-7.591294
+a2603647050,economic_pole,landuse_industrial,,33.249958,-7.59166
+a2603647052,economic_pole,landuse_industrial,,33.250649,-7.590708
+a2603647054,economic_pole,landuse_industrial,,33.251157,-7.590643
+a2603647056,economic_pole,landuse_industrial,,33.250879,-7.590684
+a2603647058,economic_pole,landuse_industrial,,33.251136,-7.591375
+a2603647064,economic_pole,landuse_industrial,,33.249226,-7.591956
+a2603647186,economic_pole,landuse_industrial,,33.251723,-7.585296
+a2603647202,economic_pole,landuse_industrial,,33.251195,-7.585722
+a2603647206,economic_pole,landuse_industrial,,33.251854,-7.585955
+a2603755184,economic_pole,landuse_industrial,,33.24902,-7.591406
+a2603755186,economic_pole,landuse_industrial,,33.247987,-7.591955
+a2603755192,economic_pole,landuse_industrial,,33.249668,-7.59105
+a2603755194,economic_pole,landuse_industrial,,33.25021,-7.590822
+a2603755196,economic_pole,landuse_industrial,,33.250423,-7.590802
+a2629258444,economic_pole,landuse_industrial,,33.850243,-7.044167
+a2630446160,economic_pole,landuse_industrial,,33.36902,-7.855609
+a2631236186,economic_pole,landuse_industrial,,33.530719,-7.574461
+a2631236230,economic_pole,landuse_industrial,,33.524989,-7.561134
+a2631236232,economic_pole,landuse_industrial,,33.523415,-7.559117
+a2631236234,economic_pole,landuse_industrial,,33.508331,-7.543189
+a2631236236,economic_pole,landuse_industrial,,33.507193,-7.547716
+a2631236238,economic_pole,landuse_industrial,,33.509473,-7.555023
+a2631236242,economic_pole,landuse_industrial,,33.506758,-7.542236
+a2634760432,economic_pole,landuse_industrial,,33.393992,-7.68529
+a2634760442,economic_pole,landuse_industrial,,33.399679,-7.678417
+a2635442572,economic_pole,landuse_industrial,,33.398575,-7.682742
+a2635442574,economic_pole,landuse_industrial,,33.403527,-7.682966
+a2636269402,economic_pole,landuse_industrial,,33.534177,-7.543187
+a2636410088,economic_pole,landuse_industrial,,33.682278,-7.408447
+a2636410090,economic_pole,landuse_industrial,,33.681244,-7.407163
+a2636410092,economic_pole,landuse_industrial,,33.682147,-7.404994
+a2637024154,economic_pole,landuse_industrial,,33.514418,-7.589196
+a2637024156,economic_pole,landuse_industrial,,33.513566,-7.588814
+a2637024158,economic_pole,landuse_industrial,,33.513462,-7.58739
+a2637024160,economic_pole,landuse_industrial,,33.510963,-7.591311
+a2637781002,economic_pole,landuse_industrial,,33.639233,-7.445263
+a2637781004,economic_pole,landuse_industrial,,33.641436,-7.443314
+a2637781006,economic_pole,landuse_industrial,,33.641782,-7.445206
+a2637781032,economic_pole,hospital,Centre de Sante Ain Harrouda,33.639946,-7.448982
+a2638213968,economic_pole,landuse_industrial,,33.529762,-7.516152
+a2638213970,economic_pole,landuse_industrial,,33.529975,-7.518025
+a2638213972,economic_pole,landuse_industrial,,33.531055,-7.520674
+a2638213976,economic_pole,landuse_industrial,,33.5336,-7.51959
+a2638213978,economic_pole,landuse_industrial,,33.535437,-7.530386
+a2638213980,economic_pole,landuse_industrial,,33.536823,-7.531421
+a2638232058,economic_pole,landuse_industrial,,33.603067,-7.576568
+a2638232062,economic_pole,landuse_industrial,,33.600714,-7.520481
+a2638232064,economic_pole,landuse_industrial,,33.602283,-7.534679
+a2638496474,economic_pole,landuse_industrial,,33.588662,-7.573465
+a2638496476,economic_pole,landuse_industrial,,33.586044,-7.575117
+a2638496478,economic_pole,landuse_industrial,,33.587367,-7.578388
+a2638688200,economic_pole,landuse_industrial,,33.581079,-7.560035
+a2638718692,economic_pole,landuse_industrial,,33.640642,-7.494771
+a2639287006,economic_pole,landuse_industrial,,33.567854,-7.57154
+a2639465400,economic_pole,landuse_industrial,,33.7098,-7.402415
+a2639465402,economic_pole,landuse_industrial,,33.706135,-7.409434
+a2639474630,economic_pole,landuse_industrial,,33.675425,-7.35021
+a2639502824,economic_pole,landuse_industrial,,33.566353,-7.524176
+a2660440030,economic_pole,landuse_commercial,ماكدونالدز,33.284512,-7.592714
+a2681590650,economic_pole,hospital,Hôpital Sidi El Mekki مستشفى سيدي المكي,33.21198,-7.712056
+a2698245780,economic_pole,mall,Le Mercato d'Anfa,33.513775,-7.81895
+a37058087,economic_pole,university,Hautes Études de Management,33.53139,-7.62234
+a2700624422,economic_pole,landuse_retail,,33.601015,-7.655063
+a2700624424,economic_pole,landuse_retail,,33.599841,-7.654914
+a2700780594,economic_pole,landuse_retail,,33.600681,-7.655019
+a2700805662,economic_pole,landuse_retail,,33.603242,-7.657105
+a2700812682,economic_pole,landuse_commercial,,33.588362,-7.647856
+a2700827604,economic_pole,landuse_retail,,33.589894,-7.649845
+a2700827608,economic_pole,landuse_commercial,,33.590097,-7.650858
+a2719551064,economic_pole,hospital,Hôpital Moulay Youssef مستشفى مولاي يوسف,33.60258,-7.632502
+a2724086466,economic_pole,landuse_industrial,,33.606301,-7.559305
+a2728039824,economic_pole,landuse_industrial,Dépôt Safi Bains,33.480501,-7.723832
+a2729835198,economic_pole,landuse_commercial,,33.597302,-7.670409
+a2730989068,economic_pole,hospital,Hôpital Mohammed V مستشفى محمد الخامس,33.589302,-7.552166
+a2736049796,economic_pole,landuse_commercial,,33.587736,-7.668359
+a2736746102,economic_pole,landuse_retail,,33.585942,-7.629599
+a2744820890,economic_pole,landuse_retail,,33.599498,-7.654871
+a2744822490,economic_pole,landuse_retail,,33.595936,-7.674464
+a2744831994,economic_pole,landuse_commercial,,33.590331,-7.64754
+a2744832000,economic_pole,landuse_retail,,33.587379,-7.648407
+a2744832002,economic_pole,landuse_retail,,33.58234,-7.660617
+a2744832004,economic_pole,landuse_retail,,33.580405,-7.658396
+a2744953506,economic_pole,landuse_retail,,33.589979,-7.646697
+a2744953518,economic_pole,landuse_commercial,,33.593318,-7.655232
+a2744953520,economic_pole,landuse_commercial,,33.601841,-7.655892
+a2744962778,economic_pole,landuse_retail,,33.584208,-7.677338
+a2744962780,economic_pole,landuse_commercial,,33.583389,-7.676099
+a2744962786,economic_pole,landuse_retail,,33.56802,-7.658941
+a2744962794,economic_pole,landuse_retail,,33.568285,-7.659427
+a2745066292,economic_pole,landuse_retail,,33.568657,-7.660035
+a2745068514,economic_pole,landuse_commercial,,33.358461,-7.486883
+a2745127786,economic_pole,landuse_commercial,,33.579497,-7.64957
+a2745127788,economic_pole,landuse_retail,,33.579408,-7.650515
+a2745369168,economic_pole,landuse_commercial,,33.582079,-7.652344
+a2745634202,economic_pole,landuse_commercial,,33.599397,-7.662438
+a2746041958,economic_pole,landuse_commercial,,33.571926,-7.669055
+a2746160646,economic_pole,landuse_retail,,33.57252,-7.666893
+a2746458722,economic_pole,landuse_commercial,,33.586227,-7.639576
+a2746458736,economic_pole,landuse_retail,,33.593456,-7.654829
+a2747128528,economic_pole,landuse_commercial,,33.578541,-7.64639
+a2749007278,economic_pole,landuse_retail,,33.590672,-7.637713
+a2753935634,economic_pole,landuse_commercial,,33.589465,-7.638946
+a2758169748,economic_pole,landuse_industrial,,33.447324,-7.717286
+a2758901534,economic_pole,landuse_retail,,33.586834,-7.647486
+a2758906824,economic_pole,landuse_retail,,33.604893,-7.657911
+a2760947376,economic_pole,landuse_retail,,33.562281,-7.614799
+a2763735468,economic_pole,landuse_commercial,,33.587028,-7.63474
+a2763735470,economic_pole,landuse_commercial,,33.587279,-7.634213
+a2763735472,economic_pole,landuse_commercial,,33.58808,-7.643046
+a2763735474,economic_pole,landuse_commercial,,33.588712,-7.644598
+a2763735476,economic_pole,landuse_commercial,,33.588224,-7.639077
+a2765256558,economic_pole,landuse_commercial,,33.590568,-7.637956
+a2765278980,economic_pole,landuse_commercial,,33.589951,-7.637273
+a2765290224,economic_pole,landuse_commercial,,33.587382,-7.642729
+a2765290226,economic_pole,landuse_commercial,,33.587262,-7.64389
+a2765290228,economic_pole,landuse_commercial,,33.586623,-7.644327
+a2765290230,economic_pole,landuse_commercial,,33.586263,-7.644493
+a2765290232,economic_pole,landuse_commercial,,33.587244,-7.636947
+a2765290234,economic_pole,landuse_commercial,,33.587833,-7.633327
+a2765290236,economic_pole,landuse_commercial,,33.586177,-7.636813
+a38166687,economic_pole,landuse_industrial,,33.531355,-7.571506
+a2770975152,economic_pole,landuse_commercial,,33.575484,-7.638965
+a2774643038,economic_pole,landuse_commercial,,33.589382,-7.618526
+a2774725934,economic_pole,landuse_commercial,,33.593177,-7.618009
+a2775184440,economic_pole,landuse_commercial,,33.594921,-7.617847
+a2776783790,economic_pole,landuse_commercial,,33.589798,-7.649576
+a2776783792,economic_pole,landuse_commercial,,33.594596,-7.650961
+a2776807542,economic_pole,landuse_commercial,,33.586498,-7.630275
+a2776832886,economic_pole,landuse_commercial,,33.590805,-7.643893
+a2778631400,economic_pole,hospital,Institut Pasteur معهد باستور,33.573425,-7.623512
+a2784137706,economic_pole,landuse_commercial,,33.587117,-7.638484
+a2784392934,economic_pole,landuse_commercial,,33.594332,-7.651839
+a2784570364,economic_pole,landuse_commercial,,33.585028,-7.645348
+a2784583244,economic_pole,landuse_commercial,,33.587142,-7.633608
+a2784583246,economic_pole,landuse_retail,,33.587087,-7.633538
+a2784639356,economic_pole,landuse_commercial,,33.596468,-7.631182
+a2785379302,economic_pole,landuse_retail,,33.589385,-7.648822
+a2785710064,economic_pole,landuse_commercial,,33.585535,-7.630118
+a2785736098,economic_pole,landuse_retail,,33.587152,-7.632631
+a2785736102,economic_pole,landuse_retail,,33.587074,-7.641319
+a2785736108,economic_pole,landuse_retail,,33.590839,-7.654373
+a2786294888,economic_pole,landuse_retail,,33.594707,-7.640347
+a2786463446,economic_pole,landuse_commercial,,33.588157,-7.633686
+a2786965876,economic_pole,landuse_commercial,,33.564858,-7.647227
+a2789600620,economic_pole,landuse_commercial,,33.590495,-7.636559
+a2789684220,economic_pole,landuse_commercial,,33.588463,-7.64186
+a2790353384,economic_pole,landuse_commercial,,33.568375,-7.655389
+a2790422942,economic_pole,landuse_commercial,,33.570898,-7.64918
+a2790503566,economic_pole,landuse_commercial,,33.566292,-7.653859
+a2790580884,economic_pole,landuse_commercial,,33.563172,-7.648382
+a2790580896,economic_pole,landuse_commercial,,33.564213,-7.644969
+a2790605370,economic_pole,landuse_commercial,,33.581142,-7.659834
+a2790605382,economic_pole,landuse_retail,,33.579312,-7.656326
+a2790605384,economic_pole,landuse_commercial,,33.579451,-7.656468
+a2790605388,economic_pole,landuse_retail,,33.579364,-7.655388
+a2790605394,economic_pole,landuse_retail,,33.578877,-7.65496
+a2791075888,economic_pole,landuse_retail,,33.584929,-7.650397
+a2791079092,economic_pole,landuse_retail,,33.586721,-7.649214
+a2791088994,economic_pole,landuse_commercial,,33.566309,-7.654822
+a2793129808,economic_pole,landuse_retail,,33.604548,-7.651595
+a2793555744,economic_pole,landuse_retail,,33.557216,-7.644992
+a2793584214,economic_pole,landuse_retail,,33.558705,-7.645052
+a2817624774,economic_pole,landuse_retail,مرجان ماركت,33.708112,-7.348376
+a2817626056,economic_pole,landuse_retail,Ain Sebaa Retail Park,33.592264,-7.530519
+a2819438966,economic_pole,landuse_retail,,33.602122,-7.659916
+a2840072818,economic_pole,university,SIST British Educaction - Business & Technology School,33.554937,-7.610513
+a2843903548,economic_pole,landuse_retail,,33.592862,-7.653866
+a2846284096,economic_pole,landuse_retail,,33.567879,-7.644713
+a2846323136,economic_pole,landuse_retail,,33.566652,-7.644735
+a2846323152,economic_pole,landuse_retail,,33.565417,-7.644828
+a2846343842,economic_pole,landuse_commercial,,33.572723,-7.657488
+a2846404568,economic_pole,landuse_retail,,33.581316,-7.652851
+a2846843620,economic_pole,landuse_retail,,33.579353,-7.636325
+a2846843624,economic_pole,landuse_retail,,33.577844,-7.637572
+a2846859316,economic_pole,landuse_retail,,33.586022,-7.649048
+a2848938704,economic_pole,landuse_retail,,33.57139,-7.668808
+a2848939432,economic_pole,landuse_commercial,,33.554362,-7.623308
+a2848940100,economic_pole,landuse_commercial,,33.559728,-7.611731
+a2849659174,economic_pole,landuse_retail,,33.588044,-7.64525
+a2849659720,economic_pole,landuse_commercial,,33.587377,-7.646374
+a2849796826,economic_pole,landuse_commercial,,33.588768,-7.634279
+a2851806752,economic_pole,landuse_commercial,,33.583183,-7.630018
+a2853236756,economic_pole,landuse_industrial,,33.663456,-7.35815
+a2854720740,economic_pole,landuse_industrial,,33.577854,-7.635747
+a2854720742,economic_pole,landuse_commercial,,33.578001,-7.634527
+a2854720752,economic_pole,landuse_commercial,,33.57758,-7.635774
+a2857760440,economic_pole,landuse_industrial,,33.573713,-7.48444
+a2857760442,economic_pole,landuse_industrial,,33.55612,-7.508287
+a2859124370,economic_pole,landuse_commercial,,33.586964,-7.646922
+a2859124406,economic_pole,landuse_commercial,,33.586793,-7.645937
+a2863056994,economic_pole,landuse_commercial,,33.566538,-7.65104
+a2865104498,economic_pole,landuse_retail,,33.574241,-7.640889
+a2865476462,economic_pole,landuse_commercial,,33.575037,-7.642087
+a2867865730,economic_pole,landuse_retail,,33.557912,-7.644191
+a2872994998,economic_pole,landuse_commercial,,33.567118,-7.656065
+a2894955704,economic_pole,landuse_retail,,33.563611,-7.633827
+a2900673684,economic_pole,landuse_retail,,33.611244,-7.563729
+a2905183692,economic_pole,landuse_commercial,,33.57253,-7.68723
+a2905183700,economic_pole,landuse_commercial,,33.572378,-7.687574
+a2905183716,economic_pole,landuse_commercial,,33.572764,-7.686886
+a2905183758,economic_pole,landuse_retail,,33.573075,-7.68618
+a2905227402,economic_pole,landuse_commercial,,33.573705,-7.68502
+a2905236108,economic_pole,university,Collège de Paris,33.574608,-7.683039
+a2905236136,economic_pole,landuse_retail,,33.574855,-7.682088
+a2905251502,economic_pole,landuse_retail,,33.577281,-7.67447
+a2905259146,economic_pole,landuse_commercial,,33.577508,-7.674033
+a2905278724,economic_pole,landuse_retail,,33.577706,-7.673089
+a2905972200,economic_pole,landuse_commercial,,33.583963,-7.625489
+a2906013454,economic_pole,landuse_retail,,33.596063,-7.630978
+a2906461244,economic_pole,landuse_commercial,,33.567624,-7.65846
+a2907553950,economic_pole,landuse_commercial,,33.586227,-7.636097
+a2908392004,economic_pole,landuse_commercial,,33.58134,-7.631591
+a2908392006,economic_pole,landuse_commercial,,33.580833,-7.631794
+a2908445074,economic_pole,landuse_commercial,,33.581876,-7.632888
+a2909236736,economic_pole,landuse_commercial,,33.584171,-7.627812
+a2909591336,economic_pole,landuse_commercial,,33.579511,-7.621689
+a2909593944,economic_pole,landuse_commercial,,33.57915,-7.621666
+a2910692588,economic_pole,landuse_commercial,,33.585386,-7.64424
+a2919047366,economic_pole,mall,Kissariat panoramique,33.557008,-7.595687
+a2995213946,economic_pole,mall,super marché kazyon,33.851676,-7.049669
+a3004721960,economic_pole,landuse_commercial,,33.568145,-7.625786
+a3009429092,economic_pole,landuse_commercial,,33.566052,-7.626155
+a3057852364,economic_pole,hospital,,33.682937,-7.407168
+a3078198738,economic_pole,landuse_industrial,,33.661453,-7.40983
+a3133626064,economic_pole,landuse_industrial,,33.446474,-7.556419
+a3142435132,economic_pole,landuse_industrial,مرآب عمالة مقاطعة سيدي البرنوصي,33.621531,-7.487492
+a3142435136,economic_pole,landuse_industrial,,33.621867,-7.486926
+a3147656108,economic_pole,mall,Carrefour Market,33.422708,-7.85264
+a3152436496,economic_pole,mall,Centre commercial,33.417861,-7.85354
+a3152436518,economic_pole,mall,,33.423497,-7.847596
+a3152897116,economic_pole,landuse_commercial,,33.586247,-7.635236
+a3166371776,economic_pole,landuse_industrial,,33.478872,-7.763852
+a3166476796,economic_pole,landuse_industrial,,33.530088,-7.546013
+canon_cfc,economic_pole,business_district,Casa Finance City (CFC),33.5565,-7.662
+canon_cns,economic_pole,business_park,Casanearshore Park,33.5262,-7.641
+canon_tp,economic_pole,business_park,Technopark Casablanca,33.5415,-7.6345
+canon_midparc,economic_pole,industrial_zone,Midparc Aerospace Zone (Nouaceur),33.368,-7.589
+canon_sapino,economic_pole,industrial_zone,Parc Industriel Sapino (Nouaceur),33.381,-7.602
+canon_mmall,economic_pole,major_mall,Morocco Mall,33.5764,-7.7073
+canon_anfa,economic_pole,major_mall,AnfaPlace Mall,33.5985,-7.6644
+canon_marina,economic_pole,major_mall,Marina Shopping Center,33.6056,-7.6197

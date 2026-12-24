@@ -1,7 +1,7 @@
 # Data Quality & Completeness Audit Changelog
 
 ## Cycle 1 — 2026-12-24 (AI-Augmented Multi-Source Hunt)
-Raw data in `grand_casablanca_master_data_v1.zip` remained **100% immutable**. All enrichments were added as provenance-tracked patches under `data_enrichment/` and verified deterministically by `scripts/dq_audit.py`.
+Raw data in `data_raw/` remained **100% immutable**. All enrichments were added as provenance-tracked patches under `data_enrichment/` and verified deterministically by `scripts/dq_audit.py`.
 
 | Metric | Before (v1.0 raw) | After (v1.1 enriched) | Patch Artifact |
 |---|---:|---:|---|
