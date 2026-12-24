@@ -121,6 +121,14 @@ def main() -> None:
     if osm_cache.is_file():
         osm_banks = json.loads(osm_cache.read_text(encoding="utf-8"))
 
+    google_banks = []
+    g_cache = ROOT / "dq" / "google_places_sweep_all.json"
+    if g_cache.is_file():
+        google_banks = [
+            g for g in json.loads(g_cache.read_text(encoding="utf-8"))
+            if g.get("status") == "OPERATIONAL" and g.get("lat") is not None
+        ]
+
     def norm_brand_key(s: str) -> str:
         s = (s or "").lower()
         for tok, key in [
@@ -135,13 +143,16 @@ def main() -> None:
         return s[:6]
 
     def is_osm_corroborated(lat: float, lon: float, brand: str) -> bool:
-        if not osm_banks:
-            return False
         bk = norm_brand_key(brand)
         for ob in osm_banks:
             if abs(ob["lat"] - lat) > 0.0018 or abs(ob["lon"] - lon) > 0.0018:
                 continue
             if norm_brand_key(ob["name"] + " " + ob["brand"]) == bk:
+                return True
+        for gb in google_banks:
+            if abs(gb["lat"] - lat) > 0.0018 or abs(gb["lon"] - lon) > 0.0018:
+                continue
+            if gb.get("brand_key") == bk:
                 return True
         return False
 

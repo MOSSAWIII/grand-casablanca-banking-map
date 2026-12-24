@@ -1,0 +1,1736 @@
+[
+  {
+    "brand": "Banque Populaire",
+    "name": "Bouznika [1210866]",
+    "comm": "Bouznika",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Al Barid Bank",
+    "name": "Bouznika HAY RIAD (Bouznika) [1210114]",
+    "comm": "Bouznika",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Hassan II (Benslimane) [1100423]",
+    "comm": "Benslimane",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Al Barid Bank",
+    "name": "Benslimane Centre De Formation Des Appeles [1101076]",
+    "comm": "Benslimane",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Bouznika [1210740]",
+    "comm": "Bouznika",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Benslimane Hassan Ii [1100954]",
+    "comm": "Benslimane",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Berrechid Mohamed V [6210258]",
+    "comm": "Berrechid",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Al Barid Bank",
+    "name": "Al Mansouria Plage (El Mansouria) [1161055]",
+    "comm": "El Mansouria",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Al Barid Bank",
+    "name": "Berrechid Roudani [6211033]",
+    "comm": "Berrechid",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Berrechid Hay Zahra [6210955]",
+    "comm": "Berrechid",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Berrechid [6210875]",
+    "comm": "Berrechid",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Bouznika Gr Mosquee [1211317]",
+    "comm": "Bouznika",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Suc.Entreprises Berrechid [6211443]",
+    "comm": "Berrechid",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "hassan II (Berrechid) [6210816]",
+    "comm": "Berrechid",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Deroua Expansion [6241270]",
+    "comm": "Deroua",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Crédit Agricole",
+    "name": "Berrechid [62100D8]",
+    "comm": "Berrechid",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Banque Populaire",
+    "name": "ALLAL BEN ABDELLAH (Berrechid) [6210750]",
+    "comm": "Berrechid",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Deroua [6240729]",
+    "comm": "Deroua",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Berrechid My Ismail [6211098]",
+    "comm": "Berrechid",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Al Barid Bank",
+    "name": "Deroua Al Massira [6241077]",
+    "comm": "Deroua",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "El Gara [6220539]",
+    "comm": "El Gara",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Banque Populaire",
+    "name": "El Gara [6220789]",
+    "comm": "El Gara",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Had Soualem Zahra [6321245]",
+    "comm": "Had Soualem",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Crédit Agricole",
+    "name": "Deroua [62400HX]",
+    "comm": "Deroua",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Had Soualem [6320588]",
+    "comm": "Had Soualem",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Crédit Agricole",
+    "name": "OULED ABBOU (Oulad Abbou) [62300S4]",
+    "comm": "Oulad Abbou",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Acima Berrechid [6210760]",
+    "comm": "Berrechid",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Crédit Agricole",
+    "name": "El Gara [62200B6]",
+    "comm": "El Gara",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Al Barid Bank",
+    "name": "Oulad Abbou [6230870]",
+    "comm": "Oulad Abbou",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "AG.SIDI RAHAL (Sidi Rahal Chatai) [6250989]",
+    "comm": "Sidi Rahal Chatai",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Bank of Africa",
+    "name": "Had Soualem (Soualem Trifiya) [6290001]",
+    "comm": "Had Soualem",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Crédit Agricole",
+    "name": "Soualem Trifia (Soualem Trifiya) [62900BH]",
+    "comm": "Had Soualem",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Succursale Lahrizi (Casablanca) [7800000]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Arreda (CDM)",
+    "name": "Espace participatif CASANEARSHORE (Casablanca) [7800925]",
+    "comm": "Aïn-Chock",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Baladia (Casablanca) [7800005]",
+    "comm": "Mers-Sultan",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Pelle (Casablanca) [7800002]",
+    "comm": "Asoukhour Assawda",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Crédit Agricole",
+    "name": "HAD SOUALEM (Soualem Trifiya) [62900G1]",
+    "comm": "Had Soualem",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Grande Ceinture (Casablanca) [7800007]",
+    "comm": "Hay-Mohammadi",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Banque Populaire",
+    "name": "Ouled Abbou (Oulad Abbou) [6230736]",
+    "comm": "Oulad Abbou",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Cite Djemaa (Casablanca) [7800006]",
+    "comm": "Ben-M'sick",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Dakar (Casablanca) [7800010]",
+    "comm": "Asoukhour Assawda",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Mediouna (Casablanca) [7800014]",
+    "comm": "Mers-Sultan",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Direction Generale (Casablanca) [7800015]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Moulay Ismail (Casablanca) [7800019]",
+    "comm": "Asoukhour Assawda",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "AGENCE PARANFA CASA (Casablanca) [7800027]",
+    "comm": "Anfa",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Beausejour (Casablanca) [7800029]",
+    "comm": "Hay-Hassani",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Liberte (Casablanca) [7800001]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "C .I.L (Casablanca) [7800048]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Succursale My Youssef (Casablanca) [7800028]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA Sidi Bernoussi (Casablanca) [7800086]",
+    "comm": "Sidi Bernoussi",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Ibn Tachfine (Casablanca) [7800008]",
+    "comm": "Asoukhour Assawda",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Marjane Ain Sebaa (Casablanca) [7800076]",
+    "comm": "Aïn-Sebaâ",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "CIH Bank",
+    "name": "El Mansouria [1160339]",
+    "comm": "El Mansouria",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA MOUSSA BNOU NOUSSAIR (Casablanca) [7801008]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA.BD.TAZA (Casablanca) [7801017]",
+    "comm": "Aïn-Chock",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA Sidi Maarouf (Casablanca) [7800110]",
+    "comm": "Aïn-Chock",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "La Villette (Casablanca) [7800102]",
+    "comm": "Asoukhour Assawda",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA El Oulfa (Casablanca) [7800111]",
+    "comm": "Hay-Hassani",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA Oqba Ibn Nafia (Casablanca) [7800114]",
+    "comm": "Hay-Mohammadi",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA Hay El Farah (Casablanca) [7800095]",
+    "comm": "Al-Fida",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA Sidi Othman (Casablanca) [7800112]",
+    "comm": "Sidi Othmane",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA Riviera (Casablanca) [7800117]",
+    "comm": "Maârif",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA SIDI MAAROUF ALMAWLID (Casablanca) [7801029]",
+    "comm": "Aïn-Chock",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA Y.E.M. (Casablanca) [7800115]",
+    "comm": "Maârif",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence du Personnel (Casablanca) [7800119]",
+    "comm": "Mers-Sultan",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA TARIK EL KHEIR (Casablanca) [7801089]",
+    "comm": "Sidi Bernoussi",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA Gauthier (Casablanca) [7800120]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence 2 Mars (Casablanca) [7800122]",
+    "comm": "Sidi Othmane",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA Oued Eddahab (Casablanca) [7800118]",
+    "comm": "Sbata",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA Expansion (Casablanca) [7800124]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA MADINAT ERRAHMA (Casablanca) [7801235]",
+    "comm": "Hay-Hassani",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA Al Massira (Casablanca) [7800125]",
+    "comm": "Maârif",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Rond Point des Sports (Casablanca) [7800123]",
+    "comm": "Anfa",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "El Maarif (Casablanca) [7800127]",
+    "comm": "Aïn-Sebaâ",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA RYAD HAY EL HASSANI (Casablanca) [7801257]",
+    "comm": "Hay-Hassani",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Succursale Al Mansour Eddahabi (Casablanca) [7800126]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Al Barid Bank",
+    "name": "El Gara [6220542]",
+    "comm": "El Gara",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA AL MAGHRIB AL ARABI (Casablanca) [7801324]",
+    "comm": "Sidi Moumen",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA LAHRAOUIYINE (Casablanca) [7801337]",
+    "comm": "Anfa",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA AIN SEBAA (Casablanca) [7800079]",
+    "comm": "Aïn-Sebaâ",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA BD.TAH (Casablanca) [7801343]",
+    "comm": "Aïn-Chock",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA BOULEVARD ESSALAM (Casablanca) [7801401]",
+    "comm": "Sidi Moumen",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Banque Populaire",
+    "name": "AL IZDIHAR (Berrechid) [6210778]",
+    "comm": "Berrechid",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence Socrate (Casablanca) [7800128]",
+    "comm": "Maârif",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Mohamed V (Berrechid) [6210422]",
+    "comm": "Berrechid",
+    "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+  },
+  {
+    "brand": "Banque Populaire",
+    "name": "AL YOUSR (Berrechid) [6210745]",
+    "comm": "Berrechid",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA QUARTIER FLORIDA (Casablanca) [7801532]",
+    "comm": "Aïn-Chock",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence CASA Bourgogne (Casablanca) [7800178]",
+    "comm": "Anfa",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence Bd Anfa CASA (Casablanca) [7800116]",
+    "comm": "Sidi Belyout",
+    "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Hay Hassani (Casablanca) [7800179]",
+    "comm": "Hay-Hassani",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence Sidi Moumen (Casablanca) [7800182]",
+    "comm": "Sidi Moumen",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence CASA Bir Anzarane (Casablanca) [7800191]",
+    "comm": "Maârif",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Succursale 2001 (Casablanca) [7800200]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Casa Sud (Casablanca) [7800205]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence Bagatelle (Casablanca) [7800129]",
+    "comm": "Maârif",
+    "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA Korea (Casablanca) [7800212]",
+    "comm": "Al-Fida",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA Khawarizmi (Casablanca) [7800213]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA Moulay Rachid (Casablanca) [7800214]",
+    "comm": "Moulay Rachid",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "B.C.M. Marjane (Casablanca) [7800217]",
+    "comm": "Sidi Bernoussi",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Anoual (Casablanca) [7800218]",
+    "comm": "Maârif",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Dam Casablanca Center [7801511]",
+    "comm": "Maârif",
+    "error": "The read operation timed out"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Succursale Ain Sebaa Expansion (Casablanca) [7800227]",
+    "comm": "Aïn-Sebaâ",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Sidi Bernoussi 2 (Casablanca) [7800224]",
+    "comm": "Sidi Bernoussi",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Mediouna Expansion (Casablanca) [7800229]",
+    "comm": "Ben-M'sick",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence Souktani (Casablanca) [7800239]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Succursale F.A.R. (Casablanca) [7800237]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence Rembrandt (Casablanca) [7800238]",
+    "comm": "Maârif",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "SHOPPING BANK CASA MARINA (Casablanca) [7801526]",
+    "comm": "Asoukhour Assawda",
+    "error": "The read operation timed out"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence Val D'ANFA (Casablanca) [7800243]",
+    "comm": "Maârif",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Les Iris (Casablanca) [7800245]",
+    "comm": "Maârif",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence Abdelmoumen (Casablanca) [7800246]",
+    "comm": "Maârif",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Mohamed V (Casablanca) [7800011]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "SHOPPING BANK CASA TACHFINE CENTRE (Casablanca) [7801251]",
+    "comm": "Asoukhour Assawda",
+    "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence Ghandi (Casablanca) [7800259]",
+    "comm": "Maârif",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence Ambassadeur Ben Aicha (Casablanca) [7800262]",
+    "comm": "Asoukhour Assawda",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence Oasis (Casablanca) [7800171]",
+    "comm": "Anfa",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence Al Mchwar (Casablanca) [7800263]",
+    "comm": "Mers-Sultan",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence.Twin center (Casablanca) [7800261]",
+    "comm": "Aïn-Chock",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence Belvedere (Casablanca) [7800274]",
+    "comm": "Asoukhour Assawda",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Sidi Maarouf (Casablanca) [7800241]",
+    "comm": "Aïn-Chock",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence Palmiers (Casablanca) [7800266]",
+    "comm": "Maârif",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA AL FARAH MOSQUEE AL AMAL (Casablanca) [7801384]",
+    "comm": "Al-Fida",
+    "error": "The read operation timed out"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence My Abdellah (Casablanca) [7800279]",
+    "comm": "Aïn-Chock",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence CASA Zerktouni (Casablanca) [7800180]",
+    "comm": "Sidi Belyout",
+    "error": "The read operation timed out"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "BCM Oued Edd. Expansion (Casablanca) [7800275]",
+    "comm": "Sbata",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Forces Auxiliaires (Casablanca) [7800293]",
+    "comm": "Moulay Rachid",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence Oulfa Expansion (Casablanca) [7800264]",
+    "comm": "Hay-Hassani",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence Horizons (Casablanca) [7800300]",
+    "comm": "Al-Fida",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "AG RUE DE ROME (Casablanca) [7800307]",
+    "comm": "Mers-Sultan",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Longchamp (Casablanca) [7800316]",
+    "comm": "Hay-Hassani",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "BERNOUSSI EXPANSION (Casablanca) [7800309]",
+    "comm": "Sidi Bernoussi",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA ZEFZAF EXPANSION (Casablanca) [7801510]",
+    "comm": "Sidi Moumen",
+    "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "STANDHAL (Casablanca) [7800310]",
+    "comm": "Maârif",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence Ammar Riffi (Casablanca) [7800260]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Pleiades (Casablanca) [7800333]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Derb El Kabir (Casablanca) [7800272]",
+    "comm": "Al-Fida",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Les Arenes (Casablanca) [7800317]",
+    "comm": "Anfa",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "La Mecque (Casablanca) [7800330]",
+    "comm": "Aïn-Chock",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Al Hamd (Casablanca) [7800335]",
+    "comm": "Aïn-Sebaâ",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "MECHOUAR (Casablanca) [7800341]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "MANDARONA (Casablanca) [7800340]",
+    "comm": "Aïn-Chock",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA.KHOUZAMA (Casablanca) [7801023]",
+    "comm": "Hay-Hassani",
+    "error": "The read operation timed out"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Ain Chock (Casablanca) [7800334]",
+    "comm": "Al-Fida",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "MANSOUR EDDAHBI (Casablanca) [7800342]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Akid El Allam (Casablanca) [7800349]",
+    "comm": "Moulay Rachid",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Hassan II (Casablanca) [7800350]",
+    "comm": "Hay-Hassani",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Les Consulats (Casablanca) [7800347]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Mustapha El Maani (Casablanca) [7800351]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Rahal El Meskini (Casablanca) [7800353]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Place des Halles (Casablanca) [7800356]",
+    "comm": "Maârif",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Yacoub El Mansour (Casablanca) [7800355]",
+    "comm": "Sidi Othmane",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence El Fath (Casablanca) [7800299]",
+    "comm": "Hay-Hassani",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Yacoub El Mansour (Casablanca) [7800354]",
+    "comm": "Ben-M'sick",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Alle des Tournes (Casablanca) [7800359]",
+    "comm": "Maârif",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Harti (Casablanca) [7800360]",
+    "comm": "Moulay Rachid",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Bir Anzarane (Casablanca) [7800357]",
+    "comm": "Mers-Sultan",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Abdelmoumen (Casablanca) [7800364]",
+    "comm": "Ben-M'sick",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Oum Errabii (Casablanca) [7800366]",
+    "comm": "Hay-Hassani",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence Eloulfa II (Casablanca) [7800278]",
+    "comm": "Hay-Hassani",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA Idris 1ER (Casablanca) [7800190]",
+    "comm": "Maârif",
+    "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "El Idrissia (Casablanca) [7800280]",
+    "comm": "Sidi Belyout",
+    "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Victoir (Casablanca) [7800373]",
+    "comm": "Moulay Rachid",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Ain Borja (Casablanca) [7800331]",
+    "comm": "Asoukhour Assawda",
+    "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "El Ghaffari (Casablanca) [7800376]",
+    "comm": "Sbata",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Salmia (Casablanca) [7800337]",
+    "comm": "Sbata",
+    "error": "The read operation timed out"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Oulmes (Casablanca) [7800339]",
+    "comm": "Mers-Sultan",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Al Masjid (Casablanca) [7800381]",
+    "comm": "Al-Fida",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Bouchentouf (Casablanca) [7800380]",
+    "comm": "Al-Fida",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Ghandi (Casablanca) [7800383]",
+    "comm": "Aïn-Chock",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Mustapha El Maani (Casablanca) [7800385]",
+    "comm": "Aïn-Sebaâ",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "11 Janvier (Casablanca) [7800388]",
+    "comm": "Hay-Hassani",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Emile Zola (Casablanca) [7800362]",
+    "comm": "Asoukhour Assawda",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Ba Hmad (Casablanca) [7800358]",
+    "comm": "Asoukhour Assawda",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "El Hank (Casablanca) [7800391]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Hassan Seghir (Casablanca) [7800363]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Belvedere (Casablanca) [7800384]",
+    "comm": "Sidi Bernoussi",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Mediouna (Casablanca) [7800368]",
+    "comm": "Aïn-Sebaâ",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Racine (Casablanca) [7800395]",
+    "comm": "Anfa",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Drissia III (Casablanca) [7800369]",
+    "comm": "Al-Fida",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Succursale Hassan II (Casablanca) [7800256]",
+    "comm": "Aïn-Chock",
+    "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Hay Hassani (Casablanca) [7800390]",
+    "comm": "Hay-Hassani",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Zenata-Ain Sebaa (Casablanca) [7800402]",
+    "comm": "Aïn-Sebaâ",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Hay Assalama (Casablanca) [7800401]",
+    "comm": "Moulay Rachid",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Aknoul (Casablanca) [7800375]",
+    "comm": "Sbata",
+    "error": "The read operation timed out"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Massira El Khadra (Casablanca) [7800407]",
+    "comm": "Anfa",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Grande Ceinture (Casablanca) [7800367]",
+    "comm": "Moulay Rachid",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Porte d'Anfa (Casablanca) [7800409]",
+    "comm": "Mers-Sultan",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Al Fida (Casablanca) [7800430]",
+    "comm": "Maârif",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Al Moukawama (Casablanca) [7800403]",
+    "comm": "Moulay Rachid",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "C.A HASSANI II (Casablanca) [7800541]",
+    "comm": "Aïn-Chock",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Lalla Yacout (Casablanca) [7800429]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "My Idriss 1er (Casablanca) [7800413]",
+    "comm": "Anfa",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "El Farah Exp (Casablanca) [7800600]",
+    "comm": "Al-Fida",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "6 Novembre (Casablanca) [7800607]",
+    "comm": "Hay-Mohammadi",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Sidi Abderrahmane (Casablanca) [7800379]",
+    "comm": "Hay-Hassani",
+    "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Rte Azemmour (Casablanca) [7800628]",
+    "comm": "Sidi Moumen",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "TAHAR SEBTI (Casablanca) [7800343]",
+    "comm": "Sbata",
+    "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Hay Chrifa (Casablanca) [7800630]",
+    "comm": "Aïn-Chock",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA BERNOUSSI AL QODS (Casablanca) [7800638]",
+    "comm": "Sidi Bernoussi",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Route Mediouna (Casablanca) [7800389]",
+    "comm": "Sidi Moumen",
+    "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Bourgogne (Casablanca) [7800396]",
+    "comm": "Anfa",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA CHAHDIA (Casablanca) [7800663]",
+    "comm": "Hay-Hassani",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Al Madina Al Jadida (Casablanca) [7800667]",
+    "comm": "Sidi Othmane",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Jaouhara (Casablanca) [7800666]",
+    "comm": "Sidi Moumen",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "10 Mars (Casablanca) [7800393]",
+    "comm": "Anfa",
+    "error": "The read operation timed out"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Anfa (Casablanca) [7800392]",
+    "comm": "Sidi Belyout",
+    "error": "The read operation timed out"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Bouziane (Casablanca) [7800673]",
+    "comm": "Sidi Othmane",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Atlantique (Casablanca) [7800693]",
+    "comm": "Aïn-Sebaâ",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Casa Nil (Casablanca) [7800664]",
+    "comm": "Ben-M'sick",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Ennassim (Casablanca) [7800695]",
+    "comm": "Hay-Hassani",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Val Fleuri (Casablanca) [7800697]",
+    "comm": "Sidi Bernoussi",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Sour Jdid (Casablanca) [7800715]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Riviera (Casablanca) [7800398]",
+    "comm": "Moulay Rachid",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA AL QODS (Casablanca) [7800547]",
+    "comm": "Sidi Bernoussi",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Al Khalil (Casablanca) [7800718]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Sidi Moumen (Casablanca) [7800737]",
+    "comm": "Sidi Moumen",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "ACIMA CASA INARA (Casablanca) [7800687]",
+    "comm": "Aïn-Chock",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Bd Ali Yata (Casablanca) [7800738]",
+    "comm": "Hay-Mohammadi",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA Hay Tissir (Casablanca) [7800773]",
+    "comm": "Mers-Sultan",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Ziraoui (Casablanca) [7800769]",
+    "comm": "Sidi Belyout",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Al Joulane (Casablanca) [7800596]",
+    "comm": "Sidi Othmane",
+    "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Rue de Sebta (Casablanca) [7800637]",
+    "comm": "Maârif",
+    "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Chefchaouni (Casablanca) [7800742]",
+    "comm": "Aïn-Chock",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Gare (Casablanca) [7800854]",
+    "comm": "Mers-Sultan",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Nearshoore (Casablanca) [7800906]",
+    "comm": "Maârif",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "My Abdellah (Casablanca) [7800631]",
+    "comm": "Aïn-Chock",
+    "error": "The read operation timed out"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Zenata (Casablanca) [7800908]",
+    "comm": "Aïn-Sebaâ",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Lissasfa (Casablanca) [7800670]",
+    "comm": "Hay-Hassani",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA AVENUE TAN TAN (Casablanca) [7800937]",
+    "comm": "Hay-Hassani",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Bank Al Yousr",
+    "name": "AIN SEBAA (Casablanca) [7801130]",
+    "comm": "Aïn-Sebaâ",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Bank Al Karam (ex-BTI)",
+    "name": "CASA BELVEDERE (Casablanca) [7800013]",
+    "comm": "Maârif",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Zoubeir (Casablanca) [7800696]",
+    "comm": "Hay-Hassani",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Al Hadika (Casablanca) [7800694]",
+    "comm": "Sidi Bernoussi",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Crédit Agricole",
+    "name": "CASA SIDI MAAROUF (Casablanca) [78000W0]",
+    "comm": "Aïn-Chock",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "CIH Bank",
+    "name": "Sidi Maarouf (Casablanca) [7800110]",
+    "comm": "Aïn-Chock",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Bank of Africa",
+    "name": "Sidi Maarouf (Casablanca) [7800069]",
+    "comm": "Aïn-Chock",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Al Azhar (Casablanca) [7800397]",
+    "comm": "Sidi Moumen",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "CIH Bank",
+    "name": "CASA LA COLLINE (Casablanca) [7800320]",
+    "comm": "Aïn-Chock",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Dar Al Amane",
+    "name": "SIDI BERNOUSSI (Casablanca) [7800002]",
+    "comm": "Sidi Bernoussi",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Umnia Bank",
+    "name": "Casablanca Sidi Bernoussi [7801022]",
+    "comm": "Sidi Bernoussi",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Emile Zola (Casablanca) [7800606]",
+    "comm": "Sbata",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Ain Harrouda [7960636]",
+    "comm": "Ain Harrouda",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Bni Yakhlaf (Bni Yakhlef) [1220750]",
+    "comm": "Ain Harrouda",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Al Barid Bank",
+    "name": "Mohammedia Rachidia [7870565]",
+    "comm": "Mohammadia",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Union Africaine (Casablanca) [7800731]",
+    "comm": "Ben-M'sick",
+    "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "MHAMMEDIA QUARTIER DU PARC (Mohammedia) [7871533]",
+    "comm": "Mohammadia",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "ACIMA CASA HY CHABAB (Casablanca) [7800833]",
+    "comm": "Moulay Rachid",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Dam Mohammedia [7871538]",
+    "comm": "Mohammadia",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "CASA IZDIHARII (Casablanca) [7800839]",
+    "comm": "Aïn-Chock",
+    "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Anfa (Mohammedia) [7870640]",
+    "comm": "Mohammadia",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "El Ouafa (Mohammedia) [7870652]",
+    "comm": "Mohammadia",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Annahda (Casablanca) [7800831]",
+    "comm": "Hay-Mohammadi",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Expansion (Mohammedia) [7870653]",
+    "comm": "Mohammadia",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "MOHAMMADIA AV DES FAR (Mohammedia) [7870785]",
+    "comm": "Mohammadia",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Bank Al Yousr",
+    "name": "LA COLLINE SIDI MAAROUF (Casablanca) [7801120]",
+    "comm": "Aïn-Chock",
+    "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Al Falah (Mohammedia) [7870853]",
+    "comm": "Mohammadia",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Bank of Africa",
+    "name": "Hassan II (Mohammedia) [7870004]",
+    "comm": "Mohammadia",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Pont Blondin (Mohammedia) [7870879]",
+    "comm": "Mohammadia",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Bank of Africa",
+    "name": "SIDI MAAROUF ROUTE SIDI MESSAOUD (Casablanca) [7800134]",
+    "comm": "Aïn-Chock",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Hassan II (Mohammedia) [7870419]",
+    "comm": "Mohammadia",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Banque Populaire",
+    "name": "Amal I (Tit Mellil) [7970919]",
+    "comm": "Tit Mellil",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Tit Mellil [7970641]",
+    "comm": "Tit Mellil",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Bouskoura Ville Verte [7911531]",
+    "comm": "Bouskoura",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Bouskoura [7910277]",
+    "comm": "Bouskoura",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Crédit du Maroc",
+    "name": "Bouskoura Ville Verte [7910385]",
+    "comm": "Bouskoura",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Banque Populaire",
+    "name": "Rond Point SIDI MAAROUF (Casablanca) [7800885]",
+    "comm": "Aïn-Chock",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Banque Populaire",
+    "name": "GREEN TOWN (Bouskoura) [7910932]",
+    "comm": "Bouskoura",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Banque Populaire",
+    "name": "Bouskoura [7910911]",
+    "comm": "Bouskoura",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "TAMARIS (Dar Bouazza) [7921402]",
+    "comm": "Dar Bouazza",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Dar Bouazza [7920872]",
+    "comm": "Dar Bouazza",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Crédit Agricole",
+    "name": "Dar Bouazza [79200EF]",
+    "comm": "Dar Bouazza",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Banque Populaire",
+    "name": "OULED SALEH (Bouskoura) [7910746]",
+    "comm": "Ouled Salah",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Banque Populaire",
+    "name": "SIDI BERNOUSSI (Casablanca) [7800827]",
+    "comm": "Sidi Bernoussi",
+    "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+  },
+  {
+    "brand": "Banque Populaire",
+    "name": "SIDI MAAROUF (Casablanca) [7800847]",
+    "comm": "Aïn-Chock",
+    "error": "The read operation timed out"
+  },
+  {
+    "brand": "Banque Populaire",
+    "name": "Nouaceur [7940993]",
+    "comm": "Nouaceur",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Mohammedia [7870017]",
+    "comm": "Mohammadia",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "CIH Bank",
+    "name": "Dar Bouazza Route D'Azemour [7920341]",
+    "comm": "Dar Bouazza",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Bank of Africa",
+    "name": "OULED SALEH (Oulad Salah) [7950002]",
+    "comm": "Ouled Salah",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Agence Al Moukawama (Mohammedia) [7870103]",
+    "comm": "Mohammadia",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "BMCI",
+    "name": "Casa Sidi Maarouf (Casablanca) [7800006]",
+    "comm": "Aïn-Chock",
+    "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Alia (Mohammedia) [7870420]",
+    "comm": "Mohammadia",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Shpg Bank Les Myriades Bouskoura [7911530]",
+    "comm": "Bouskoura",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Hay Riyad (Mohammedia) [7870753]",
+    "comm": "Mohammadia",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Mediouna [7930500]",
+    "comm": "Mediouna",
+    "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "Nouaceur [7941508]",
+    "comm": "Nouaceur",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Banque Populaire",
+    "name": "Arrahma (Dar Bouazza) [7920715]",
+    "comm": "Dar Bouazza",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Banque Populaire",
+    "name": "Deroua (Nouaceur) [7940737]",
+    "comm": "Nouaceur",
+    "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+  },
+  {
+    "brand": "Attijariwafa bank",
+    "name": "OULED SALEH (Oulad Salah) [7951266]",
+    "comm": "Ouled Salah",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "brand": "Bank of Africa",
+    "name": "Bouskoura Golf City [7910002]",
+    "comm": "Bouskoura",
+    "error": "HTTP Error 429: Too Many Requests"
+  }
+]

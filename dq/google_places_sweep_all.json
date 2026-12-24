@@ -1,0 +1,4832 @@
+[
+  {
+    "place_id": "ChIJO6rcl2Mtpg0RqzhMz9-ZD8k",
+    "zone": "Core_33.535_-7.630",
+    "name": "CIH",
+    "brand_key": "cih",
+    "lat": 33.5323612,
+    "lon": -7.615615799999999,
+    "status": "OPERATIONAL",
+    "addr": "Boulevard Al Qods Lot 152, Prefecture, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJoekoXRYtpg0Rp_WCMkXuixY",
+    "zone": "Core_33.535_-7.630",
+    "name": "BMCI Leasing/Centre D'affaires La Colline",
+    "brand_key": "bmci",
+    "lat": 33.536321099999995,
+    "lon": -7.64005,
+    "status": "OPERATIONAL",
+    "addr": "N11, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJYwVy2uktpg0RkYlr06idWR0",
+    "zone": "Core_33.535_-7.630",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.5410495,
+    "lon": -7.6429374999999995,
+    "status": "OPERATIONAL",
+    "addr": "La Colline, Zénith, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJOdJMHT0tpg0RSMaqG2h5OBk",
+    "zone": "Core_33.535_-7.630",
+    "name": "BMCE",
+    "brand_key": "boa",
+    "lat": 33.541202399999996,
+    "lon": -7.6417327,
+    "status": "OPERATIONAL",
+    "addr": "IMMEUBLE ZENITH MILLENIUM N° 2 BIS, Casablanca 20190, Morocco"
+  },
+  {
+    "place_id": "ChIJS2rjy2Mtpg0RlXzMFlwHqIY",
+    "zone": "Core_33.535_-7.630",
+    "name": "Attijariwafa bank (Al Qods)",
+    "brand_key": "awb",
+    "lat": 33.533349699999995,
+    "lon": -7.614432700000001,
+    "status": "OPERATIONAL",
+    "addr": "Immeuble 631، Bd Al Qods, الدار البيضاء 20460, Morocco"
+  },
+  {
+    "place_id": "ChIJ5X2SnUctpg0R0SqnCMO1ci0",
+    "zone": "Core_33.535_-7.630",
+    "name": "Attijariwafa bank",
+    "brand_key": "awb",
+    "lat": 33.5473159,
+    "lon": -7.6322232,
+    "status": "OPERATIONAL",
+    "addr": "G9W9+W4C, Bd de La Mecque, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJ9ZIbPsMtpg0R8-wf_bvpX5s",
+    "zone": "Core_33.535_-7.630",
+    "name": "Attijariwafa bank",
+    "brand_key": "awb",
+    "lat": 33.5271105,
+    "lon": -7.641293699999999,
+    "status": "OPERATIONAL",
+    "addr": "Al Mawlid، 51 Bd El Qods, الدار البيضاء 20370, Morocco"
+  },
+  {
+    "place_id": "ChIJrWxuM2Itpg0RgSLdRDADdQg",
+    "zone": "Core_33.535_-7.630",
+    "name": "Banque Populaire Hay Chrifa",
+    "brand_key": "bcp",
+    "lat": 33.5335043,
+    "lon": -7.614105299999999,
+    "status": "OPERATIONAL",
+    "addr": "629, bd El Qods, lot. 32, lotiss. Ouled Taleb, hay Chrifa, Casablanca 20470, Morocco"
+  },
+  {
+    "place_id": "ChIJL9xPaUctpg0R6fqSanjnihY",
+    "zone": "Core_33.535_-7.630",
+    "name": "Crédit du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.5462533,
+    "lon": -7.6320288000000005,
+    "status": "OPERATIONAL",
+    "addr": "Bd Panoramique, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJzYqghTstpg0Ry6naOk-t2EM",
+    "zone": "Core_33.535_-7.630",
+    "name": "Attijariwafa bank",
+    "brand_key": "awb",
+    "lat": 33.544239999999995,
+    "lon": -7.64005,
+    "status": "OPERATIONAL",
+    "addr": "Marjane Californie، Marjane Hypermarket California Mall, Bd Dammam, Bouskoura 20150, Morocco"
+  },
+  {
+    "place_id": "ChIJH1uzIT0tpg0RJY3mX3Oya0k",
+    "zone": "Core_33.535_-7.630",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.540949399999995,
+    "lon": -7.642677999999999,
+    "status": "OPERATIONAL",
+    "addr": "Lot Attaoufik، Angle Rue 1 et Bd 63 Bd de Fes, الدار البيضاء 20270, Morocco"
+  },
+  {
+    "place_id": "ChIJWUwfEEctpg0RUpKzRDVmv0k",
+    "zone": "Core_33.535_-7.630",
+    "name": "Banque Populaire Bd de la Mecque",
+    "brand_key": "bcp",
+    "lat": 33.546621099999996,
+    "lon": -7.631160400000001,
+    "status": "OPERATIONAL",
+    "addr": "G9W9+JGW, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJZxlCIT0tpg0RfPdjiLvSswM",
+    "zone": "Core_33.535_-7.630",
+    "name": "Citibank",
+    "brand_key": null,
+    "lat": 33.54108610000001,
+    "lon": -7.6419729,
+    "status": "OPERATIONAL",
+    "addr": "G9R5+C6J, Bd de Fes, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJlzXYLg4tpg0R3j136iETRxI",
+    "zone": "Core_33.535_-7.630",
+    "name": "Banque Populaire البنك الشعبي",
+    "brand_key": "bcp",
+    "lat": 33.5268774,
+    "lon": -7.640841,
+    "status": "OPERATIONAL",
+    "addr": "1100 Bd El Qods, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJU04okmMtpg0RZujkkrnvR-c",
+    "zone": "Core_33.535_-7.630",
+    "name": "BANK OF AFRICA",
+    "brand_key": "boa",
+    "lat": 33.532621,
+    "lon": -7.6160304,
+    "status": "OPERATIONAL",
+    "addr": "G9MM+2HX, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJa1gi1A8tpg0R37LftGF9oYY",
+    "zone": "Core_33.535_-7.630",
+    "name": "Banque Société Générale",
+    "brand_key": "saham",
+    "lat": 33.5250767,
+    "lon": -7.6411488,
+    "status": "OPERATIONAL",
+    "addr": "G9G5+2GQ Shore 14, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJKcQ4XhYtpg0RnjaUmBi5B3E",
+    "zone": "Core_33.535_-7.630",
+    "name": "Saham Bank La Colline",
+    "brand_key": "saham",
+    "lat": 33.5360276,
+    "lon": -7.6398967,
+    "status": "OPERATIONAL",
+    "addr": "Residence Les Alizes Lot La Colline II, Casablanca 20150, Morocco"
+  },
+  {
+    "place_id": "ChIJN4XJ2jwtpg0RGR6rMGHbrVA",
+    "zone": "Core_33.535_-7.630",
+    "name": "Banque Populaire Attawfiq",
+    "brand_key": "bcp",
+    "lat": 33.5417,
+    "lon": -7.64319,
+    "status": "OPERATIONAL",
+    "addr": "Sidi Maarouf, lotissement Etawfik Lot 16&18-casablanca, Casablanca 20470, Morocco"
+  },
+  {
+    "place_id": "ChIJf4bmTQotpg0RD2N4qg-1jJk",
+    "zone": "Core_33.535_-7.630",
+    "name": "Credit Agricole",
+    "brand_key": "cam",
+    "lat": 33.541375099999996,
+    "lon": -7.6432858,
+    "status": "OPERATIONAL",
+    "addr": "IBM, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJg89zvGMtpg0RQ9LI593RD_8",
+    "zone": "Core_33.535_-7.630",
+    "name": "SGMB",
+    "brand_key": "saham",
+    "lat": 33.532560499999995,
+    "lon": -7.6151787,
+    "status": "OPERATIONAL",
+    "addr": "G9MM+2WG, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJ47ZvkeAypg0RA4fOuxHf7Es",
+    "zone": "Core_33.535_-7.570",
+    "name": "بنك الشعبي",
+    "brand_key": "bcp",
+    "lat": 33.5416387,
+    "lon": -7.5716519,
+    "status": "OPERATIONAL",
+    "addr": "GCRH+M85, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJhxU5huAypg0R8d9ItzkCUk4",
+    "zone": "Core_33.535_-7.570",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.542060899999996,
+    "lon": -7.5709963,
+    "status": "OPERATIONAL",
+    "addr": "GCRH+RJC, Bd Oued Ad Dahab, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJV8aDOgAzpg0RHhjKyAchc3c",
+    "zone": "Core_33.535_-7.570",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.547602,
+    "lon": -7.574236,
+    "status": "OPERATIONAL",
+    "addr": "470 Bd Commandant Driss Al Harti, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJ0fICz-Eypg0RHXfrQGXCjPo",
+    "zone": "Core_33.535_-7.570",
+    "name": "Attijariwafa Bank Oued Eddahab Expansion",
+    "brand_key": "awb",
+    "lat": 33.5395,
+    "lon": -7.568939999999999,
+    "status": "OPERATIONAL",
+    "addr": "352, avenue Makdad Lahrizi, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJmZAspOEypg0RX-dyCT-4aV0",
+    "zone": "Core_33.535_-7.570",
+    "name": "banque populaire",
+    "brand_key": "bcp",
+    "lat": 33.5390795,
+    "lon": -7.570397100000001,
+    "status": "OPERATIONAL",
+    "addr": "314 Bd Mekdad Lahrizi, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJz0PmqcIypg0R4BOBhQInDII",
+    "zone": "Core_33.535_-7.570",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.542212899999996,
+    "lon": -7.579305799999999,
+    "status": "OPERATIONAL",
+    "addr": "GCRC+V7P, Bd Dakhla, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJCV0sLxczpg0RGdpHsnKuqQY",
+    "zone": "Core_33.535_-7.570",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.538660500000006,
+    "lon": -7.554862900000001,
+    "status": "OPERATIONAL",
+    "addr": "Angles Avenues El Harti، Boulevard Al Joulane, Dar-el-Beida 20700, Morocco"
+  },
+  {
+    "place_id": "ChIJsQkxHOcypg0R1JGhbeEsbiA",
+    "zone": "Core_33.535_-7.570",
+    "name": "Saham Bank Oued Eddahab",
+    "brand_key": "saham",
+    "lat": 33.539874,
+    "lon": -7.575254999999999,
+    "status": "OPERATIONAL",
+    "addr": "Angle rue 181 et Bd. Oued Eddahab. Cite Djemaa, Casablanca 20450, Morocco"
+  },
+  {
+    "place_id": "ChIJ_chba9wypg0RKq3HJBYBq18",
+    "zone": "Core_33.535_-7.570",
+    "name": "Crédit du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.546913800000006,
+    "lon": -7.5748619,
+    "status": "OPERATIONAL",
+    "addr": "Bd Commandant Driss Al Harti, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJScYylOAypg0Ri9r4e_WXdhc",
+    "zone": "Core_33.535_-7.570",
+    "name": "BANK OF AFRICA",
+    "brand_key": "boa",
+    "lat": 33.5414862,
+    "lon": -7.5719121,
+    "status": "OPERATIONAL",
+    "addr": "GCRH+H6W, Bd Oued Ad Dahab, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJAR1oIucypg0R99XXqXfycFs",
+    "zone": "Core_33.535_-7.570",
+    "name": "Banque Populaire Oued Eddahab",
+    "brand_key": "bcp",
+    "lat": 33.540197299999996,
+    "lon": -7.5747108999999995,
+    "status": "CLOSED_TEMPORARILY",
+    "addr": "91, Av. Oued Eddahab Jamila 7, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJ1-4IMxEzpg0Ru5q-M2lrF5k",
+    "zone": "Core_33.535_-7.570",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.538043099999996,
+    "lon": -7.553551400000001,
+    "status": "OPERATIONAL",
+    "addr": "GCQW+6H8, Boulevard Al Joulane, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJ5_xj8Nwypg0Rr-nfwyBUYPA",
+    "zone": "Core_33.535_-7.570",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.5457215,
+    "lon": -7.576611600000001,
+    "status": "OPERATIONAL",
+    "addr": "GCWF+79J, Bd Commandant Driss Al Harti, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJLS_N0uEypg0Rq4K-_zxxazI",
+    "zone": "Core_33.535_-7.570",
+    "name": "Crédit du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.540149899999996,
+    "lon": -7.5686187,
+    "status": "OPERATIONAL",
+    "addr": "79 Avenue Mekdad Lahrizi Cité Djamaâ, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJQ4yEvOEypg0R5_gesyEZVxA",
+    "zone": "Core_33.535_-7.570",
+    "name": "BMCI",
+    "brand_key": "bmci",
+    "lat": 33.540351900000005,
+    "lon": -7.5675927000000005,
+    "status": "OPERATIONAL",
+    "addr": "340, avenue Bouchaib, Bd Mekdad Lahrizi, Casablanca 20450, Morocco"
+  },
+  {
+    "place_id": "ChIJBeUV9twypg0RpNqxl3UJA6g",
+    "zone": "Core_33.535_-7.570",
+    "name": "BANK OF AFRICA",
+    "brand_key": "boa",
+    "lat": 33.5461212,
+    "lon": -7.575997099999999,
+    "status": "OPERATIONAL",
+    "addr": "283 Bd Commandant Driss Al Harti, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJX-IJUeEypg0RkDvO37mnR_w",
+    "zone": "Core_33.535_-7.570",
+    "name": "BANK OF AFRICA",
+    "brand_key": "boa",
+    "lat": 33.5375503,
+    "lon": -7.5730869,
+    "status": "OPERATIONAL",
+    "addr": "N, 79 Bd Mekdad Lahrizi, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJxavEiD8zpg0RbvsgMOm2OC8",
+    "zone": "Core_33.535_-7.570",
+    "name": "Bank of Africa Bd TAH",
+    "brand_key": "boa",
+    "lat": 33.5344502,
+    "lon": -7.578845099999999,
+    "status": "OPERATIONAL",
+    "addr": "GCMC+QFJ, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJDYF9xuUypg0R0I_3_sBmg_g",
+    "zone": "Core_33.535_-7.570",
+    "name": "Banque Populaire Tah",
+    "brand_key": "bcp",
+    "lat": 33.535691199999995,
+    "lon": -7.577030399999999,
+    "status": "OPERATIONAL",
+    "addr": "GCPF+75H, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJ59EyvOAypg0RFvs_fD0Otjg",
+    "zone": "Core_33.535_-7.570",
+    "name": "Wafa Cash western union",
+    "brand_key": null,
+    "lat": 33.541658,
+    "lon": -7.5723246,
+    "status": "OPERATIONAL",
+    "addr": "GCRH+M37, Bd Oued Ad Dahab, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJBbcjThEzpg0Rf4LUKEUsdzo",
+    "zone": "Core_33.535_-7.540",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.537925,
+    "lon": -7.552835000000001,
+    "status": "OPERATIONAL",
+    "addr": "182 Boulevard Al Joulane, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJXbRDTREzpg0Rrs6Jn9NOtDQ",
+    "zone": "Core_33.535_-7.540",
+    "name": "Credit Agricole Morocco",
+    "brand_key": "cam",
+    "lat": 33.5381504,
+    "lon": -7.5525878,
+    "status": "OPERATIONAL",
+    "addr": "GCQW+7X7, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJz-GZ3X0zpg0RNLJ4YH4nv1E",
+    "zone": "Core_33.535_-7.540",
+    "name": "التجاري وفا بنك",
+    "brand_key": "awb",
+    "lat": 33.5291687,
+    "lon": -7.5261263000000005,
+    "status": "OPERATIONAL",
+    "addr": "GFHF+MG9, Nouvelle Lahraouine, Morocco"
+  },
+  {
+    "place_id": "ChIJgcg3VJ0zpg0R9llPq7qgBqA",
+    "zone": "Core_33.535_-7.540",
+    "name": "Attijariwafa bank Casa Marjane Sidi Othman",
+    "brand_key": "awb",
+    "lat": 33.5456444,
+    "lon": -7.5490843000000005,
+    "status": "OPERATIONAL",
+    "addr": "GFW2+793, Casablanca 20670, Morocco"
+  },
+  {
+    "place_id": "ChIJYRzb1xYzpg0Rwz4gVToDAHE",
+    "zone": "Core_33.535_-7.540",
+    "name": "BMCI SALMIA",
+    "brand_key": "bmci",
+    "lat": 33.5387286,
+    "lon": -7.554435400000001,
+    "status": "OPERATIONAL",
+    "addr": "Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJw53irNgzpg0RWPUPQ4KaYRA",
+    "zone": "Core_33.535_-7.540",
+    "name": "Attijariwafa bank (Salmia)",
+    "brand_key": "awb",
+    "lat": 33.538660500000006,
+    "lon": -7.554862900000001,
+    "status": "OPERATIONAL",
+    "addr": "63 Boulevard Al Joulane, Casablanca 20700, Morocco"
+  },
+  {
+    "place_id": "ChIJ94IBZG0zpg0RzlWJi7693gU",
+    "zone": "Core_33.535_-7.540",
+    "name": "Attijariwafa bank (Lahraouiyine)",
+    "brand_key": "awb",
+    "lat": 33.5291764,
+    "lon": -7.526127400000001,
+    "status": "OPERATIONAL",
+    "addr": "422، No. 3، Lot Nouvelle Localité d'Aménagement Groupe، Nouvelle Lahraouine 29004, Morocco"
+  },
+  {
+    "place_id": "ChIJ8Qa9XrMspg0RxDrCLkTjjf8",
+    "zone": "Core_33.555_-7.690",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.5561233,
+    "lon": -7.681246,
+    "status": "OPERATIONAL",
+    "addr": "Complexe Erac, Bd Moulouya, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJKxUYJ5stpg0RL6ttZn7xg6c",
+    "zone": "Core_33.555_-7.690",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.5513008,
+    "lon": -7.6894195,
+    "status": "OPERATIONAL",
+    "addr": "Bd Haj Fateh Lot 91, Lotissmt, Rte Moulay Thami, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJwWvkmlkrpg0RYmBbS9tMY2E",
+    "zone": "Core_33.555_-7.690",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.5483614,
+    "lon": -7.700612799999999,
+    "status": "OPERATIONAL",
+    "addr": "Route Madinat Errahma، Ryad، Dar-el-Beida, Morocco"
+  },
+  {
+    "place_id": "ChIJ8xOFFTXTpw0RgEuZ7yn5eQg",
+    "zone": "Core_33.555_-7.690",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.5600057,
+    "lon": -7.674906399999999,
+    "status": "OPERATIONAL",
+    "addr": "Boulevard Oued Oum Rabia Angle Rue Oued Laou Quartier Oulfa، Expansion 20220, Morocco"
+  },
+  {
+    "place_id": "ChIJ3zLZ1rfSpw0RjOla4LKz__4",
+    "zone": "Core_33.555_-7.690",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.558324999999996,
+    "lon": -7.6931389999999995,
+    "status": "OPERATIONAL",
+    "addr": "Riad Oulfa Groupe Habitation 1، Dar-el-Beida 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJU_pqwewtpg0R2hECgAlssvs",
+    "zone": "Core_33.555_-7.690",
+    "name": "Al Barid Bank البريد بنك",
+    "brand_key": "barid",
+    "lat": 33.54195190000001,
+    "lon": -7.694939499999999,
+    "status": "OPERATIONAL",
+    "addr": "grp. 24B، Lot. Al Azhar، الدار البيضاء، Morocco"
+  },
+  {
+    "place_id": "ChIJRz6cPjXTpw0R23vc213V4zM",
+    "zone": "Core_33.555_-7.690",
+    "name": "Saham Bank Oulfa",
+    "brand_key": "saham",
+    "lat": 33.5597184,
+    "lon": -7.6748332999999995,
+    "status": "OPERATIONAL",
+    "addr": "503, Bd Oum Rabii Oulfa, Casablanca 20220, Morocco"
+  },
+  {
+    "place_id": "ChIJt-7_FTXTpw0Ruhqnca5e2NI",
+    "zone": "Core_33.555_-7.690",
+    "name": "Banque Populaire Oum Rabii",
+    "brand_key": "bcp",
+    "lat": 33.5599746,
+    "lon": -7.673941099999999,
+    "status": "OPERATIONAL",
+    "addr": "152 Bd Oued Oum Rabia, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJH-JburYspg0RorzB_Pz3Gn4",
+    "zone": "Core_33.555_-7.690",
+    "name": "Bank of Africa",
+    "brand_key": "boa",
+    "lat": 33.5517547,
+    "lon": -7.6811805,
+    "status": "OPERATIONAL",
+    "addr": "H829+PGP, 458 Bd Oued Sebou, Casablanca 20220, Morocco"
+  },
+  {
+    "place_id": "ChIJi6XPaqQtpg0RIXoyxqjuXsE",
+    "zone": "Core_33.555_-7.690",
+    "name": "Attijariwafabank agence oued Sebou",
+    "brand_key": "awb",
+    "lat": 33.5519974,
+    "lon": -7.680607699999999,
+    "status": "OPERATIONAL",
+    "addr": "442 Bd Oued Sebou, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJCZ2rSrEspg0RXun_l95EhFo",
+    "zone": "Core_33.555_-7.690",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.5511565,
+    "lon": -7.681948,
+    "status": "OPERATIONAL",
+    "addr": "3, bd Oued Sebou, rue 152, Casablanca 20230, Morocco"
+  },
+  {
+    "place_id": "ChIJ9e95p7sspg0RVNYB8f29wX0",
+    "zone": "Core_33.555_-7.690",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.5425625,
+    "lon": -7.6841808,
+    "status": "OPERATIONAL",
+    "addr": "G8V8+28G, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJj6ZvCdLTpw0RJjoHbo1SBEw",
+    "zone": "Core_33.555_-7.690",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.566089999999996,
+    "lon": -7.68349,
+    "status": "OPERATIONAL",
+    "addr": "Rte Sidi Al Khadir Lotissement Saad El Kheir, Lot 162, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJYahCg3ktpg0RFJnmmq_DUcw",
+    "zone": "Core_33.555_-7.690",
+    "name": "Umnia Bank Casablanca Oulfa",
+    "brand_key": "umnia",
+    "lat": 33.5529181,
+    "lon": -7.690487200000001,
+    "status": "OPERATIONAL",
+    "addr": "Rond-point George, Bd Oued Oum Rabia, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJ27jZsskspg0RzVLEknJAuHY",
+    "zone": "Core_33.555_-7.690",
+    "name": "Banque Populaire Agence Zaid",
+    "brand_key": "bcp",
+    "lat": 33.550569599999996,
+    "lon": -7.674995300000001,
+    "status": "OPERATIONAL",
+    "addr": "H82G+62C, Rte du complexe Administratif, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJM6vturUspg0RQslYc1sRf6w",
+    "zone": "Core_33.555_-7.690",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.5546972,
+    "lon": -7.6784406999999995,
+    "status": "OPERATIONAL",
+    "addr": "H83C+VJF, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJ0yn8KrIspg0RnqgaxEGEXt0",
+    "zone": "Core_33.555_-7.690",
+    "name": "Crédit du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.5525437,
+    "lon": -7.6847497,
+    "status": "OPERATIONAL",
+    "addr": "Bd Oued Tensift, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJadV3mE7Tpw0RKphd5XUtLRE",
+    "zone": "Core_33.555_-7.690",
+    "name": "Banque Populaire Saad El Kheir",
+    "brand_key": "bcp",
+    "lat": 33.564164999999996,
+    "lon": -7.683300000000001,
+    "status": "OPERATIONAL",
+    "addr": "5, hay El Oulfa, lot. Saâd ElKeir, bd Tahya, rue 15, Casablanca 20230, Morocco"
+  },
+  {
+    "place_id": "ChIJt7VW_7gspg0RGlSHb0m208I",
+    "zone": "Core_33.555_-7.690",
+    "name": "Crédit du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.544397,
+    "lon": -7.678855400000001,
+    "status": "OPERATIONAL",
+    "addr": "346Bis, Bld Oued Daoura , Oulfa, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJ5YzTIjXTpw0R6kuaOEpA1Ww",
+    "zone": "Core_33.555_-7.690",
+    "name": "BANK OF AFRICA",
+    "brand_key": "boa",
+    "lat": 33.5598139,
+    "lon": -7.6744652,
+    "status": "OPERATIONAL",
+    "addr": "H85G+W6F, Bd Oued Oum Rabia, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJWdxSAjbTpw0Ru4KeD3yoXbo",
+    "zone": "Core_33.555_-7.660",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.5675865,
+    "lon": -7.658432299999999,
+    "status": "OPERATIONAL",
+    "addr": "CIH BNK, 397 Bd Sidi Abderrahmane, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJ_7OxUy0tpg0R8POSIuFWGwE",
+    "zone": "Core_33.555_-7.660",
+    "name": "Umnia Bank",
+    "brand_key": "umnia",
+    "lat": 33.5604876,
+    "lon": -7.6442578,
+    "status": "OPERATIONAL",
+    "addr": "397 Rte d'El Jadida, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJHaGEeTDTpw0R3u9rsDcelAc",
+    "zone": "Core_33.555_-7.660",
+    "name": "Al Barid Bank",
+    "brand_key": "barid",
+    "lat": 33.5657614,
+    "lon": -7.667947900000001,
+    "status": "OPERATIONAL",
+    "addr": "H88J+8R3 20220 Quartier:, Bd Oued Oum Errabia, Casablanca 20100, Morocco"
+  },
+  {
+    "place_id": "ChIJ6R7ntCUtpg0RWoLVDVQpCK4",
+    "zone": "Core_33.555_-7.660",
+    "name": "Guichet CIH",
+    "brand_key": "cih",
+    "lat": 33.5570762,
+    "lon": -7.6450214999999995,
+    "status": "OPERATIONAL",
+    "addr": "H943+RXQ, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJj3e-FwDTpw0R0F_hwdPSWUk",
+    "zone": "Core_33.555_-7.660",
+    "name": "Bank of Africa",
+    "brand_key": "boa",
+    "lat": 33.5638635,
+    "lon": -7.659790199999999,
+    "status": "OPERATIONAL",
+    "addr": "H87R+G49, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJp90shC0tpg0RPfCSFzUuWBE",
+    "zone": "Core_33.555_-7.660",
+    "name": "Saham Bank Oasis",
+    "brand_key": "saham",
+    "lat": 33.5598421,
+    "lon": -7.644492199999998,
+    "status": "OPERATIONAL",
+    "addr": "angle rue jules gros, et bd des facultés (ex, Rte d'El Jadida, Casablanca 20410, Morocco"
+  },
+  {
+    "place_id": "ChIJk7wEfDPTpw0RPC82COJHfiY",
+    "zone": "Core_33.555_-7.660",
+    "name": "Crédit Agricole",
+    "brand_key": "cam",
+    "lat": 33.5612467,
+    "lon": -7.6707782999999985,
+    "status": "OPERATIONAL",
+    "addr": "H86H+FMX, Bd Oued Oum Rabia, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJIy2pdNfSpw0RXVKaLCJCSxg",
+    "zone": "Core_33.555_-7.660",
+    "name": "Credit Du Maroc Centre d'affaires Essala",
+    "brand_key": "cdm",
+    "lat": 33.5661999,
+    "lon": -7.651520399999999,
+    "status": "OPERATIONAL",
+    "addr": "Angle rue Al Banafssaj et, Bd Sidi Abderrahmane, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJma8qRcYspg0ReUw6kAh_rAw",
+    "zone": "Core_33.555_-7.660",
+    "name": "Bank Of Africa, Agence Oulfa Hay Essalam, Casablanca",
+    "brand_key": "boa",
+    "lat": 33.5455215,
+    "lon": -7.6728842,
+    "status": "OPERATIONAL",
+    "addr": "G8WG+6R5, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJcyAoXDXTpw0Rdso-705yBM8",
+    "zone": "Core_33.555_-7.660",
+    "name": "Crédit du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.5596816,
+    "lon": -7.676191200000001,
+    "status": "OPERATIONAL",
+    "addr": "230, Bd Oum Rabii Lot El Oulfa lot n° 338 Groupe U, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJYZ5VgDHTpw0R1mN0NfFxgLg",
+    "zone": "Core_33.555_-7.660",
+    "name": "BMCI",
+    "brand_key": "bmci",
+    "lat": 33.5646919,
+    "lon": -7.6680432,
+    "status": "OPERATIONAL",
+    "addr": "et rue 12, Résidence Souad, QUARTIER MAZOLA, Angle Bd Oued Oum Rabia, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJJwMzWjXTpw0Rk65usSjxBA4",
+    "zone": "Core_33.555_-7.660",
+    "name": "BMCI",
+    "brand_key": "bmci",
+    "lat": 33.559422,
+    "lon": -7.6759246999999995,
+    "status": "OPERATIONAL",
+    "addr": "et rue 98, Résidence Yasmine, Angle Bd Oued Oum Rabia, Casablanca 20200, Morocco"
+  },
+  {
+    "place_id": "ChIJtw6ALjwtpg0RR8D_8bm83Ls",
+    "zone": "Core_33.555_-7.660",
+    "name": "Espace Libre Services - Saham Bank",
+    "brand_key": "saham",
+    "lat": 33.5597981,
+    "lon": -7.644268200000001,
+    "status": "OPERATIONAL",
+    "addr": "Angle Rue Jules Gros avec Bd des Facultés (ex, Rte d'El Jadida, Casablanca 20410, Morocco"
+  },
+  {
+    "place_id": "ChIJ4XvDtVYtpg0RnRzRnqHr8x8",
+    "zone": "Core_33.555_-7.660",
+    "name": "Dar Al Amane Oulfa",
+    "brand_key": "amane",
+    "lat": 33.5559337,
+    "lon": -7.676570900000001,
+    "status": "OPERATIONAL",
+    "addr": "156 Bd Oued Beht, Casablanca 20220, Morocco"
+  },
+  {
+    "place_id": "ChIJuVPCPjXTpw0RWwxmkDoZ-kc",
+    "zone": "Core_33.555_-7.660",
+    "name": "Wafa Cash",
+    "brand_key": null,
+    "lat": 33.5596652,
+    "lon": -7.6748978,
+    "status": "OPERATIONAL",
+    "addr": "H85G+V29, Bd Oued Laou, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJbS35kkktpg0R37C3jSIvw2I",
+    "zone": "Core_33.555_-7.630",
+    "name": "BARID CASH",
+    "brand_key": null,
+    "lat": 33.5548127,
+    "lon": -7.6316005,
+    "status": "OPERATIONAL",
+    "addr": "H939+W9C, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJRY2vfo4tpg0RDm63TBZJva8",
+    "zone": "Core_33.555_-7.630",
+    "name": "CFG Bank - Agence Casa Oasis",
+    "brand_key": "cfg",
+    "lat": 33.5566343,
+    "lon": -7.633481199999999,
+    "status": "OPERATIONAL",
+    "addr": "Angle Bd Abderrahim Bouabid et rue Brahim Allamtouni, quartier, Casablanca 20410, Morocco"
+  },
+  {
+    "place_id": "ChIJQUyAHXAtpg0RHyY7PQ8Vh8g",
+    "zone": "Core_33.555_-7.630",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.55629,
+    "lon": -7.62681,
+    "status": "OPERATIONAL",
+    "addr": "Avenue de Lisere N 63 Residence Marwa, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJIX80Ju4tpg0Ry3das1stmus",
+    "zone": "Core_33.555_-7.630",
+    "name": "Attijari Wafabank",
+    "brand_key": "awb",
+    "lat": 33.556284399999996,
+    "lon": -7.635242,
+    "status": "OPERATIONAL",
+    "addr": "Place de la Division Leclerc، Angle Rue des Vanneaux، Dar-el-Beida 20410, Morocco"
+  },
+  {
+    "place_id": "ChIJq90cQLHSpw0RUJ4XMTzAnqA",
+    "zone": "Core_33.555_-7.630",
+    "name": "BANK OF AFRICA, Agence Abdelmoumen, Casablanca.",
+    "brand_key": "boa",
+    "lat": 33.567744399999995,
+    "lon": -7.6264518,
+    "status": "OPERATIONAL",
+    "addr": "H99F+3CV, Rue Pasquier, Casablanca 20360, Morocco"
+  },
+  {
+    "place_id": "ChIJedzvaNktpg0RoGRPZlzs2C0",
+    "zone": "Core_33.555_-7.630",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.5594975,
+    "lon": -7.6255004999999985,
+    "status": "OPERATIONAL",
+    "addr": "H95F+QQX, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJt55pAUwtpg0RHv5RC_7Sv3k",
+    "zone": "Core_33.555_-7.630",
+    "name": "banque populaire",
+    "brand_key": "bcp",
+    "lat": 33.556170099999996,
+    "lon": -7.6274098,
+    "status": "OPERATIONAL",
+    "addr": "H94F+F28, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJdVh8I0wtpg0RkujhqD0eB0k",
+    "zone": "Core_33.555_-7.630",
+    "name": "Bank of Africa",
+    "brand_key": "boa",
+    "lat": 33.5566478,
+    "lon": -7.625957799999999,
+    "status": "OPERATIONAL",
+    "addr": "Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJF4R8FbHSpw0R4K8iOElWaSw",
+    "zone": "Core_33.555_-7.630",
+    "name": "The Public Company",
+    "brand_key": null,
+    "lat": 33.568600599999996,
+    "lon": -7.6262954,
+    "status": "OPERATIONAL",
+    "addr": "Angle Bd Abdelmoumen et rue Pasquier, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJ0Rj9CUotpg0RX17FPIcwEKE",
+    "zone": "Core_33.555_-7.630",
+    "name": "Crédit Agricole",
+    "brand_key": "cam",
+    "lat": 33.5566473,
+    "lon": -7.6334083999999995,
+    "status": "OPERATIONAL",
+    "addr": "H948+MJ4, Bd Abderrahim Bouabid, Casablanca 20103, Morocco"
+  },
+  {
+    "place_id": "ChIJhQlq7TUtpg0RLFU5Hw5YNRg",
+    "zone": "Core_33.555_-7.630",
+    "name": "Al Barid Bank",
+    "brand_key": "barid",
+    "lat": 33.5568422,
+    "lon": -7.633858699999999,
+    "status": "CLOSED_TEMPORARILY",
+    "addr": "H948+PFJ, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJiTLhXcrSpw0RLloBQTr0fGM",
+    "zone": "Core_33.555_-7.630",
+    "name": "Crédit Du Maroc Franceville",
+    "brand_key": "cdm",
+    "lat": 33.5641963,
+    "lon": -7.6345402,
+    "status": "OPERATIONAL",
+    "addr": "H978+M5G, Bd Ghandi, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJl15ZQrHSpw0RlBY52Sp4JMs",
+    "zone": "Core_33.555_-7.630",
+    "name": "Crédit du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.568,
+    "lon": -7.626444,
+    "status": "OPERATIONAL",
+    "addr": "306 Bd Abdelmoumen, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJ7wD_kvnTpw0RNWmn62GhmYM",
+    "zone": "Core_33.555_-7.570",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.563672,
+    "lon": -7.568872000000001,
+    "status": "OPERATIONAL",
+    "addr": "Lot 19 Et 22، Bloc 8 Av. du 10 Mars 1982, الدار البيضاء 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJd2QZAxIzpg0RNhwolQrgsig",
+    "zone": "Core_33.555_-7.570",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.5505758,
+    "lon": -7.5686654,
+    "status": "OPERATIONAL",
+    "addr": "960 Bd Commandant Driss Al Harti, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJAfKTM8kypg0RGkEYCQsEiw4",
+    "zone": "Core_33.555_-7.570",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.556748999999996,
+    "lon": -7.5846295999999995,
+    "status": "OPERATIONAL",
+    "addr": "Avenue Al Wahda Al Ifriquia Bd Abou Horaira Al Wahda, N 9, Benmsik، Dar-el-Beida 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJnYqc-L8zpg0RGc0oitqBaqc",
+    "zone": "Core_33.555_-7.570",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.554029,
+    "lon": -7.575932,
+    "status": "OPERATIONAL",
+    "addr": "330 Av. Reda Guedira, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJOcf5jlQzpg0RIdoBc_UrjAk",
+    "zone": "Core_33.555_-7.570",
+    "name": "Attijari wafa bank",
+    "brand_key": "awb",
+    "lat": 33.5601385,
+    "lon": -7.561517,
+    "status": "OPERATIONAL",
+    "addr": "HC6Q+499, 20670 Av. du 10 Mars 1982, Casablanca 20670, Morocco"
+  },
+  {
+    "place_id": "ChIJG7V9iggzpg0RS_Rto1UHmBE",
+    "zone": "Core_33.555_-7.570",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.563538,
+    "lon": -7.5575357,
+    "status": "OPERATIONAL",
+    "addr": "253 Avenue Mohamed Bouziane Residence Farhatine 14, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJo7Pqn0Azpg0RRiY76LIvVXQ",
+    "zone": "Core_33.555_-7.570",
+    "name": "Al Barid Bank",
+    "brand_key": "barid",
+    "lat": 33.5615814,
+    "lon": -7.5765096,
+    "status": "OPERATIONAL",
+    "addr": "HC6F+J9Q, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJAUSdUtIypg0RV3DMCaznNuc",
+    "zone": "Core_33.555_-7.570",
+    "name": "Bank of Africa Sidi Othmane",
+    "brand_key": "boa",
+    "lat": 33.562951999999996,
+    "lon": -7.5680888,
+    "status": "OPERATIONAL",
+    "addr": "Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJBRn8Ptcypg0R21P8Bs6s-yo",
+    "zone": "Core_33.555_-7.570",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.550793,
+    "lon": -7.5683777,
+    "status": "OPERATIONAL",
+    "addr": "HC2J+8J9, Boulevard Al Joulane, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJr1B4yyszpg0R1bFZboLRcgM",
+    "zone": "Core_33.555_-7.570",
+    "name": "Banque Populaire Mabrouka",
+    "brand_key": "bcp",
+    "lat": 33.5607697,
+    "lon": -7.5653858,
+    "status": "OPERATIONAL",
+    "addr": "S.othmane, 37 Bd du Nil, Casablanca 20700, Morocco"
+  },
+  {
+    "place_id": "ChIJXWSWUxAzpg0RkYKG0gJGmK0",
+    "zone": "Core_33.555_-7.570",
+    "name": "Chaabi cash",
+    "brand_key": "bcp",
+    "lat": 33.557037699999995,
+    "lon": -7.557999799999999,
+    "status": "OPERATIONAL",
+    "addr": "Lala meryem, Bd Commandant Driss Al Harti, Casablanca 20670, Morocco"
+  },
+  {
+    "place_id": "ChIJmSLQlMcypg0Rwghe81CMn-A",
+    "zone": "Core_33.555_-7.570",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.5523559,
+    "lon": -7.585366499999999,
+    "status": "OPERATIONAL",
+    "addr": "Angle Route Médiouna & Lot Dar Touzani، Boulevard 6 Novembre، الدار البيضاء 20450, Morocco"
+  },
+  {
+    "place_id": "ChIJdXP_fS0zpg0RQeqs__XSsH4",
+    "zone": "Core_33.555_-7.570",
+    "name": "BANK OF AFRICA",
+    "brand_key": "boa",
+    "lat": 33.5632471,
+    "lon": -7.5572525,
+    "status": "OPERATIONAL",
+    "addr": "254, hay salama 3 20700, Av. Mohamed Bouziane, Casablanca 20670, Morocco"
+  },
+  {
+    "place_id": "ChIJGe91qy0zpg0RcNx8NoSirzY",
+    "zone": "Core_33.555_-7.570",
+    "name": "Agence Bmci",
+    "brand_key": "bmci",
+    "lat": 33.5621921,
+    "lon": -7.559494999999999,
+    "status": "OPERATIONAL",
+    "addr": "HC6R+V6C, Casablanca 20700, Morocco"
+  },
+  {
+    "place_id": "ChIJxV2mndoypg0RCASVVIRwH1M",
+    "zone": "Core_33.555_-7.570",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.55334,
+    "lon": -7.577070000000001,
+    "status": "OPERATIONAL",
+    "addr": "242 Av. Reda Guedira, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJ7T1rJlIzpg0RoRMsS9gWpak",
+    "zone": "Core_33.555_-7.540",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.562008399999996,
+    "lon": -7.5334772999999995,
+    "status": "OPERATIONAL",
+    "addr": "Avenue Abdelkader Essahraoui Baida Ii, Gh96-3,my, Bd Moulay Rachid, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJkTWOiovNpw0RI9aGy-nEgjc",
+    "zone": "Core_33.555_-7.540",
+    "name": "CIH",
+    "brand_key": "cih",
+    "lat": 33.567867899999996,
+    "lon": -7.5397235999999985,
+    "status": "OPERATIONAL",
+    "addr": "7 Bd Commandant Driss Al Harti, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJl_L2_zYzpg0R9-1vixGXjuc",
+    "zone": "Core_33.555_-7.540",
+    "name": "Banque Populaire Hay Al falah",
+    "brand_key": "bcp",
+    "lat": 33.5583192,
+    "lon": -7.5493827,
+    "status": "OPERATIONAL",
+    "addr": "109, avenue Akid Allam, hay ElFalah Quartier: Hay Moulay Rachid, Moulay Rachid 20670, Morocco"
+  },
+  {
+    "place_id": "ChIJO1uLnVQzpg0R67JhOd3AICw",
+    "zone": "Core_33.555_-7.540",
+    "name": "Banque Populaire Moulay Rachid",
+    "brand_key": "bcp",
+    "lat": 33.5656125,
+    "lon": -7.530130400000001,
+    "status": "OPERATIONAL",
+    "addr": "64, Av. Joudar Med Hay Rahma Casablanca, Moulay Rachid 20670, Morocco"
+  },
+  {
+    "place_id": "ChIJ5XeqQU4zpg0Ra0ISpHhBdPE",
+    "zone": "Core_33.555_-7.540",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.5665213,
+    "lon": -7.542626599999998,
+    "status": "OPERATIONAL",
+    "addr": "Bd Commandant Driss Al Harti, Rue Num 16Et58, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJfejSaOIzpg0R-NJEiiiNHas",
+    "zone": "Core_33.555_-7.540",
+    "name": "Barid Cash Western Union Moneygram agence service Narsa",
+    "brand_key": null,
+    "lat": 33.5499042,
+    "lon": -7.532927199999999,
+    "status": "OPERATIONAL",
+    "addr": "Lottissement ettaoufik, Casablanca 24000, Morocco"
+  },
+  {
+    "place_id": "ChIJy0KSObXMpw0Rfamzcf7k6uY",
+    "zone": "Core_33.555_-7.540",
+    "name": "Angle Boulevard Ibnou sina et Rue Chifa, Hay EL HANA",
+    "brand_key": null,
+    "lat": 33.56736240000001,
+    "lon": -7.544807399999999,
+    "status": "OPERATIONAL",
+    "addr": "HF84+W3W, Casablanca 20670, Morocco"
+  },
+  {
+    "place_id": "ChIJm56IUjgzpg0RslrJPAbmtNw",
+    "zone": "Core_33.555_-7.540",
+    "name": "Saham Bank Abdelkader Sahraoui",
+    "brand_key": "saham",
+    "lat": 33.5502082,
+    "lon": -7.553625399999999,
+    "status": "OPERATIONAL",
+    "addr": "Avenue Abdelkader Sahraoui groupe E Lot n° 58 Hay Annour, Casablanca 20700, Morocco"
+  },
+  {
+    "place_id": "ChIJ19_WDt8zpg0RTGMTvnCFtyM",
+    "zone": "Core_33.555_-7.540",
+    "name": "BMCI",
+    "brand_key": "bmci",
+    "lat": 33.561213099999996,
+    "lon": -7.5347053,
+    "status": "OPERATIONAL",
+    "addr": "Immeuble A, GH2, Av. Abdelkader Essahraoui, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJMxe2vTMzpg0ReFSLzn9Ehi8",
+    "zone": "Core_33.555_-7.540",
+    "name": "BMCI Agence CASA FALAH",
+    "brand_key": "bmci",
+    "lat": 33.562301999999995,
+    "lon": -7.553305,
+    "status": "OPERATIONAL",
+    "addr": "HAY SALAMA, 422 BOULEVARD AKID ALLAM, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJ34KL-zMzpg0RLKoExxwvsck",
+    "zone": "Core_33.555_-7.540",
+    "name": "Saham Bank Hay Salama",
+    "brand_key": "saham",
+    "lat": 33.5610133,
+    "lon": -7.5524273,
+    "status": "OPERATIONAL",
+    "addr": "Angle Bd Colonel Allam et Driss Harti, Casablanca 20670, Morocco"
+  },
+  {
+    "place_id": "ChIJN10dlTszpg0Rpw7IZPLaqZM",
+    "zone": "Core_33.555_-7.540",
+    "name": "Banque Populaire Nouveau Abattoires",
+    "brand_key": "bcp",
+    "lat": 33.550556,
+    "lon": -7.553282,
+    "status": "OPERATIONAL",
+    "addr": "avenue Abdelkader Essahraoui, lot d'activité artisanale, grp. E, lot. 52 Quartier: Hay Moulay Rachid, Casablanca 20700, Morocco"
+  },
+  {
+    "place_id": "ChIJ141-zzEzpg0RcnAb3LTtawE",
+    "zone": "Core_33.555_-7.540",
+    "name": "Saham Bank Driss El Harti Faculté",
+    "brand_key": "saham",
+    "lat": 33.5581806,
+    "lon": -7.556359499999999,
+    "status": "OPERATIONAL",
+    "addr": "EL HARTI, 567 Av. Colonel Driss El Allam, Casablanca 20650, Morocco"
+  },
+  {
+    "place_id": "ChIJubwCrtczpg0RmWIni6SB8P8",
+    "zone": "Core_33.555_-7.540",
+    "name": "Attijariwafa bank (Al Madina Al Jadida)",
+    "brand_key": "awb",
+    "lat": 33.5617282,
+    "lon": -7.5359254,
+    "status": "OPERATIONAL",
+    "addr": "Rue 9 Complexe Al Baladia II, Sidi Othmane، Dar-el-Beida 20700, Morocco"
+  },
+  {
+    "place_id": "ChIJkxDvqNIzpg0Rm2v7-t1B0gw",
+    "zone": "Core_33.555_-7.540",
+    "name": "Attijariwafa bank (Moulay Rachid)",
+    "brand_key": "awb",
+    "lat": 33.56536,
+    "lon": -7.529719999999999,
+    "status": "OPERATIONAL",
+    "addr": "Lot 516، Lot Arrahma، Boulevard Joudar Mohamed Ben Abdellah، الدار البيضاء 20660, Morocco"
+  },
+  {
+    "place_id": "ChIJld-PJUjTpw0RNhA8UBq0Bao",
+    "zone": "Core_33.575_-7.690",
+    "name": "CIH",
+    "brand_key": "cih",
+    "lat": 33.566930299999996,
+    "lon": -7.677059300000001,
+    "status": "OPERATIONAL",
+    "addr": "Rue Oued Laou, Ibn Sina, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJ_YOQzUTTpw0RbMlfugQodAg",
+    "zone": "Core_33.575_-7.690",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.57233,
+    "lon": -7.6870199999999995,
+    "status": "OPERATIONAL",
+    "addr": "Lot Salsabila، 63 طريق أزمور، الدار البيضاء، Morocco"
+  },
+  {
+    "place_id": "ChIJdxHTLVvTpw0R0Lg7ukhgNSQ",
+    "zone": "Core_33.575_-7.690",
+    "name": "Banque Populaire Agence Salsabila",
+    "brand_key": "bcp",
+    "lat": 33.5722531,
+    "lon": -7.6877215,
+    "status": "OPERATIONAL",
+    "addr": "H8C6+WW2, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJxx9cq6PUpw0RyznxId_CFQ4",
+    "zone": "Core_33.575_-7.690",
+    "name": "BMCE",
+    "brand_key": "boa",
+    "lat": 33.5760144,
+    "lon": -7.7060529,
+    "status": "OPERATIONAL",
+    "addr": "H7GV+CH4, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJ7S0tpT3Tpw0RSy6p2tSTv9E",
+    "zone": "Core_33.575_-7.690",
+    "name": "EBRD Casablanca RO",
+    "brand_key": null,
+    "lat": 33.5736348,
+    "lon": -7.6849528000000005,
+    "status": "OPERATIONAL",
+    "addr": "Immeuble Zevaco, d'Azemmour، Rue 46, Dar-el-Beida, Morocco"
+  },
+  {
+    "place_id": "ChIJTXHGeGzTpw0RWTrbxQSOCWA",
+    "zone": "Core_33.575_-7.690",
+    "name": "CFG Bank - GAB Harley Davidson",
+    "brand_key": "cfg",
+    "lat": 33.586271599999996,
+    "lon": -7.679781500000001,
+    "status": "OPERATIONAL",
+    "addr": "H8PC+G34, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJi_d1Gz_Tpw0R3tNovKm_O9c",
+    "zone": "Core_33.575_-7.690",
+    "name": "CFG Bank - Gab Carrefour Hay Hassani",
+    "brand_key": "cfg",
+    "lat": 33.5771969,
+    "lon": -7.674207699999999,
+    "status": "OPERATIONAL",
+    "addr": "H8GG+V8F, Bd Abdelhadi Boutaleb, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJo7PP4E7Tpw0REXN1FntTjzA",
+    "zone": "Core_33.575_-7.690",
+    "name": "Saham Bank Saad El Kheir",
+    "brand_key": "saham",
+    "lat": 33.565959299999996,
+    "lon": -7.6835048,
+    "status": "OPERATIONAL",
+    "addr": "Lot Saad El Kheir Lot 86 rue 1 Oulfa, Casablanca 20220, Morocco"
+  },
+  {
+    "place_id": "ChIJT1TRkkvTpw0RIznlAaT-EMA",
+    "zone": "Core_33.575_-7.690",
+    "name": "القرض الفلاحي، وكالة الحي الحسني.",
+    "brand_key": "cam",
+    "lat": 33.5722179,
+    "lon": -7.674716600000001,
+    "status": "OPERATIONAL",
+    "addr": "60 Bd d'Afghanistan, Casablanca 20000،, Morocco"
+  },
+  {
+    "place_id": "ChIJhxQqqDnTpw0RjrNrhD9knDI",
+    "zone": "Core_33.575_-7.690",
+    "name": "Crédit du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.572543599999996,
+    "lon": -7.673302999999999,
+    "status": "OPERATIONAL",
+    "addr": "16 Bd d'Afghanistan, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJibKbIn3Tpw0RJvvBQOY87PQ",
+    "zone": "Core_33.575_-7.690",
+    "name": "Banque populaire Hay Hassani",
+    "brand_key": "bcp",
+    "lat": 33.572285199999996,
+    "lon": -7.6740067,
+    "status": "OPERATIONAL",
+    "addr": "H8CG+W99, Bd d'Afghanistan, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJ28KeoDjTpw0R8dmtERfwFms",
+    "zone": "Core_33.575_-7.690",
+    "name": "Banque populaire",
+    "brand_key": "bcp",
+    "lat": 33.5773339,
+    "lon": -7.674019100000001,
+    "status": "OPERATIONAL",
+    "addr": "H8GG+W9Q, Rue 2, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJ74LIz7bTpw0RcESqnkcWUZw",
+    "zone": "Core_33.575_-7.690",
+    "name": "BANK OF AFRICA - Agence Hay Hassani",
+    "brand_key": "boa",
+    "lat": 33.5767787,
+    "lon": -7.673405399999999,
+    "status": "OPERATIONAL",
+    "addr": "ANGLE ROUTE DAZEMMOUR, Bd Sidi Abderrahmane, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJp_MAqlbTpw0RKyxevBQ-P9w",
+    "zone": "Core_33.575_-7.690",
+    "name": "Banque Populaire Agence Sikiliya",
+    "brand_key": "bcp",
+    "lat": 33.5629844,
+    "lon": -7.6931256,
+    "status": "OPERATIONAL",
+    "addr": "H874+5PX, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJkxaM4o7Tpw0RVdj5y3Egjf4",
+    "zone": "Core_33.575_-7.690",
+    "name": "BMCI",
+    "brand_key": "bmci",
+    "lat": 33.586588,
+    "lon": -7.679919999999999,
+    "status": "OPERATIONAL",
+    "addr": "Résidence al Mouahidine, n° 350 Bd de la Grande Ceinture, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJgePa6DfTpw0RRFiONrngBdU",
+    "zone": "Core_33.575_-7.690",
+    "name": "cash plus boulvard ibn sina souk ould mina",
+    "brand_key": null,
+    "lat": 33.5684481,
+    "lon": -7.6757056,
+    "status": "OPERATIONAL",
+    "addr": "H89F+9PF, Bd Ibnou Sina, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJ1XYAcozTpw0RD5cr8jKUR2k",
+    "zone": "Core_33.575_-7.690",
+    "name": "Attijariwafa bank (Tamaris)",
+    "brand_key": "awb",
+    "lat": 33.5724501,
+    "lon": -7.687155499999999,
+    "status": "OPERATIONAL",
+    "addr": "Km 19، Tamaris 2، Angle طريق أزمور، الدار البيضاء 27223, Morocco"
+  },
+  {
+    "place_id": "ChIJpyxiLADTpw0RR9CnC_ci21I",
+    "zone": "Core_33.575_-7.690",
+    "name": "CIH Bank",
+    "brand_key": "cih",
+    "lat": 33.5765145,
+    "lon": -7.6733856000000005,
+    "status": "OPERATIONAL",
+    "addr": "H8GG+JP7, Bd Sidi Abderrahmane, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJ41L4VNrSpw0RbWNWxy7CGnc",
+    "zone": "Core_33.575_-7.660",
+    "name": "Attijariwafa bank Siège YEM",
+    "brand_key": "awb",
+    "lat": 33.5742957,
+    "lon": -7.646527,
+    "status": "OPERATIONAL",
+    "addr": "Angle rue El Koutni et, Rue Al Jounaid، Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJTc5p5yTTpw0RqqBDXnSmdQ8",
+    "zone": "Core_33.575_-7.660",
+    "name": "Centre National De Formation de la Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.573529799999996,
+    "lon": -7.6642199,
+    "status": "OPERATIONAL",
+    "addr": "ANFA، Dar-el-Beida 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJN6SVxVHTpw0R3F89HefesIs",
+    "zone": "Core_33.575_-7.660",
+    "name": "BaridBank",
+    "brand_key": "barid",
+    "lat": 33.5697445,
+    "lon": -7.6442494000000005,
+    "status": "OPERATIONAL",
+    "addr": "ANGLE BD BRAHIM ROUDANI, Bd Ghandi, Casablanca 20026, Morocco"
+  },
+  {
+    "place_id": "ChIJ5bK2c9fSpw0RGgsKS65CxjE",
+    "zone": "Core_33.575_-7.660",
+    "name": "CIH Bank Yaacoub Al Mansour",
+    "brand_key": "cih",
+    "lat": 33.5700013,
+    "lon": -7.6516655,
+    "status": "OPERATIONAL",
+    "addr": "239 Bd Yacoub El Mansour, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJn_DrcdrSpw0RZRcyZaHlHjU",
+    "zone": "Core_33.575_-7.660",
+    "name": "Al Yousr Bank, Ghandi Branch",
+    "brand_key": "yousr",
+    "lat": 33.571987,
+    "lon": -7.647515200000001,
+    "status": "OPERATIONAL",
+    "addr": "Angle boulevard Ghandi, 5, Residence Nasr, Bd Yacoub El Mansour, Casablanca 20380, Morocco"
+  },
+  {
+    "place_id": "ChIJDW8WbhnTpw0RSw6nfmF3TUM",
+    "zone": "Core_33.575_-7.660",
+    "name": "CIH Bank Beauséjour",
+    "brand_key": "cih",
+    "lat": 33.566660399999996,
+    "lon": -7.6460857,
+    "status": "OPERATIONAL",
+    "addr": "Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJ1UJ5IMXSpw0R-yTSRQtLhfw",
+    "zone": "Core_33.575_-7.660",
+    "name": "crédit agricole",
+    "brand_key": "cam",
+    "lat": 33.574531799999995,
+    "lon": -7.643598799999999,
+    "status": "OPERATIONAL",
+    "addr": "Angl Bd Y.El Mansour et rue Nassih Eddine, H9F4+RH6, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJ-2uYe9DSpw0RxeH4q-PE4fc",
+    "zone": "Core_33.575_-7.660",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.5710079,
+    "lon": -7.6461988,
+    "status": "OPERATIONAL",
+    "addr": "Boulevard Ghandi، Rue El Ménara، Dar-el-Beida 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJoYC8ryfTpw0R6rpZBF-QzLU",
+    "zone": "Core_33.575_-7.660",
+    "name": "Attijariwafa Bank agence C.I.L",
+    "brand_key": "awb",
+    "lat": 33.5729945,
+    "lon": -7.656875899999999,
+    "status": "OPERATIONAL",
+    "addr": "Angle rue d'Ifrane et, Rue De Michlifen, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJjcJ5PiPTpw0R7j58TfqCFcg",
+    "zone": "Core_33.575_-7.660",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.574202,
+    "lon": -7.650154,
+    "status": "OPERATIONAL",
+    "addr": "GHANDI MALL, Bd Ghandi, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJ63GlmiDTpw0RdFf5EFJ-a2c",
+    "zone": "Core_33.575_-7.660",
+    "name": "Bank of Africa",
+    "brand_key": "boa",
+    "lat": 33.578486,
+    "lon": -7.655455,
+    "status": "OPERATIONAL",
+    "addr": "3 Bd Ibnou Sina, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJnzrHy2PTpw0Ry2JTgii2XiA",
+    "zone": "Core_33.575_-7.660",
+    "name": "Attijariwafa bank (Hay El Hanaa)",
+    "brand_key": "awb",
+    "lat": 33.572313699999995,
+    "lon": -7.669311399999999,
+    "status": "OPERATIONAL",
+    "addr": "201، Dar-el-Beida 20210, Morocco"
+  },
+  {
+    "place_id": "ChIJO4BHLc7Spw0RYPyX4Z1fVXA",
+    "zone": "Core_33.575_-7.660",
+    "name": "Bank Assafa - Agence Casablanca Ghandi",
+    "brand_key": "assafa",
+    "lat": 33.5704272,
+    "lon": -7.645902599999999,
+    "status": "OPERATIONAL",
+    "addr": "194 Bd Ghandi, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJOwTtx8TSpw0R8sd55scnaGI",
+    "zone": "Core_33.575_-7.660",
+    "name": "Banque Populaire Agence Sokrate",
+    "brand_key": "bcp",
+    "lat": 33.5759146,
+    "lon": -7.6435537,
+    "status": "OPERATIONAL",
+    "addr": "14 Rue Socrate, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJc2XF7NrSpw0Rozs58iDtnBE",
+    "zone": "Core_33.575_-7.660",
+    "name": "Banque Populaire Yacoub El Mansour",
+    "brand_key": "bcp",
+    "lat": 33.572918,
+    "lon": -7.645775999999999,
+    "status": "OPERATIONAL",
+    "addr": "2, Ang. Y.el Mansour & Rue Acacias, El Maarif 20100, Morocco"
+  },
+  {
+    "place_id": "ChIJ2ywHdgDTpw0RUwJlpbm9LwA",
+    "zone": "Core_33.575_-7.660",
+    "name": "Bmce bank",
+    "brand_key": "boa",
+    "lat": 33.5708671,
+    "lon": -7.6460118,
+    "status": "OPERATIONAL",
+    "addr": "187 Bd Ghandi, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJq2Ip3dPSpw0RxYYNn8S7Z8k",
+    "zone": "Core_33.575_-7.660",
+    "name": "ATTIJARIWAFA BANK Sidi Abderrahmane",
+    "brand_key": "awb",
+    "lat": 33.56512,
+    "lon": -7.647620000000001,
+    "status": "OPERATIONAL",
+    "addr": "Boulevard Sidi Abderrahmane، Angle Avenue Omar Al Khayat، Dar-el-Beida 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJIy2pdNfSpw0RcWMhmuTRv-A",
+    "zone": "Core_33.575_-7.660",
+    "name": "Banque populaire beauséjour",
+    "brand_key": "bcp",
+    "lat": 33.569208599999996,
+    "lon": -7.6524811999999995,
+    "status": "OPERATIONAL",
+    "addr": "243 Bd Yacoub El Mansour, Casablanca 20230, Morocco"
+  },
+  {
+    "place_id": "ChIJ4_FhlZnSpw0R1kfyVE0V5Ws",
+    "zone": "Core_33.575_-7.630",
+    "name": "CIH Bank - headquarters",
+    "brand_key": "cih",
+    "lat": 33.5849015,
+    "lon": -7.6224279,
+    "status": "OPERATIONAL",
+    "addr": "Av. des F.A.R, Avenue Hassan II 187, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJfxwU45fSpw0RGJTC51J3tUo",
+    "zone": "Core_33.575_-7.630",
+    "name": "BMCE BANK OF AFRICA",
+    "brand_key": "boa",
+    "lat": 33.5842813,
+    "lon": -7.623149199999999,
+    "status": "OPERATIONAL",
+    "addr": "140 Bd Hassan II, Casablanca 20320, Morocco"
+  },
+  {
+    "place_id": "ChIJbXxQbr3Spw0RbSC0yYKF45k",
+    "zone": "Core_33.575_-7.630",
+    "name": "Banque Centrale Populaire",
+    "brand_key": "bcp",
+    "lat": 33.583196199999996,
+    "lon": -7.6238436,
+    "status": "OPERATIONAL",
+    "addr": "101 Bd Mohammed Zerktouni, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJAdt74rzSpw0Rhy2xpxeEu88",
+    "zone": "Core_33.575_-7.630",
+    "name": "Siège Social Saham Bank",
+    "brand_key": "saham",
+    "lat": 33.581113699999996,
+    "lon": -7.6241191,
+    "status": "OPERATIONAL",
+    "addr": "55 Bd Abdelmoumen, Casablanca 20100, Morocco"
+  },
+  {
+    "place_id": "ChIJTTXU5sTSpw0R_rF5NllhPqA",
+    "zone": "Core_33.575_-7.630",
+    "name": "Attijari Wafa Bank Agence Sokrate",
+    "brand_key": "awb",
+    "lat": 33.5749365,
+    "lon": -7.6426127,
+    "status": "OPERATIONAL",
+    "addr": "H9F4+XXC, Bd Yacoub El Mansour, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJRzGm9LzSpw0RJKLalkgRi0k",
+    "zone": "Core_33.575_-7.630",
+    "name": "Headquarters Société Générale Morocco",
+    "brand_key": "saham",
+    "lat": 33.5811865,
+    "lon": -7.623793599999999,
+    "status": "OPERATIONAL",
+    "addr": "55 Bd Abdelmoumen, Casablanca 20100, Morocco"
+  },
+  {
+    "place_id": "ChIJ2wqrkL3Spw0REE-Km34IMLc",
+    "zone": "Core_33.575_-7.630",
+    "name": "CFG Bank - Headquarters - Palm Agency",
+    "brand_key": "cfg",
+    "lat": 33.5828774,
+    "lon": -7.625537099999999,
+    "status": "OPERATIONAL",
+    "addr": "5 Rue Ibnou Toufail, Casablanca 20360, Morocco"
+  },
+  {
+    "place_id": "ChIJ1VX1hLvSpw0RfreaGOgyg4w",
+    "zone": "Core_33.575_-7.630",
+    "name": "Al barid bank central",
+    "brand_key": "barid",
+    "lat": 33.5777868,
+    "lon": -7.625307,
+    "status": "OPERATIONAL",
+    "addr": "187 Bd Abdelmoumen, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJSTqNH-vSpw0RXEzhLTwkWeg",
+    "zone": "Core_33.575_-7.630",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.586186,
+    "lon": -7.6345086,
+    "status": "OPERATIONAL",
+    "addr": "Ang.ballon Alsace Et Bourbonnais، Rue El Kadi Iass، الدار البيضاء 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJpdpNpMXSpw0RZLK2VmXx4Xk",
+    "zone": "Core_33.575_-7.630",
+    "name": "Cih Banque",
+    "brand_key": "cih",
+    "lat": 33.5801486,
+    "lon": -7.635256699999999,
+    "status": "OPERATIONAL",
+    "addr": "Boulevard Brahim Roudani, Ennahas Ennahoui, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJl2mNe7zSpw0R0FQYQplwdJw",
+    "zone": "Core_33.575_-7.630",
+    "name": "CIH Bank",
+    "brand_key": "cih",
+    "lat": 33.578838999999995,
+    "lon": -7.625273000000001,
+    "status": "OPERATIONAL",
+    "addr": "Boulevard Abdelmoumen، Rue Velasquez، Dar-el-Beida 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJ7fBtyMzTpw0R264TZ-J9uao",
+    "zone": "Core_33.575_-7.630",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.5745851,
+    "lon": -7.632102400000001,
+    "status": "OPERATIONAL",
+    "addr": "Boulevard Bir Anzarane, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJY_L55LDSpw0RQ5xRP5_mAKI",
+    "zone": "Core_33.575_-7.630",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.5705032,
+    "lon": -7.6257268,
+    "status": "OPERATIONAL",
+    "addr": "Rue Abou Marouane Abdelmalek, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJRcTPHrHSpw0RYdWoV4STNvY",
+    "zone": "Core_33.575_-7.630",
+    "name": "Attijariwafa Bank, Agence Abdelmoumen, Maarif.",
+    "brand_key": "awb",
+    "lat": 33.5698879,
+    "lon": -7.6261913,
+    "status": "OPERATIONAL",
+    "addr": "H99F+XG3, Bd Abdelmoumen, Casablanca 20360, Morocco"
+  },
+  {
+    "place_id": "ChIJ-9fdIJTSpw0RDjS1TXsyNYg",
+    "zone": "Core_33.575_-7.630",
+    "name": "Direction D'impôt Inter préfectorale Casa Centre ( Roudani )",
+    "brand_key": null,
+    "lat": 33.5873706,
+    "lon": -7.628144700000001,
+    "status": "OPERATIONAL",
+    "addr": "26 Bd Brahim Roudani, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJfS6AzVDTpw0RNZGqkRxHuQA",
+    "zone": "Core_33.575_-7.630",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.57165200000001,
+    "lon": -7.6136729999999995,
+    "status": "OPERATIONAL",
+    "addr": "108 Av. 2 Mars, Casablanca 20360, Morocco"
+  },
+  {
+    "place_id": "ChIJ3W9YaL3Spw0RfWWYGSCFmaA",
+    "zone": "Core_33.575_-7.630",
+    "name": "BCP Siege social",
+    "brand_key": "bcp",
+    "lat": 33.5831041,
+    "lon": -7.624031799999999,
+    "status": "OPERATIONAL",
+    "addr": "101 Bd Mohammed Zerktouni, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJPb6AFb3Spw0REFikbipoWqo",
+    "zone": "Core_33.575_-7.630",
+    "name": "Wafacash",
+    "brand_key": null,
+    "lat": 33.5807656,
+    "lon": -7.6247934,
+    "status": "OPERATIONAL",
+    "addr": "H9JG+834, Bd Abdelmoumen, Casablanca 20360, Morocco"
+  },
+  {
+    "place_id": "ChIJTSOXwtrNpw0RRCLjLU4PerI",
+    "zone": "Core_33.575_-7.540",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.580254,
+    "lon": -7.5428735,
+    "status": "OPERATIONAL",
+    "addr": "243 Av. Lalla Asmaa, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJS13v57vNpw0RLRYkVb9B9Nc",
+    "zone": "Core_33.575_-7.540",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.587069,
+    "lon": -7.546551999999999,
+    "status": "OPERATIONAL",
+    "addr": "Bd de la Grande Ceinture, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJKdSuUubNpw0RwdGBZKgIjIQ",
+    "zone": "Core_33.575_-7.540",
+    "name": "Umnia Bank Casablanca Hay Sadri",
+    "brand_key": "umnia",
+    "lat": 33.5718812,
+    "lon": -7.554360399999999,
+    "status": "OPERATIONAL",
+    "addr": "Av. des Forces Auxiliaires, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJddyWblTNpw0R3w6zZ68biBw",
+    "zone": "Core_33.575_-7.540",
+    "name": "التجاري وفا بنك",
+    "brand_key": "awb",
+    "lat": 33.5801178,
+    "lon": -7.542827099999999,
+    "status": "OPERATIONAL",
+    "addr": "HFJ4+2VV, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJmSFZksrMpw0RNrMenoDXzhs",
+    "zone": "Core_33.575_-7.540",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.568229599999995,
+    "lon": -7.5476719,
+    "status": "OPERATIONAL",
+    "addr": "Av. Mohamed Bouziane Lot 52 Hay My Rachid, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJwb_qaKnMpw0R32JsM20b99U",
+    "zone": "Core_33.575_-7.540",
+    "name": "Bank of Africa",
+    "brand_key": "boa",
+    "lat": 33.5738191,
+    "lon": -7.528538299999999,
+    "status": "OPERATIONAL",
+    "addr": "HFFC+GHG, Bd Mohamed Zefzaf, Casablanca 20402, Morocco"
+  },
+  {
+    "place_id": "ChIJEV1sqJTNpw0RICh-8xUOjfk",
+    "zone": "Core_33.575_-7.540",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.570868,
+    "lon": -7.555885,
+    "status": "OPERATIONAL",
+    "addr": "H.SADRI, 182 Av. des Forces Auxiliaires, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJzc4ylrnMpw0RO3OpcMkPam0",
+    "zone": "Core_33.575_-7.540",
+    "name": "Crédit du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.5797653,
+    "lon": -7.5422857,
+    "status": "OPERATIONAL",
+    "addr": "2, Chariî Adarissa, bloc 7 Sidi Moumen, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJL7uDrbDMpw0R2whx3FIVsbU",
+    "zone": "Core_33.575_-7.540",
+    "name": "Saham Bank Sidi Moumen",
+    "brand_key": "saham",
+    "lat": 33.5772636,
+    "lon": -7.5407885,
+    "status": "OPERATIONAL",
+    "addr": "4 Bd Lalla Asmaa rue 12 Gp 8 Sidi Moumen, Casablanca 20400, Morocco"
+  },
+  {
+    "place_id": "ChIJA0SgA6TMpw0R3hORS6dmbDk",
+    "zone": "Core_33.575_-7.540",
+    "name": "Crédit Immobilier et Hôtelier (CIH Bank)",
+    "brand_key": "cih",
+    "lat": 33.583857,
+    "lon": -7.530741700000001,
+    "status": "OPERATIONAL",
+    "addr": "HFM9+GPR, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJcWaB_bnMpw0Ru2pFYvVk9r8",
+    "zone": "Core_33.575_-7.540",
+    "name": "Bmce Sidi Moumen/graoui",
+    "brand_key": "boa",
+    "lat": 33.5783069,
+    "lon": -7.5415554,
+    "status": "OPERATIONAL",
+    "addr": "14 Av. Lalla Asmaa, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJ5yffeKHLpw0R6Q-cesuI3pQ",
+    "zone": "Core_33.575_-7.540",
+    "name": "La poste el houda",
+    "brand_key": null,
+    "lat": 33.5803857,
+    "lon": -7.524391199999999,
+    "status": "OPERATIONAL",
+    "addr": "HFJG+565, Boulevard Omar Ibn Al Khattab, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJRa1R-sPMpw0RUzGrhUaVDN0",
+    "zone": "Core_33.575_-7.540",
+    "name": "Banque Populaire Agence Al Mouahidine",
+    "brand_key": "bcp",
+    "lat": 33.583276,
+    "lon": -7.552345000000001,
+    "status": "OPERATIONAL",
+    "addr": "228 Bis, bd de la Grande Ceinture (h.Mohammadi) Quartier: Hay Mohammadi, Casablanca 20570, Morocco"
+  },
+  {
+    "place_id": "ChIJm4jJFMjMpw0RWBkIRscrq-k",
+    "zone": "Core_33.575_-7.540",
+    "name": "BANK OF AFRICA (Massira II)",
+    "brand_key": "boa",
+    "lat": 33.5758225,
+    "lon": -7.546404099999999,
+    "status": "OPERATIONAL",
+    "addr": "HFG3+8CH, Bd Oqba Bnou Nafii, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJAQE-EKTMpw0Rc2hTsDzkYes",
+    "zone": "Core_33.575_-7.540",
+    "name": "Banque Populaire Sidi Moumen",
+    "brand_key": "bcp",
+    "lat": 33.583567099999996,
+    "lon": -7.530954599999999,
+    "status": "OPERATIONAL",
+    "addr": "avenue Lhoussine Assoussi ang. rue n°2 Quartier: Sidi Moumen, Casablanca 20400, Morocco"
+  },
+  {
+    "place_id": "ChIJXenTJ1HLpw0RsJW7B-VkQNY",
+    "zone": "Core_33.575_-7.510",
+    "name": "CIH Bank",
+    "brand_key": "cih",
+    "lat": 33.57594100000001,
+    "lon": -7.519036,
+    "status": "OPERATIONAL",
+    "addr": "ANG BD MED, ET RUE N18, Bd Mohamed Zefzaf, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJrfmZIFHLpw0RNEX6uuwkeBQ",
+    "zone": "Core_33.575_-7.510",
+    "name": "Commercial Bank of Wafa",
+    "brand_key": null,
+    "lat": 33.576481799999996,
+    "lon": -7.5181890000000005,
+    "status": "OPERATIONAL",
+    "addr": "HFGJ+HPV, Rte Al Anassi, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJm2v3lArLpw0RFoqW31s1j98",
+    "zone": "Core_33.575_-7.510",
+    "name": "Attijari Bank",
+    "brand_key": "awb",
+    "lat": 33.5763617,
+    "lon": -7.518624399999998,
+    "status": "OPERATIONAL",
+    "addr": "HFGJ+GHR, Bd Abdellah Ibrahim, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJL_bILlHLpw0R_GR4Y_2Da14",
+    "zone": "Core_33.575_-7.510",
+    "name": "البنك الشعبي",
+    "brand_key": "bcp",
+    "lat": 33.5761616,
+    "lon": -7.5189088,
+    "status": "OPERATIONAL",
+    "addr": "HFGJ+FC8, Rte Al Anassi, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJA5iXtVTLpw0RY1I1oUmRHdg",
+    "zone": "Core_33.575_-7.510",
+    "name": "Saham Bank Moulay Rachid",
+    "brand_key": "saham",
+    "lat": 33.56825130000001,
+    "lon": -7.520576800000001,
+    "status": "OPERATIONAL",
+    "addr": "LOT 105, Casablanca 20650, Morocco"
+  },
+  {
+    "place_id": "ChIJR5sWd0XLpw0RkbUb78Z4OSY",
+    "zone": "Core_33.575_-7.510",
+    "name": "Crédit du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.580523,
+    "lon": -7.5114279999999995,
+    "status": "OPERATIONAL",
+    "addr": "Lot Salam Lot n° 14v, Bd Mohammed Zefzaf, Ahl Loughlam, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJd7IuJVPLpw0RV_YffydHpZA",
+    "zone": "Core_33.575_-7.510",
+    "name": "Crédit du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.569078,
+    "lon": -7.517255,
+    "status": "OPERATIONAL",
+    "addr": "Bd Oqba Bnou Nafii, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJmy47aFjLpw0RcD0sSh4-KEQ",
+    "zone": "Core_33.575_-7.510",
+    "name": "Banque populaire",
+    "brand_key": "bcp",
+    "lat": 33.5810294,
+    "lon": -7.5234138999999995,
+    "status": "OPERATIONAL",
+    "addr": "HFJG+CJ8, Bd Abdellah Ibrahim, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJVVGIWVTLpw0RbuWzk8Nt8kI",
+    "zone": "Core_33.575_-7.510",
+    "name": "AGENCE CASH PLUS WALAA 2 ( TACHARROUK )",
+    "brand_key": null,
+    "lat": 33.571061199999995,
+    "lon": -7.5211668000000005,
+    "status": "OPERATIONAL",
+    "addr": "33°34'16.0\"N 7°31'16.، RN 4, Dar-el-Beida 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJy3_O8anMpw0RllKTZwVMw-I",
+    "zone": "Core_33.575_-7.510",
+    "name": "SGMB",
+    "brand_key": "saham",
+    "lat": 33.573948400000006,
+    "lon": -7.525623599999999,
+    "status": "OPERATIONAL",
+    "addr": "HFFF+HQC, Casablanca 20670, Morocco"
+  },
+  {
+    "place_id": "ChIJV-Hu33jLpw0RrDd2yD_OEFc",
+    "zone": "Core_33.575_-7.510",
+    "name": "Attijariwafa bank (Zafzaf Expansion)",
+    "brand_key": "awb",
+    "lat": 33.58146,
+    "lon": -7.5096,
+    "status": "OPERATIONAL",
+    "addr": "Residence Arrayane، شارع محمد زفزاف، الدار البيضاء 20400, Morocco"
+  },
+  {
+    "place_id": "ChIJZW8ebeLLpw0R_8lOyQrVHWc",
+    "zone": "Core_33.575_-7.510",
+    "name": "Attijariwafa bank (Sidi Moumen Expansion)",
+    "brand_key": "awb",
+    "lat": 33.576387499999996,
+    "lon": -7.5185135,
+    "status": "OPERATIONAL",
+    "addr": "26 Bd Abdellah Ibrahim, Casablanca 20630, Morocco"
+  },
+  {
+    "place_id": "ChIJiydhTm3Tpw0R0pzkF7UuEBM",
+    "zone": "Core_33.595_-7.690",
+    "name": "Société Générale - Agence Ain Diab",
+    "brand_key": "saham",
+    "lat": 33.590956,
+    "lon": -7.6769291,
+    "status": "OPERATIONAL",
+    "addr": "20052,، Dar-el-Beida 20052, Morocco"
+  },
+  {
+    "place_id": "ChIJaV2ZRb8spg0RtVUbMOeq_is",
+    "zone": "Core_33.595_-7.690",
+    "name": "Saham Bank La Corniche",
+    "brand_key": "saham",
+    "lat": 33.5909737,
+    "lon": -7.6769395000000005,
+    "status": "OPERATIONAL",
+    "addr": "1 Av. de la Côte d'Emeraude, Casablanca 20220, Morocco"
+  },
+  {
+    "place_id": "ChIJ_23lCgbTpw0R3EWwJGX6NEc",
+    "zone": "Core_33.595_-7.690",
+    "name": "BANK OF AFRICA",
+    "brand_key": "boa",
+    "lat": 33.5916529,
+    "lon": -7.6763794,
+    "status": "OPERATIONAL",
+    "addr": "HOTEL SUISSE, Bd de la Corniche, Casablanca 20600, Morocco"
+  },
+  {
+    "place_id": "ChIJjcmEGvrSpw0RSsxkb1ASqXE",
+    "zone": "Core_33.595_-7.660",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.598667,
+    "lon": -7.644749,
+    "status": "OPERATIONAL",
+    "addr": "Avenue TanTan, El Meknassi, Rue Mohamed Al Ghazzaoui, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJr_kwDQbTpw0RIgPIb_KHyk4",
+    "zone": "Core_33.595_-7.660",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.5959283,
+    "lon": -7.6632283999999995,
+    "status": "OPERATIONAL",
+    "addr": "Centre Commercial de Paranfa، Rue De La Lavande, الدار البيضاء 20170, Morocco"
+  },
+  {
+    "place_id": "ChIJD-PBSfjSpw0Rnsqbzv8VKWk",
+    "zone": "Core_33.595_-7.660",
+    "name": "Banque Populaire Al Manar",
+    "brand_key": "bcp",
+    "lat": 33.602543000000004,
+    "lon": -7.645384,
+    "status": "OPERATIONAL",
+    "addr": "Residence Arrajaa, 105 Bd. Ibn Baraka, Casablanca 20013, Morocco"
+  },
+  {
+    "place_id": "ChIJOaltEfrSpw0RhfQeeVtMCl8",
+    "zone": "Core_33.595_-7.660",
+    "name": "Saham Bank Bourgogne",
+    "brand_key": "saham",
+    "lat": 33.5984698,
+    "lon": -7.6451768,
+    "status": "OPERATIONAL",
+    "addr": "Angle rue Tan Tan et Bd de Nice Bourgogne, Casablanca 20040, Morocco"
+  },
+  {
+    "place_id": "ChIJc7psDfrSpw0RbfOZDxYRkKI",
+    "zone": "Core_33.595_-7.660",
+    "name": "Crédit Du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.5980772,
+    "lon": -7.644623600000001,
+    "status": "OPERATIONAL",
+    "addr": "160 Bd de Bourgogne, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJd59hiePSpw0RaE-ONMEfHvE",
+    "zone": "Core_33.595_-7.660",
+    "name": "Crédit du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.589772599999996,
+    "lon": -7.6495129,
+    "status": "OPERATIONAL",
+    "addr": "Angle Bd Franklin Roosevelt et rue bab errajaa, Val D'Anfa, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJjc5ArujSpw0Rkn3Kcf_wQz8",
+    "zone": "Core_33.595_-7.660",
+    "name": "OAKLINS ATLAS CAPITAL",
+    "brand_key": null,
+    "lat": 33.5905781,
+    "lon": -7.6521794000000005,
+    "status": "OPERATIONAL",
+    "addr": "88 Rue Al Morrakochi, Casablanca 20100, Morocco"
+  },
+  {
+    "place_id": "ChIJXVkE7ubSpw0RSg-nhsxk4fI",
+    "zone": "Core_33.595_-7.660",
+    "name": "Banque Populaire Romandie",
+    "brand_key": "bcp",
+    "lat": 33.5860117,
+    "lon": -7.646863799999998,
+    "status": "OPERATIONAL",
+    "addr": "305 Boulevard Bir Anzarane, Casablanca 20100, Morocco"
+  },
+  {
+    "place_id": "ChIJu7C56vzSpw0RGYf9ajRNuEc",
+    "zone": "Core_33.595_-7.660",
+    "name": "Saham Bank Lahjajma",
+    "brand_key": "saham",
+    "lat": 33.5949465,
+    "lon": -7.651252599999999,
+    "status": "OPERATIONAL",
+    "addr": "Angle Avenue Bourgogne et Avenue Ahmed Charci, Casablanca 20050, Morocco"
+  },
+  {
+    "place_id": "ChIJU_oAdADTpw0R5lattPdyM2c",
+    "zone": "Core_33.595_-7.660",
+    "name": "Banque populaire Chaabi",
+    "brand_key": "bcp",
+    "lat": 33.5981314,
+    "lon": -7.6439373,
+    "status": "OPERATIONAL",
+    "addr": "1er étage, app. n° 4, Residence Al Machrik, Bd de Bourgogne, Casablanca 20100, Morocco"
+  },
+  {
+    "place_id": "ChIJgcuGr-bSpw0RlEpn51L0oms",
+    "zone": "Core_33.595_-7.660",
+    "name": "BMCI Val d'Anfa",
+    "brand_key": "bmci",
+    "lat": 33.5873073,
+    "lon": -7.648591899999999,
+    "status": "OPERATIONAL",
+    "addr": "angle boulevard de Libye, et Abderrahman El, Boulevard Abdelkrim Al Khattabi, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJGU_HsubSpw0RSOGi7J_H_Y8",
+    "zone": "Core_33.595_-7.660",
+    "name": "Bank of Africa Romandie",
+    "brand_key": "boa",
+    "lat": 33.5871506,
+    "lon": -7.6493223,
+    "status": "OPERATIONAL",
+    "addr": "H9P2+V77, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJZUfIdfvSpw0RvvstWpUc2tA",
+    "zone": "Core_33.595_-7.660",
+    "name": "BMCI",
+    "brand_key": "bmci",
+    "lat": 33.597984,
+    "lon": -7.644153200000001,
+    "status": "OPERATIONAL",
+    "addr": "Angle Boulevard Bourgogne, Rue Jaafar Ibnou Habib, Casablanca 20050, Morocco"
+  },
+  {
+    "place_id": "ChIJrza2-e_Spw0RCJX2sRpUjgw",
+    "zone": "Core_33.595_-7.660",
+    "name": "BMCI",
+    "brand_key": "bmci",
+    "lat": 33.5932149,
+    "lon": -7.6437133,
+    "status": "OPERATIONAL",
+    "addr": "Avenue du Phare et, Angle Rue Bab al mendeb, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJq8VA-yHTpw0R4n6Ny-OzuCs",
+    "zone": "Core_33.595_-7.660",
+    "name": "BMCI Centre D'affaires",
+    "brand_key": "bmci",
+    "lat": 33.581279699999996,
+    "lon": -7.659656399999999,
+    "status": "OPERATIONAL",
+    "addr": "H8JR+G48, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJRSwgpA7Tpw0R-C-Eo5JdKFc",
+    "zone": "Core_33.595_-7.660",
+    "name": "Saham Bank Ain Diab",
+    "brand_key": "saham",
+    "lat": 33.5967906,
+    "lon": -7.670060200000001,
+    "status": "OPERATIONAL",
+    "addr": "Hotel Riad Salam Boulevard de La Corniche, Casablanca 20170, Morocco"
+  },
+  {
+    "place_id": "ChIJDeDoGh3Tpw0RboBWMthcApQ",
+    "zone": "Core_33.595_-7.660",
+    "name": "CFG Bank - GAB station Shell Roosevelt",
+    "brand_key": "cfg",
+    "lat": 33.5911423,
+    "lon": -7.6573576999999995,
+    "status": "OPERATIONAL",
+    "addr": "H8RV+F32, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJc0BDX5rTpw0RfyCj3SNIO-M",
+    "zone": "Core_33.595_-7.660",
+    "name": "Bank of Africa Golf",
+    "brand_key": "boa",
+    "lat": 33.5876243,
+    "lon": -7.6526712,
+    "status": "OPERATIONAL",
+    "addr": "Angle Rue des Tilleuls, Bd Jamila Bouhired, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJPTmR-A7Tpw0RKsLRMe73pfI",
+    "zone": "Core_33.595_-7.660",
+    "name": "BMCI",
+    "brand_key": "bmci",
+    "lat": 33.5952835,
+    "lon": -7.6683737999999995,
+    "status": "OPERATIONAL",
+    "addr": "et Sidi Abderrahmane, Angle Bd du Lido, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJq_mcPpHSpw0R3adQbIu9m0U",
+    "zone": "Core_33.595_-7.630",
+    "name": "Attijariwafa bank (Les Consulats)",
+    "brand_key": "awb",
+    "lat": 33.590145199999995,
+    "lon": -7.626895599999999,
+    "status": "OPERATIONAL",
+    "addr": "Les Consulats, 15 Bd Moulay Youssef, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJa1t3cpvSpw0RbPHnDUJ_Fzs",
+    "zone": "Core_33.595_-7.630",
+    "name": "Bank Al Maghrib",
+    "brand_key": null,
+    "lat": 33.5929716,
+    "lon": -7.618151600000001,
+    "status": "OPERATIONAL",
+    "addr": "H9VJ+9MQ, 115 Bd de Paris, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJZZeI3_PSpw0R6qxRxL7uYtI",
+    "zone": "Core_33.595_-7.630",
+    "name": "Vivalis Salaf Bourgogne",
+    "brand_key": null,
+    "lat": 33.5983975,
+    "lon": -7.638890000000001,
+    "status": "OPERATIONAL",
+    "addr": "Ang. Bd, 369 Bd Mohamed Zerktouni, Casablanca 20160, Morocco"
+  },
+  {
+    "place_id": "ChIJiT-D8pzSpw0RKRhipWPNo5w",
+    "zone": "Core_33.595_-7.630",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.593306999999996,
+    "lon": -7.616028,
+    "status": "OPERATIONAL",
+    "addr": "15 Rue Driss Lahrizi, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJxboeqoTSpw0R_2MmglTuLO0",
+    "zone": "Core_33.595_-7.630",
+    "name": "BMCI (Siège Social)",
+    "brand_key": "bmci",
+    "lat": 33.595829099999996,
+    "lon": -7.6172637000000005,
+    "status": "OPERATIONAL",
+    "addr": "Rue du 16 Novembre, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJry9e--zSpw0RaW_0GleCacI",
+    "zone": "Core_33.595_-7.630",
+    "name": "CIH Bank - Agence Anfa",
+    "brand_key": "cih",
+    "lat": 33.591201,
+    "lon": -7.635352900000001,
+    "status": "OPERATIONAL",
+    "addr": "131 Bd d'Anfa, Casablanca 20203, Morocco"
+  },
+  {
+    "place_id": "ChIJm-Vd3pPSpw0RYGvtZIr-I6k",
+    "zone": "Core_33.595_-7.630",
+    "name": "Al Barid Bank Moussa ben Nouceir",
+    "brand_key": "barid",
+    "lat": 33.590862099999995,
+    "lon": -7.6279928,
+    "status": "OPERATIONAL",
+    "addr": "H9RC+8RR, Bd Moussa ibn nouceir،, Casablanca 20012, Morocco"
+  },
+  {
+    "place_id": "ChIJHRgTR5vSpw0Rh5HLHsqQ8L8",
+    "zone": "Core_33.595_-7.630",
+    "name": "Attijariwafa Bank Mohamed V",
+    "brand_key": "awb",
+    "lat": 33.5947002,
+    "lon": -7.617547500000001,
+    "status": "OPERATIONAL",
+    "addr": "1 Bd Hassan II, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJpXvrl_TSpw0RAum-Lz_8zNQ",
+    "zone": "Core_33.595_-7.630",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.600825,
+    "lon": -7.634545999999999,
+    "status": "OPERATIONAL",
+    "addr": "Rue de Goulmima Amperes, S.belyout, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJ90YMvfDSpw0RJPTCGcOYmVQ",
+    "zone": "Core_33.595_-7.630",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.598169999999996,
+    "lon": -7.643140000000001,
+    "status": "OPERATIONAL",
+    "addr": "101 Bd de Bourgogne, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJP0TB9ZrSpw0R20Frpghc7yk",
+    "zone": "Core_33.595_-7.630",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.5925501,
+    "lon": -7.6206628,
+    "status": "OPERATIONAL",
+    "addr": "Rue Abderrahman Sahraoui، Rue Murdoch، Dar-el-Beida 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJF16UU-7Spw0RmAryMJwY00U",
+    "zone": "Core_33.595_-7.630",
+    "name": "AttijariWafa Bank",
+    "brand_key": "awb",
+    "lat": 33.5916621,
+    "lon": -7.6409145999999994,
+    "status": "CLOSED_TEMPORARILY",
+    "addr": "31 Rue Ali Abderrazzak, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJvZS6aO3Tpw0RGKYKljafmXU",
+    "zone": "Core_33.595_-7.600",
+    "name": "Agence CIH",
+    "brand_key": "cih",
+    "lat": 33.595801,
+    "lon": -7.612372,
+    "status": "OPERATIONAL",
+    "addr": "Rue Colbert، Rue Léon l'Africain, الدار البيضاء 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJBTgOAGzNpw0RMpBEkqtexsA",
+    "zone": "Core_33.595_-7.600",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.591322999999996,
+    "lon": -7.5951249999999995,
+    "status": "OPERATIONAL",
+    "addr": "Rue Mohamed El Radi Slaoui, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJOYHLJ57Spw0ROozb1c-zcmA",
+    "zone": "Core_33.595_-7.600",
+    "name": "CIH Bank",
+    "brand_key": "cih",
+    "lat": 33.588243999999996,
+    "lon": -7.611770999999999,
+    "status": "OPERATIONAL",
+    "addr": "107 Bd Rahal El Meskini, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJlQKyn2XNpw0RJFitR7FbXPk",
+    "zone": "Core_33.595_-7.600",
+    "name": "Crédit du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.595025899999996,
+    "lon": -7.6152820000000006,
+    "status": "OPERATIONAL",
+    "addr": "48, 58 Bd Mohammed V, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJSXQsUyvNpw0Ryune2ik4UjE",
+    "zone": "Core_33.595_-7.600",
+    "name": "CIH",
+    "brand_key": "cih",
+    "lat": 33.58298,
+    "lon": -7.600549999999998,
+    "status": "OPERATIONAL",
+    "addr": "Bd Ifni, Rue Rabia Al Adaouia, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJYZxa4mXNpw0R2G7xjBrUCUI",
+    "zone": "Core_33.595_-7.600",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.591489599999996,
+    "lon": -7.6014952000000005,
+    "status": "OPERATIONAL",
+    "addr": "40 Bd Emile Zola, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJtVGb7pPNpw0RYe_bGjVNLHw",
+    "zone": "Core_33.595_-7.600",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.59106,
+    "lon": -7.592469999999999,
+    "status": "OPERATIONAL",
+    "addr": "Boulevard Mohamed V، Place La Gare، Dar-el-Beida 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJD1xUBGPNpw0RfGuRz_vT6w0",
+    "zone": "Core_33.595_-7.600",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.59381,
+    "lon": -7.608229999999999,
+    "status": "OPERATIONAL",
+    "addr": "Place Nicolas Paquet، 1 Bd Mohammed V, Dar-el-Beida 20290, Morocco"
+  },
+  {
+    "place_id": "ChIJ-1R8qULNpw0RnbizRWogKgk",
+    "zone": "Core_33.595_-7.600",
+    "name": "BMCI",
+    "brand_key": "bmci",
+    "lat": 33.5852663,
+    "lon": -7.600230299999999,
+    "status": "OPERATIONAL",
+    "addr": "N1 Bd Emile Zola, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJ8XB0IZfNpw0RopyJX6dDNQw",
+    "zone": "Core_33.595_-7.600",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.593644999999995,
+    "lon": -7.606342000000001,
+    "status": "OPERATIONAL",
+    "addr": "SHELL, 281 Bd Mohammed V, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJZ8oonmLNpw0RBZrkBkfJw0E",
+    "zone": "Core_33.595_-7.600",
+    "name": "Arab Bank Plc",
+    "brand_key": null,
+    "lat": 33.5940479,
+    "lon": -7.6105512,
+    "status": "OPERATIONAL",
+    "addr": "174 Bd Mohammed V, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJhYgUWG_Npw0RnJWLweCREZo",
+    "zone": "Core_33.595_-7.600",
+    "name": "Wafasalaf Emile Zola",
+    "brand_key": null,
+    "lat": 33.5956197,
+    "lon": -7.5937223000000005,
+    "status": "OPERATIONAL",
+    "addr": "Bd Emile Zola, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJxe4zCWzNpw0RG6NBTU9f31c",
+    "zone": "Core_33.595_-7.600",
+    "name": "BANK OF AFRICA",
+    "brand_key": "boa",
+    "lat": 33.591448299999996,
+    "lon": -7.594240999999999,
+    "status": "OPERATIONAL",
+    "addr": "650 Boulevard Mohamed V, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJ_2jQ_2TNpw0RjwktYm8Uhd0",
+    "zone": "Core_33.595_-7.600",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.5873214,
+    "lon": -7.6044304,
+    "status": "OPERATIONAL",
+    "addr": "H9PW+W6G, Bd de la Résistance, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJfxSC2GXNpw0R370jDG6WKlQ",
+    "zone": "Core_33.595_-7.600",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.590903499999996,
+    "lon": -7.6025876,
+    "status": "OPERATIONAL",
+    "addr": "Boulevard Émile Zola، Rue de champigny, Dar-el-Beida 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJnQjqi0LNpw0RHoa1uTr89d8",
+    "zone": "Core_33.595_-7.600",
+    "name": "Attijariwafa bank Casa Al Mechouar",
+    "brand_key": "awb",
+    "lat": 33.5820571,
+    "lon": -7.602047499999999,
+    "status": "OPERATIONAL",
+    "addr": "H9JX+R5G, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJPfY7ZGvNpw0RbFDoUVIfw2U",
+    "zone": "Core_33.595_-7.600",
+    "name": "Al Barid Bank, Agence La Gare, Roches Noires.",
+    "brand_key": "barid",
+    "lat": 33.5909142,
+    "lon": -7.592335599999999,
+    "status": "OPERATIONAL",
+    "addr": "Place Prince Sidi Mohamed, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJr5DLoWbNpw0RfzXOV8zHJRo",
+    "zone": "Core_33.595_-7.600",
+    "name": "BP Centre DIOURI(DSI)",
+    "brand_key": null,
+    "lat": 33.5905936,
+    "lon": -7.604974899999999,
+    "status": "OPERATIONAL",
+    "addr": "H9RW+62J, Rue Al Bakri, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJATZZ8pzSpw0RGFaNGeHlz-0",
+    "zone": "Core_33.595_-7.600",
+    "name": "Agence Attijariwafabank",
+    "brand_key": "awb",
+    "lat": 33.593417599999995,
+    "lon": -7.6153602,
+    "status": "OPERATIONAL",
+    "addr": "H9VM+9V6, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJ5QD2FgzNpw0RlBR16FL7wrI",
+    "zone": "Core_33.595_-7.570",
+    "name": "Banque Populaire Ambassadeur Ben Aicha",
+    "brand_key": "bcp",
+    "lat": 33.6032806,
+    "lon": -7.579649099999999,
+    "status": "OPERATIONAL",
+    "addr": "386 Av. de L'ambassadeur Ben Aïcha, Casablanca 20303, Morocco"
+  },
+  {
+    "place_id": "ChIJfUlDTt_Mpw0RkbT8okSow64",
+    "zone": "Core_33.595_-7.570",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.582511,
+    "lon": -7.5672003,
+    "status": "OPERATIONAL",
+    "addr": "Bd Oqba Bnou Nafii Bd Ibn Tachfine, Ang, rue 16, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJV76YMmDNpw0RqQ9G1_kQ24c",
+    "zone": "Core_33.595_-7.570",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.599644999999995,
+    "lon": -7.581649599999999,
+    "status": "OPERATIONAL",
+    "addr": "152 Bd Zubayr Ibn Al Awam, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJGynsr-XMpw0RBnzW5XYgRS8",
+    "zone": "Core_33.595_-7.570",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.595577,
+    "lon": -7.5590655,
+    "status": "OPERATIONAL",
+    "addr": "Boulevard Ibn Al Ouanane، h.mohamadi، 228 Rue Ibn Elouanan Hay Smara، Dar-el-Beida 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJSxB5gI7Tpw0R-y2NmQXZrgM",
+    "zone": "Core_33.595_-7.570",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.5930104,
+    "lon": -7.564103999999999,
+    "status": "OPERATIONAL",
+    "addr": "Amina Bint Ouahbe، Rue Ibnou Yaala El Ifrani, الدار البيضاء 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJ8z9FOw7Npw0RPfqjnFy9Vt0",
+    "zone": "Core_33.595_-7.570",
+    "name": "Atijariwafa Bank",
+    "brand_key": null,
+    "lat": 33.5984483,
+    "lon": -7.5825863,
+    "status": "OPERATIONAL",
+    "addr": "139 Bd Moulay Ismaïl, Casablanca 30000, Morocco"
+  },
+  {
+    "place_id": "ChIJTQto-9vMpw0RGyzVQ-NYm9E",
+    "zone": "Core_33.595_-7.570",
+    "name": "Banque Populaire, Agence Hay Mohammadi, Casablanca.",
+    "brand_key": "bcp",
+    "lat": 33.5938066,
+    "lon": -7.558815399999999,
+    "status": "OPERATIONAL",
+    "addr": "HCVR+GFF, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJOcQ__SDNpw0RDnBQR6DDEeE",
+    "zone": "Core_33.595_-7.570",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.583869199999995,
+    "lon": -7.570578200000001,
+    "status": "OPERATIONAL",
+    "addr": "Boulevard Oqba Bnou Nafii، Avenue C، Dar-el-Beida 20570, Morocco"
+  },
+  {
+    "place_id": "ChIJhRsdUB_Npw0R229JD0R2Vkw",
+    "zone": "Core_33.595_-7.570",
+    "name": "Al Barid Bank Ibn Tachfine",
+    "brand_key": "barid",
+    "lat": 33.5849324,
+    "lon": -7.573411999999999,
+    "status": "OPERATIONAL",
+    "addr": "HCMG+XJG, Casablanca 20320, Morocco"
+  },
+  {
+    "place_id": "ChIJ7_Xv0wjNpw0RihtxFbMuRrY",
+    "zone": "Core_33.595_-7.570",
+    "name": "Crédit du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.6034065,
+    "lon": -7.581048099999999,
+    "status": "OPERATIONAL",
+    "addr": "Angle Bd Ambassadeur BEN Aicha & Rue Abou Mouslim AL Khourassani R.N. Casa, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJ9TuLRRLNpw0Rgp_d-bBB9kw",
+    "zone": "Core_33.595_-7.570",
+    "name": "Crédit Agricole du Maroc",
+    "brand_key": "cam",
+    "lat": 33.595397,
+    "lon": -7.586258499999999,
+    "status": "OPERATIONAL",
+    "addr": "HCW7+5F5, Bd Ba Hmad, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJxdeW5OXMpw0RFOWtqehvlLo",
+    "zone": "Core_33.595_-7.570",
+    "name": "Attijariwafa Bank, Agence Ali Yaata.",
+    "brand_key": "awb",
+    "lat": 33.593927,
+    "lon": -7.557919699999999,
+    "status": "OPERATIONAL",
+    "addr": "45 Bd Ali Yaâta, Casablanca 20570, Morocco"
+  },
+  {
+    "place_id": "ChIJ7e1Qiw7Npw0Rw7lGe3SG2kY",
+    "zone": "Core_33.595_-7.570",
+    "name": "Al Barid Bank",
+    "brand_key": "barid",
+    "lat": 33.600687799999996,
+    "lon": -7.583065,
+    "status": "OPERATIONAL",
+    "addr": "JC28+7QF, Bd Amr Ibnou Ass, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJ16u-sOHMpw0RfulAwebxXx8",
+    "zone": "Core_33.595_-7.570",
+    "name": "Bureau change hajj mohamed casa",
+    "brand_key": null,
+    "lat": 33.5908831,
+    "lon": -7.5666451,
+    "status": "OPERATIONAL",
+    "addr": "HCRM+985, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJY6WMB9zMpw0RisGp1VncNmk",
+    "zone": "Core_33.595_-7.570",
+    "name": "wafaa cash",
+    "brand_key": null,
+    "lat": 33.5822764,
+    "lon": -7.562172899999999,
+    "status": "CLOSED_TEMPORARILY",
+    "addr": "216, ANGLE BD LA GRANDE CEINTURE & AVENUE IBN ZAIR ABDESSALAM CASABLANCA HAY MOHAMMADI، Dar-el-Beida 20670, Morocco"
+  },
+  {
+    "place_id": "ChIJ42mUWiLNpw0RxeIE9Egodds",
+    "zone": "Core_33.595_-7.570",
+    "name": "Crédit du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.5849166,
+    "lon": -7.575522599999999,
+    "status": "OPERATIONAL",
+    "addr": "Angle Ibn Tachfine & rue du Soldat Emile Brunet, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJd375wB3Npw0RLIRI83lHn2k",
+    "zone": "Core_33.595_-7.570",
+    "name": "banque populaire",
+    "brand_key": "bcp",
+    "lat": 33.59412,
+    "lon": -7.569574899999999,
+    "status": "OPERATIONAL",
+    "addr": "HCVJ+J5V, Bd Ecchouhada, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJt0SNQD3Npw0RUstnT-CaURM",
+    "zone": "Core_33.595_-7.570",
+    "name": "Banque populaire Ibn Tachfine",
+    "brand_key": "bcp",
+    "lat": 33.585346,
+    "lon": -7.580183900000001,
+    "status": "OPERATIONAL",
+    "addr": "HCP9+4WP, Rue Zineb Ishak, Casablanca 20320, Morocco"
+  },
+  {
+    "place_id": "ChIJJY9wZyLNpw0RB7uEWCbgZvA",
+    "zone": "Core_33.595_-7.570",
+    "name": "Saham Bank Oqba Ben Nafia",
+    "brand_key": "saham",
+    "lat": 33.5855397,
+    "lon": -7.575843899999999,
+    "status": "OPERATIONAL",
+    "addr": "Angle rue des Oudayas et Bd. Ibn Tchfine, Casablanca 20320, Morocco"
+  },
+  {
+    "place_id": "ChIJJ3yRixjNpw0ROF-XY5AABEI",
+    "zone": "Core_33.595_-7.570",
+    "name": "BANK OF AFRICA AIN BORDJA PART/PRO",
+    "brand_key": "boa",
+    "lat": 33.5880996,
+    "lon": -7.575925799999999,
+    "status": "OPERATIONAL",
+    "addr": "18 Av. Jaafar El Barmaki, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJi79jqoXMpw0Ruw9A5D9Dq9c",
+    "zone": "Core_33.595_-7.540",
+    "name": "Attijariwafa Bank, Agence Al Hadika, AïnSebaa.",
+    "brand_key": "awb",
+    "lat": 33.603504,
+    "lon": -7.533032500000001,
+    "status": "OPERATIONAL",
+    "addr": "Rte de Rabat, Casablanca 20590, Morocco"
+  },
+  {
+    "place_id": "ChIJ53Vu4l_Npw0RHaX8_0tpjFU",
+    "zone": "Core_33.595_-7.540",
+    "name": "CIH BANK CHEFCHAOUNI",
+    "brand_key": "cih",
+    "lat": 33.607358399999995,
+    "lon": -7.536563600000001,
+    "status": "OPERATIONAL",
+    "addr": "Résidence Garden, 67 Bd Chefchaouni, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJ2RprIKrNpw0Rsm9B8nBPjZU",
+    "zone": "Core_33.595_-7.540",
+    "name": "Crédit Agricol, Agence Aïn Sebaa.",
+    "brand_key": null,
+    "lat": 33.604654499999995,
+    "lon": -7.5389555999999995,
+    "status": "OPERATIONAL",
+    "addr": "JF36+VC7, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJGdM_y47Mpw0RygeYUaur8jo",
+    "zone": "Core_33.595_-7.540",
+    "name": "Banque Populaire, Agence Ain Sbaa.",
+    "brand_key": "bcp",
+    "lat": 33.606614799999996,
+    "lon": -7.538999500000001,
+    "status": "OPERATIONAL",
+    "addr": "Bd Chefchaouni, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJyTEPEaTNpw0RtVVNqu9RSuw",
+    "zone": "Core_33.595_-7.540",
+    "name": "Bank Assafa - Agence Casablanca Ain Sebaa Chefchaouni",
+    "brand_key": "assafa",
+    "lat": 33.607457499999995,
+    "lon": -7.5362811,
+    "status": "OPERATIONAL",
+    "addr": "JF47+XFQ, Bd Chefchaouni, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJl-_bvYjMpw0RfgW0hAJjzKg",
+    "zone": "Core_33.595_-7.540",
+    "name": "Tizi ousli",
+    "brand_key": null,
+    "lat": 33.6062741,
+    "lon": -7.538064100000001,
+    "status": "OPERATIONAL",
+    "addr": "JF46+GQ3, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJLUWwq5rMpw0RudGMQJJRR5I",
+    "zone": "Core_33.595_-7.540",
+    "name": "Bank of Africa",
+    "brand_key": "boa",
+    "lat": 33.6002951,
+    "lon": -7.5353514,
+    "status": "OPERATIONAL",
+    "addr": "JF27+4V6, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJO1RvlY7Mpw0RZGhfvqlI0Gs",
+    "zone": "Core_33.595_-7.540",
+    "name": "Saham Bank AIN SEBAA",
+    "brand_key": "saham",
+    "lat": 33.6043137,
+    "lon": -7.5398059,
+    "status": "OPERATIONAL",
+    "addr": "Km 7,5 Rte de Rabat, Ain Sébaa, Casablanca 20750, Morocco"
+  },
+  {
+    "place_id": "ChIJB7Eq7YzMpw0R_yQ9hI7d0DU",
+    "zone": "Core_33.595_-7.540",
+    "name": "BANK OF AFRICA - Agence AIN SEBAA",
+    "brand_key": "boa",
+    "lat": 33.603941299999995,
+    "lon": -7.540631,
+    "status": "OPERATIONAL",
+    "addr": "KM 7, 4 Rte de Rabat, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJw-NUlY7Mpw0RCvpWc95Tqq8",
+    "zone": "Core_33.595_-7.540",
+    "name": "Banque Populaire Agence Haj Omar",
+    "brand_key": "bcp",
+    "lat": 33.6044614,
+    "lon": -7.5396566,
+    "status": "OPERATIONAL",
+    "addr": "JF36+Q4P, Rte de Rabat, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJtdzUZwDNpw0R1-qrQmwTLpw",
+    "zone": "Core_33.595_-7.540",
+    "name": "BMCE",
+    "brand_key": "boa",
+    "lat": 33.6065483,
+    "lon": -7.5368216,
+    "status": "OPERATIONAL",
+    "addr": "in sebaa Garden, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJ8SiEZp3Mpw0R1MP1NeVkgiQ",
+    "zone": "Core_33.595_-7.540",
+    "name": "Saham Bank Al Hamd",
+    "brand_key": "saham",
+    "lat": 33.5993691,
+    "lon": -7.5250656000000005,
+    "status": "OPERATIONAL",
+    "addr": "M1 RESIENCE AL HAMD 13 14 BOULEVARD MOHAMMED JAMAL ADDORRA AIN SEBAA, Casablanca 20580, Morocco"
+  },
+  {
+    "place_id": "ChIJO1NtnIjMpw0RIWu0ywLB2EU",
+    "zone": "Core_33.595_-7.540",
+    "name": "Saham Bank Chefchaouni",
+    "brand_key": "saham",
+    "lat": 33.60788,
+    "lon": -7.535807099999999,
+    "status": "OPERATIONAL",
+    "addr": "ANGLE BOULEVARD CHEFCHAOUNI ALLEE DES LANTANAS AIN SEBAA, Casablanca 20580, Morocco"
+  },
+  {
+    "place_id": "ChIJ2cqlYZ7Npw0RY9W3hdbtko8",
+    "zone": "Core_33.595_-7.540",
+    "name": "BMCI",
+    "brand_key": "bmci",
+    "lat": 33.6053482,
+    "lon": -7.5395461,
+    "status": "OPERATIONAL",
+    "addr": "Immeuble 4 Projet Ain Sebâa Garden, angle rue Tizi Ousli, et avenue, Bd Chefchaouni, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJP5f9fZ3Mpw0R-Pb6r5tGPWk",
+    "zone": "Core_33.595_-7.540",
+    "name": "BANK OF AFRICA ( EL HAMD)",
+    "brand_key": "boa",
+    "lat": 33.5987363,
+    "lon": -7.524753,
+    "status": "OPERATIONAL",
+    "addr": "HFXG+F3X, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJ_1-2xXTNpw0RcsUH8kHFbGI",
+    "zone": "Core_33.595_-7.540",
+    "name": "BMCI",
+    "brand_key": "bmci",
+    "lat": 33.6042962,
+    "lon": -7.545551700000001,
+    "status": "OPERATIONAL",
+    "addr": "KM 7 Rte de Rabat, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJAQDA5LjMpw0R_Rxfs4EdUlA",
+    "zone": "Core_33.595_-7.540",
+    "name": "Banque Populaire Houcine Soussi",
+    "brand_key": "bcp",
+    "lat": 33.585158899999996,
+    "lon": -7.528099,
+    "status": "OPERATIONAL",
+    "addr": "ANAPEC Sidi Moumen, Casablanca 20400, Morocco"
+  },
+  {
+    "place_id": "ChIJWaGXXXzLpw0R9JBUkOGQqWQ",
+    "zone": "Core_33.595_-7.510",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.606784999999995,
+    "lon": -7.517620000000001,
+    "status": "OPERATIONAL",
+    "addr": "Bd Abi Dar Al Ghafari Lot Al Amal, G3, N116, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJe4w2kBfLpw0R9rhHYuwYVuQ",
+    "zone": "Core_33.595_-7.510",
+    "name": "CIH BANK Agence Anassi",
+    "brand_key": "cih",
+    "lat": 33.591644599999995,
+    "lon": -7.4944600999999995,
+    "status": "OPERATIONAL",
+    "addr": "Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJLc1BZWfLpw0RrpgT63_flOo",
+    "zone": "Core_33.595_-7.510",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.5910843,
+    "lon": -7.517322600000001,
+    "status": "OPERATIONAL",
+    "addr": "12 Bd Houcine Assoussi Jaouhara,imm7, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJLZXY5XnLpw0RDYfWW2Ohfuc",
+    "zone": "Core_33.595_-7.510",
+    "name": "Attijariwafa bank (Sidi Bernoussi Hay Tarik)",
+    "brand_key": "awb",
+    "lat": 33.608436000000005,
+    "lon": -7.514402800000001,
+    "status": "OPERATIONAL",
+    "addr": "390، Lot Tarik، 391 Bd Abi Der Al Ghafari, الدار البيضاء 20600, Morocco"
+  },
+  {
+    "place_id": "ChIJMzAeH3rLpw0R7k_BCQVpFPs",
+    "zone": "Core_33.595_-7.510",
+    "name": "Banque Populaire Bernoussi",
+    "brand_key": "bcp",
+    "lat": 33.6070451,
+    "lon": -7.515063,
+    "status": "OPERATIONAL",
+    "addr": "240, bd Ahmed Ben Bassou -ex K (Sidi Bernoussi), lotiss. Amal, Casablanca 20610, Morocco"
+  },
+  {
+    "place_id": "ChIJd_fQgz3Lpw0RMN4rR9V90IA",
+    "zone": "Core_33.595_-7.510",
+    "name": "Banque Populaire Agence Anassi",
+    "brand_key": "bcp",
+    "lat": 33.591335199999996,
+    "lon": -7.494684,
+    "status": "OPERATIONAL",
+    "addr": "HGR4+G4P, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJ_506anDLpw0Rw-Fq12EUlgw",
+    "zone": "Core_33.595_-7.510",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.6035872,
+    "lon": -7.512641899999999,
+    "status": "OPERATIONAL",
+    "addr": "484, avenue Souhaib Erroumi -ex H, Casablanca 20610, Morocco"
+  },
+  {
+    "place_id": "ChIJ70GKHmfLpw0R8X30ATrhZZg",
+    "zone": "Core_33.595_-7.510",
+    "name": "BANK OF AFRICA, Agence El Warda, Casablanca.",
+    "brand_key": "boa",
+    "lat": 33.5930436,
+    "lon": -7.5177544,
+    "status": "OPERATIONAL",
+    "addr": "HFVJ+6V9, Bd Mohamed Al Bakkali, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJUTgUdWfLpw0RBTBXxIygm1I",
+    "zone": "Core_33.595_-7.510",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.591786899999995,
+    "lon": -7.5167281,
+    "status": "OPERATIONAL",
+    "addr": "Jawhara, Résidence Tarik، HFRM+P86, Bd Mohamed Al Bakkali, Dar-el-Beida 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJ5U5R1HvLpw0RtKpBaTmwLAE",
+    "zone": "Core_33.595_-7.510",
+    "name": "Crédit Du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.606982699999996,
+    "lon": -7.516748000000001,
+    "status": "OPERATIONAL",
+    "addr": "lot 187, Lot Amal III, Bd El Ghaffari, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJ7Xl-XXfLpw0RE9RqMZIm7yY",
+    "zone": "Core_33.595_-7.510",
+    "name": "Saham Bank Sidi Bernoussi",
+    "brand_key": "saham",
+    "lat": 33.6088322,
+    "lon": -7.513445399999999,
+    "status": "OPERATIONAL",
+    "addr": "143, Boulevard Abider El Ghafari Hay Tarik, Bernoussi, Casablanca 20600, Morocco"
+  },
+  {
+    "place_id": "ChIJiV3ucWfLpw0RMy0ojhKYmlc",
+    "zone": "Core_33.595_-7.510",
+    "name": "Crédit Du Maroc Casa Jawhara",
+    "brand_key": "cdm",
+    "lat": 33.591568699999996,
+    "lon": -7.5171778,
+    "status": "OPERATIONAL",
+    "addr": "Angle Bd mohammed Bakkali et Bd Houcein Soussi, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJ0XYeG2HLpw0RlrjU-cpfLk4",
+    "zone": "Core_33.595_-7.510",
+    "name": "Saham Bank Jawhara",
+    "brand_key": "saham",
+    "lat": 33.5936886,
+    "lon": -7.5177347999999995,
+    "status": "OPERATIONAL",
+    "addr": "Lot Jawhara, Bd Lagotha, Casablanca 20400, Morocco"
+  },
+  {
+    "place_id": "ChIJRfTX5EzLpw0Rs0PurbwOtDE",
+    "zone": "Core_33.595_-7.510",
+    "name": "BMCI",
+    "brand_key": "bmci",
+    "lat": 33.5969565,
+    "lon": -7.4990277,
+    "status": "OPERATIONAL",
+    "addr": "1 , tranche A lot n16, Lotissement Salam, Bd Mohamed Zefzaf, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJSzM9w2bLpw0R_Xi3ktNyP04",
+    "zone": "Core_33.595_-7.510",
+    "name": "BMCI JAWHARA sidi Moumen",
+    "brand_key": "bmci",
+    "lat": 33.5940028,
+    "lon": -7.518230999999999,
+    "status": "OPERATIONAL",
+    "addr": "HFVJ+JP2, Bd Mohamed Al Bakkali, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJm-CD6fLLpw0R2tVv5Q0-vnc",
+    "zone": "Core_33.595_-7.510",
+    "name": "crédit du maroc",
+    "brand_key": "cdm",
+    "lat": 33.5948999,
+    "lon": -7.498217799999999,
+    "status": "OPERATIONAL",
+    "addr": "1 Bd Mohamed Zefzaf, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJncPgPSHLpw0RdrO4kzpHCf0",
+    "zone": "Core_33.595_-7.510",
+    "name": "Saham Bank Annassi",
+    "brand_key": "saham",
+    "lat": 33.5947035,
+    "lon": -7.4986777,
+    "status": "OPERATIONAL",
+    "addr": "LOTISSEMENT N 15V TRANCHE A LOTISSEMENT SALAM ANASSI, Casablanca 20630, Morocco"
+  },
+  {
+    "place_id": "ChIJNcAYgX7Lpw0R4mjvicgkIVw",
+    "zone": "Core_33.595_-7.510",
+    "name": "البنك الشعبي",
+    "brand_key": "bcp",
+    "lat": 33.5937154,
+    "lon": -7.498531000000001,
+    "status": "OPERATIONAL",
+    "addr": "1 Bd Mohamed Zefzaf, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJV7iDEhDLpw0RBV7cu9TFsho",
+    "zone": "Core_33.595_-7.510",
+    "name": "CASH PLUS JAWHARA CASA",
+    "brand_key": null,
+    "lat": 33.5957132,
+    "lon": -7.5155789,
+    "status": "OPERATIONAL",
+    "addr": "Bd Mohamed Al Bakkali, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJKdsBJwDTpw0Rek71UjXIo4Q",
+    "zone": "Core_33.615_-7.660",
+    "name": "Baco Tèlèsystems",
+    "brand_key": null,
+    "lat": 33.6024783,
+    "lon": -7.6550275,
+    "status": "OPERATIONAL",
+    "addr": "153, Rue Mohamed Erradi -Ex 1, Casablanca 20100, Morocco"
+  },
+  {
+    "place_id": "ChIJLwBj_5TTpw0RiirbC_H9-xk",
+    "zone": "Core_33.615_-7.630",
+    "name": "Al Barid Bank",
+    "brand_key": "barid",
+    "lat": 33.605767,
+    "lon": -7.6289758999999995,
+    "status": "OPERATIONAL",
+    "addr": "J94C+8C2, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJ-f-prY7Tpw0REgx9Zh9ZNyk",
+    "zone": "Core_33.615_-7.630",
+    "name": "Banque Populaire - Agence Marina",
+    "brand_key": "bcp",
+    "lat": 33.608454099999996,
+    "lon": -7.6247313,
+    "status": "OPERATIONAL",
+    "addr": "J95G+94J, Bd Sidi Mohamed Ben Abdellah, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJF3SXw2LSpw0RCmrZINGAvDw",
+    "zone": "Core_33.615_-7.630",
+    "name": "BMCE Bank MARINA",
+    "brand_key": "boa",
+    "lat": 33.6081146,
+    "lon": -7.6233564,
+    "status": "OPERATIONAL",
+    "addr": "J95G+6MR, Bd Sidi Mohamed Ben Abdellah, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJL-_cNPXSpw0R6uWbU3rxIf0",
+    "zone": "Core_33.615_-7.630",
+    "name": "Banque Populaire Essoufi",
+    "brand_key": "bcp",
+    "lat": 33.6040815,
+    "lon": -7.6331698999999995,
+    "status": "OPERATIONAL",
+    "addr": "J938+JPP, Rue de Tiznit, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJqYOJf7_Tpw0RG-0rfJkvJPY",
+    "zone": "Core_33.615_-7.630",
+    "name": "BMCI",
+    "brand_key": "bmci",
+    "lat": 33.6039797,
+    "lon": -7.6335068,
+    "status": "OPERATIONAL",
+    "addr": "Angle boulevard Moulay Youssef, Bd d'El Hank, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJXZDFV_XSpw0R9NfnCxHeF5U",
+    "zone": "Core_33.615_-7.630",
+    "name": "Attijari Locabail",
+    "brand_key": "awb",
+    "lat": 33.605556,
+    "lon": -7.633667,
+    "status": "OPERATIONAL",
+    "addr": "J948+6GG, Moulay Youssef2Bd, Casablanca 20100, Morocco"
+  },
+  {
+    "place_id": "ChIJtxVtkBEtpg0RDKMt_SnE8Z0",
+    "zone": "Core_33.615_-7.630",
+    "name": "Soprabanking",
+    "brand_key": null,
+    "lat": 33.6094375,
+    "lon": -7.624812500000001,
+    "status": "OPERATIONAL",
+    "addr": "J95G+Q3, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJx_SrdoTTpw0RbWcntGZR0nU",
+    "zone": "Core_33.615_-7.630",
+    "name": "Attijariwafa bank (Sour Jdid)",
+    "brand_key": "awb",
+    "lat": 33.6063483,
+    "lon": -7.6269973,
+    "status": "OPERATIONAL",
+    "addr": "19 Bd Sour Jdid, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJF4_qjlDTpw0Rz6EYBCKG6kY",
+    "zone": "Core_33.615_-7.630",
+    "name": "Attijariwafa bank (Marina Shopping Bank)",
+    "brand_key": "awb",
+    "lat": 33.6070691,
+    "lon": -7.6210742,
+    "status": "OPERATIONAL",
+    "addr": "Marina Shopping, Centre Commercial، Bd des Almohades, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJc2GJHHvNpw0R-SoGsf3UDQg",
+    "zone": "Core_33.615_-7.600",
+    "name": "Douane casaport",
+    "brand_key": null,
+    "lat": 33.6036934,
+    "lon": -7.596487699999999,
+    "status": "OPERATIONAL",
+    "addr": "Douane du Port, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJx_ZgUofMpw0RRPu1xppLnhM",
+    "zone": "Core_33.615_-7.540",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.6114038,
+    "lon": -7.5304128,
+    "status": "OPERATIONAL",
+    "addr": "Alles De La Gare, Bd Chefchaouni, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJo5RaVYfMpw0RehU0UjiesXs",
+    "zone": "Core_33.615_-7.540",
+    "name": "Umnia",
+    "brand_key": "umnia",
+    "lat": 33.610636899999996,
+    "lon": -7.5297516,
+    "status": "OPERATIONAL",
+    "addr": "Résidence Argency, 32 Boulevard des Mimosas, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJEyOpd3vMpw0RphVMpGzgvm0",
+    "zone": "Core_33.615_-7.540",
+    "name": "Crédit du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.6182096,
+    "lon": -7.532950800000001,
+    "status": "OPERATIONAL",
+    "addr": "Lotissement El Oulja II Lot n°130 Ain Sebaâ, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJG5KOls7Npw0RTJRGubmybyg",
+    "zone": "Core_33.615_-7.540",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.618845,
+    "lon": -7.533244000000001,
+    "status": "OPERATIONAL",
+    "addr": "135 Allee des Mimosas N Oulja 2, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJyR8sDADNpw0RiCUQzrYI0XI",
+    "zone": "Core_33.615_-7.540",
+    "name": "Agence Attijariwafa bank zenata",
+    "brand_key": "awb",
+    "lat": 33.6195004,
+    "lon": -7.532861199999998,
+    "status": "OPERATIONAL",
+    "addr": "Lot N° 12، Lotissement Espérence II، All. des Mimosas, الدار البيضاء 20590, Morocco"
+  },
+  {
+    "place_id": "ChIJJfPtJWPMpw0RXriqotZDEM0",
+    "zone": "Core_33.615_-7.540",
+    "name": "Bank of Africa",
+    "brand_key": "boa",
+    "lat": 33.614765,
+    "lon": -7.5362057,
+    "status": "OPERATIONAL",
+    "addr": "JF77+WG3, Bd Ahmed Mekouar, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJpVKBNXrMpw0Rbt11uiOUw3s",
+    "zone": "Core_33.615_-7.540",
+    "name": "Banque Populaire Moulay Islimane",
+    "brand_key": "bcp",
+    "lat": 33.620425,
+    "lon": -7.5314749999999995,
+    "status": "OPERATIONAL",
+    "addr": "4, lot Espérance II (Ain Sebaâ), Quartier: Aïn Sebaâ, Casablanca 20590, Morocco"
+  },
+  {
+    "place_id": "ChIJmZVAaIrMpw0Rx49WBkUiT4U",
+    "zone": "Core_33.615_-7.540",
+    "name": "BANK OF AFRICA",
+    "brand_key": "boa",
+    "lat": 33.6099752,
+    "lon": -7.542930500000001,
+    "status": "OPERATIONAL",
+    "addr": "JF54+XRW, Rte Al Ouahda, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJH1ZdJ6fLpw0R7TtZFweWeY4",
+    "zone": "Core_33.615_-7.510",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.616794299999995,
+    "lon": -7.496733,
+    "status": "OPERATIONAL",
+    "addr": "Al Bousstan II, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJT_Vspf_Lpw0RqbGmvz2NItQ",
+    "zone": "Core_33.615_-7.510",
+    "name": "Umnia Bank Casablanca Sidi Bernoussi",
+    "brand_key": "umnia",
+    "lat": 33.6088262,
+    "lon": -7.496341999999999,
+    "status": "OPERATIONAL",
+    "addr": "N°35 2 al qods, Casablanca 20610, Morocco"
+  },
+  {
+    "place_id": "ChIJA8e2ugnLpw0RHmaysIvgDNY",
+    "zone": "Core_33.615_-7.510",
+    "name": "Bank of Africa",
+    "brand_key": "boa",
+    "lat": 33.61198540000001,
+    "lon": -7.495729900000001,
+    "status": "OPERATIONAL",
+    "addr": "JG63+QPR, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJI4k_IafLpw0R4_j74BbqzUE",
+    "zone": "Core_33.615_-7.510",
+    "name": "Dar Al Amane Sidi Bernoussi",
+    "brand_key": "amane",
+    "lat": 33.6159092,
+    "lon": -7.4978082,
+    "status": "OPERATIONAL",
+    "addr": "Rte de Rabat, Casablanca 20600, Morocco"
+  },
+  {
+    "place_id": "ChIJnVkyjXTLpw0RPt81ZVSmriU",
+    "zone": "Core_33.615_-7.510",
+    "name": "Bank Of Africa, Agence Bernoussi, Tariq.",
+    "brand_key": "boa",
+    "lat": 33.6115286,
+    "lon": -7.5134418,
+    "status": "OPERATIONAL",
+    "addr": "JF6P+JJ7, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJ8-f5CgDLpw0RAdSFQGaHloQ",
+    "zone": "Core_33.615_-7.510",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.61246,
+    "lon": -7.495,
+    "status": "OPERATIONAL",
+    "addr": "2، 79 Bd Mokhtar Ben Ahmed Al Guerraoui, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJ53hrsQnLpw0Ru-WLSM3KTZM",
+    "zone": "Core_33.615_-7.510",
+    "name": "Banque Populaire Al Qods",
+    "brand_key": "bcp",
+    "lat": 33.6122746,
+    "lon": -7.4953034999999995,
+    "status": "OPERATIONAL",
+    "addr": "127, av. Mokhtar Ben Ahmed Guernaoui, Casablanca 20610, Morocco"
+  },
+  {
+    "place_id": "ChIJw2GB7XfLpw0RxxzKMJGfp5g",
+    "zone": "Core_33.615_-7.510",
+    "name": "BMCI",
+    "brand_key": "bmci",
+    "lat": 33.611619399999995,
+    "lon": -7.5133144,
+    "status": "OPERATIONAL",
+    "addr": "Angle Route de Rabat, &, Boulevard Mouad Ibnou Jabal, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJ-1pr9H7Lpw0R2sFC7qUcDfs",
+    "zone": "Core_33.615_-7.510",
+    "name": "Saham Bank Ain Sbaa Gare",
+    "brand_key": "saham",
+    "lat": 33.608378,
+    "lon": -7.5218109,
+    "status": "OPERATIONAL",
+    "addr": "KM 9 IMMEUBLE 14 ROUTE DE RABAT AIN SEBAA, Casablanca 20580, Morocco"
+  },
+  {
+    "place_id": "ChIJOf5QRAnLpw0R8a8H1zVfD7Q",
+    "zone": "Core_33.615_-7.510",
+    "name": "Crédit du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.6093104,
+    "lon": -7.496815799999999,
+    "status": "OPERATIONAL",
+    "addr": "78, Rue 7, Sidi Bernoussi, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJo51XKgDLpw0RMpFXXXnuMnc",
+    "zone": "Core_33.615_-7.510",
+    "name": "wafacash وفاكش",
+    "brand_key": null,
+    "lat": 33.6253567,
+    "lon": -7.4986302999999985,
+    "status": "OPERATIONAL",
+    "addr": "JGG2+4GX, Casablanca 20250, Morocco"
+  },
+  {
+    "place_id": "ChIJ3w4vfQTLpw0RfZ2WHnA_at4",
+    "zone": "Core_33.615_-7.510",
+    "name": "BMCI",
+    "brand_key": "bmci",
+    "lat": 33.6112811,
+    "lon": -7.4961116,
+    "status": "OPERATIONAL",
+    "addr": "90, boulevard Mokhtar Ben Ahmed El Garnaoui, Lotissement Assaada, Casablanca 20600, Morocco"
+  },
+  {
+    "place_id": "ChIJBxhwb3PLpw0Rr31UaEFteKE",
+    "zone": "Core_33.615_-7.510",
+    "name": "Crédit du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.607504,
+    "lon": -7.5043758999999985,
+    "status": "OPERATIONAL",
+    "addr": "315, Bis Avenue Souhaib Erroumi، Dar-el-Beida 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJ6UWdswnLpw0Rp8blH_ALIEc",
+    "zone": "Core_33.615_-7.510",
+    "name": "Saham Bank Essaada",
+    "brand_key": "saham",
+    "lat": 33.6123814,
+    "lon": -7.495196099999999,
+    "status": "OPERATIONAL",
+    "addr": "Bd Mokhtar Ben Ahmed El Guernaoui Sidi Bernoussi, Casablanca 20610, Morocco"
+  },
+  {
+    "place_id": "ChIJr0xzAF4zpg0RoZFhOvghA70",
+    "zone": "Bouskoura Ville Verte",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.47547,
+    "lon": -7.60695,
+    "status": "OPERATIONAL",
+    "addr": "Rue des Platanes Projet Bouskoura Golf City- Imm.ep 9-Centre Commercial-magasin, Bouskoura 27182, Morocco"
+  },
+  {
+    "place_id": "ChIJXSKJhQEypg0RFlOlOItznGM",
+    "zone": "Bouskoura Ville Verte",
+    "name": "Bank of Africa",
+    "brand_key": "boa",
+    "lat": 33.4757193,
+    "lon": -7.606466900000001,
+    "status": "OPERATIONAL",
+    "addr": "F9GV+7CM, Bouskoura, Morocco"
+  },
+  {
+    "place_id": "ChIJF0UVZgAzpg0RiAEFqL2Yc_k",
+    "zone": "Bouskoura Ville Verte",
+    "name": "Attijari bank",
+    "brand_key": "awb",
+    "lat": 33.497090199999995,
+    "lon": -7.6065562999999985,
+    "status": "OPERATIONAL",
+    "addr": "F9WV+R9P, Bouskoura, Morocco"
+  },
+  {
+    "place_id": "ChIJ2Q1uRTIzpg0RHoanihDEnJg",
+    "zone": "Bouskoura Ville Verte",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.493809999999996,
+    "lon": -7.602183300000001,
+    "status": "OPERATIONAL",
+    "addr": "F9VX+G4G, Bouskoura, Morocco"
+  },
+  {
+    "place_id": "ChIJjTAUzJktpg0RavDdtF00ocU",
+    "zone": "Bouskoura Ville Verte",
+    "name": "CFG Bank - GAB station Shell route Nouaceur",
+    "brand_key": "cfg",
+    "lat": 33.506594199999995,
+    "lon": -7.630199499999999,
+    "status": "OPERATIONAL",
+    "addr": "G949+JWM, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJb7R7YQAtpg0R0sZLGWf7vG0",
+    "zone": "Bouskoura Ville Verte",
+    "name": "Banque populaire",
+    "brand_key": "bcp",
+    "lat": 33.5060463,
+    "lon": -7.6302517000000005,
+    "status": "OPERATIONAL",
+    "addr": "G949+CV9, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJ9SlaOFgtpg0RFqdxU-buqYM",
+    "zone": "Bouskoura Ville Verte",
+    "name": "CFG Bank - GAB Kitéa Géant Bouskoura",
+    "brand_key": "cfg",
+    "lat": 33.5038872,
+    "lon": -7.6302586,
+    "status": "OPERATIONAL",
+    "addr": "G939+HV5 Kitéa Géant, Route de Bouskoura, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJYbZ9C-gzpg0R9O5w0NeTdMY",
+    "zone": "Bouskoura Ville Verte",
+    "name": "Attijariwafa bank (Bouskoura Ville Verte)",
+    "brand_key": "awb",
+    "lat": 33.4967553,
+    "lon": -7.6077639999999995,
+    "status": "OPERATIONAL",
+    "addr": "One Hill، 11 Promenade du Golf، Bouskoura 20260, Morocco"
+  },
+  {
+    "place_id": "ChIJP-a6JlUspg0R83xQDV7dU2E",
+    "zone": "Oulad Azzouz / Lissasfa",
+    "name": "Saham Bank Sidi Maarouf",
+    "brand_key": "saham",
+    "lat": 33.512721899999995,
+    "lon": -7.6556946,
+    "status": "OPERATIONAL",
+    "addr": "Lotissement Al Kheir Lots No 25 et 30 Sidi Maarouf, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJG3zsdesspg0R6VtY61-v5Mk",
+    "zone": "Oulad Azzouz / Lissasfa",
+    "name": "Al Barid Bank",
+    "brand_key": "barid",
+    "lat": 33.5317976,
+    "lon": -7.6737744999999995,
+    "status": "OPERATIONAL",
+    "addr": "G8JG+PF9, N1, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJlcjFefsspg0RV-7RW_wmeC4",
+    "zone": "Oulad Azzouz / Lissasfa",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.5236516,
+    "lon": -7.660860899999999,
+    "status": "OPERATIONAL",
+    "addr": "G8FQ+FM6, Unnamed Road, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJ2ZGC_v8spg0RJFLinRBE5HI",
+    "zone": "Oulad Azzouz / Lissasfa",
+    "name": "Banque Populaire Oulad Haddou",
+    "brand_key": "bcp",
+    "lat": 33.5156515,
+    "lon": -7.6552066,
+    "status": "OPERATIONAL",
+    "addr": "4 Rue N 1029 Sidi Maarouf Oulad Haddou Casablanca, Casablanca 20470, Morocco"
+  },
+  {
+    "place_id": "ChIJeaEUiZYspg0R0JEl9KgooB8",
+    "zone": "Oulad Azzouz / Lissasfa",
+    "name": "BANQUE POPULAIRE",
+    "brand_key": "bcp",
+    "lat": 33.5327516,
+    "lon": -7.6828634,
+    "status": "OPERATIONAL",
+    "addr": "G8M8+4V2, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJLVba7Osspg0RCPRYqZlih14",
+    "zone": "Oulad Azzouz / Lissasfa",
+    "name": "BANK OF AFRICA",
+    "brand_key": "boa",
+    "lat": 33.5318731,
+    "lon": -7.6723241,
+    "status": "OPERATIONAL",
+    "addr": "Issasfa Lot 373 - N° 342 Bloc B Lissasfa 2 N1, Casablanca 20200, Morocco"
+  },
+  {
+    "place_id": "ChIJjwE89owspg0Ry8pAAB_-z9M",
+    "zone": "Oulad Azzouz / Lissasfa",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.5210915,
+    "lon": -7.6792981,
+    "status": "OPERATIONAL",
+    "addr": "G8CC+C7P, Unnamed Road, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJ8XpYEAAtpg0RLCSYGELmnuk",
+    "zone": "Oulad Azzouz / Lissasfa",
+    "name": "Wafacash وفاكاش",
+    "brand_key": null,
+    "lat": 33.5167181,
+    "lon": -7.678645100000001,
+    "status": "OPERATIONAL",
+    "addr": "G88C+VH6, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJt5V-LqAtpg0RCDsLx8M_gGg",
+    "zone": "Oulad Azzouz / Lissasfa",
+    "name": "Lana Cash Nassim",
+    "brand_key": null,
+    "lat": 33.520275,
+    "lon": -7.6572849000000005,
+    "status": "OPERATIONAL",
+    "addr": "ETG MG, Appt 3, 487 Lot Nassim, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJ23b9g-sspg0RoVs7TsRSU8I",
+    "zone": "Oulad Azzouz / Lissasfa",
+    "name": "Crédit du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.5311494,
+    "lon": -7.6735029,
+    "status": "OPERATIONAL",
+    "addr": "Lot Smiralda, lot 33, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJ20oaGwArpg0RcSTJ9XNhuKY",
+    "zone": "Oulad Azzouz / Lissasfa",
+    "name": "Barid Cash بريد كاش",
+    "brand_key": null,
+    "lat": 33.508837,
+    "lon": -7.7211732,
+    "status": "OPERATIONAL",
+    "addr": "G75H+2G, Madinat Arrahma, Morocco"
+  },
+  {
+    "place_id": "ChIJk-62PQAtpg0Rf-Em1W90YJ8",
+    "zone": "Oulad Azzouz / Lissasfa",
+    "name": "BMCI",
+    "brand_key": "bmci",
+    "lat": 33.5152387,
+    "lon": -7.6548052,
+    "status": "OPERATIONAL",
+    "addr": "HAY AMINE, N°1 boulevard principal, Casablanca 20190, Morocco"
+  },
+  {
+    "place_id": "ChIJrdsZ6VQspg0RTsq74WQGjp8",
+    "zone": "Oulad Azzouz / Lissasfa",
+    "name": "Casa El Kheir Awb",
+    "brand_key": "awb",
+    "lat": 33.511420099999995,
+    "lon": -7.6562129,
+    "status": "OPERATIONAL",
+    "addr": "270 P3007, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJjz355esspg0RrgZTJNIsygI",
+    "zone": "Oulad Azzouz / Lissasfa",
+    "name": "Baridcash Lissasfa",
+    "brand_key": null,
+    "lat": 33.5319219,
+    "lon": -7.671780599999999,
+    "status": "CLOSED_TEMPORARILY",
+    "addr": "km, 9 Route D'El Jadida, Casablanca, Morocco"
+  },
+  {
+    "place_id": "ChIJ5fg0M2Eupg0RY4jmaGsaOiM",
+    "zone": "Ouled Salah",
+    "name": "CIH Bank",
+    "brand_key": "cih",
+    "lat": 33.45214,
+    "lon": -7.649145,
+    "status": "OPERATIONAL",
+    "addr": "P3011 Route 109 Residence Soltane Magazin, Bouskoura 27182, Morocco"
+  },
+  {
+    "place_id": "ChIJSXwuIWcupg0Rc5s49V7lr1c",
+    "zone": "Ouled Salah",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.45137,
+    "lon": -7.64836,
+    "status": "OPERATIONAL",
+    "addr": "9 RR323 Lot Lagencearge، Jemaa Ouled Abbou، Bouskoura 27182, Morocco"
+  },
+  {
+    "place_id": "ChIJz4e1k2Mupg0R_RBZr539CeE",
+    "zone": "Ouled Salah",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.455996999999996,
+    "lon": -7.6503266000000005,
+    "status": "OPERATIONAL",
+    "addr": "F84X+9VV, P3011, Bouskoura, Morocco"
+  },
+  {
+    "place_id": "ChIJO6zNG0wupg0RuQaJg5hcX28",
+    "zone": "Ouled Salah",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.4321597,
+    "lon": -7.639391199999999,
+    "status": "OPERATIONAL",
+    "addr": "Oulad Salah 27123, Morocco"
+  },
+  {
+    "place_id": "ChIJYfm90GYupg0RP0aFqsWHh_E",
+    "zone": "Ouled Salah",
+    "name": "Bank of Africa",
+    "brand_key": "boa",
+    "lat": 33.451983999999996,
+    "lon": -7.648823799999999,
+    "status": "OPERATIONAL",
+    "addr": "F922+QFV, P3011, Bouskoura, Morocco"
+  },
+  {
+    "place_id": "ChIJTWek1mYupg0RuHmt2nnzg1k",
+    "zone": "Ouled Salah",
+    "name": "Crédit du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.4519085,
+    "lon": -7.649056799999999,
+    "status": "OPERATIONAL",
+    "addr": "lot n° 3, Centre Lotissement Lafarge, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJ82CQk2Mupg0Ryz9Jo0rFiyY",
+    "zone": "Ouled Salah",
+    "name": "Crédit Agricole",
+    "brand_key": "cam",
+    "lat": 33.4558787,
+    "lon": -7.650290999999999,
+    "status": "OPERATIONAL",
+    "addr": "F84X+9V4, P3011, Bouskoura, Morocco"
+  },
+  {
+    "place_id": "ChIJY7RYRVkupg0R0Py029UjOU8",
+    "zone": "Ouled Salah",
+    "name": "Agence Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.442203,
+    "lon": -7.6509448,
+    "status": "OPERATIONAL",
+    "addr": "C8RX+VJM, Bouskoura, Morocco"
+  },
+  {
+    "place_id": "ChIJgxLDZ0wupg0R8tzbs_ug2K8",
+    "zone": "Ouled Salah",
+    "name": "BANK OF AFRICA - Agence BOUSKOURA",
+    "brand_key": "boa",
+    "lat": 33.430344999999996,
+    "lon": -7.6398062,
+    "status": "OPERATIONAL",
+    "addr": "Route de Bouskoura, Bouskoura, Morocco"
+  },
+  {
+    "place_id": "ChIJi06PAvgvpg0R-CvdvLSKHm4",
+    "zone": "Ouled Salah",
+    "name": "BMCI",
+    "brand_key": "bmci",
+    "lat": 33.430386,
+    "lon": -7.639339,
+    "status": "OPERATIONAL",
+    "addr": "Province de Nouacer, Cercle de Bouskoura, Commune, OULED SALEH 27184, Morocco"
+  },
+  {
+    "place_id": "ChIJd0pCFkwupg0R3TNewv9rOEM",
+    "zone": "Ouled Salah",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.431677199999996,
+    "lon": -7.639781600000001,
+    "status": "OPERATIONAL",
+    "addr": "C9J6+M3G, Rte de Bouskoura, Bouskoura, Morocco"
+  },
+  {
+    "place_id": "ChIJBbkybwAvpg0R5sPlLLb1TrE",
+    "zone": "Ouled Salah",
+    "name": "Cash plus",
+    "brand_key": null,
+    "lat": 33.4464839,
+    "lon": -7.6513439,
+    "status": "OPERATIONAL",
+    "addr": "Residence Safaa N° 12, N°, Imm 134 Magasin, Bouskoura, Morocco"
+  },
+  {
+    "place_id": "ChIJkb18plEvpg0RfmlQ75OP7NY",
+    "zone": "Ouled Salah",
+    "name": "Attijariwafa bank (Bouskoura Les Myriades Shopping Bank)",
+    "brand_key": "awb",
+    "lat": 33.4393287,
+    "lon": -7.631294199999998,
+    "status": "OPERATIONAL",
+    "addr": "Local Cm4, Centre Commercail Les Myriades, A3, Bouskoura 27182, Morocco"
+  },
+  {
+    "place_id": "ChIJ0aVj-940pg0RoFQ8lhGOtrU",
+    "zone": "Tit Mellil",
+    "name": "Saham Bank Sbit Tit Mellil",
+    "brand_key": "saham",
+    "lat": 33.5514042,
+    "lon": -7.484245699999999,
+    "status": "OPERATIONAL",
+    "addr": "LOTISSEMENT AMAL 01 Lot N° 28, Tit Mellil 29640, Morocco"
+  },
+  {
+    "place_id": "ChIJM_gL-940pg0RYo6G-Vxj6cQ",
+    "zone": "Tit Mellil",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.551327799999996,
+    "lon": -7.484417100000001,
+    "status": "OPERATIONAL",
+    "addr": "Bd Annakhil Lotisst Amal I, Lot 28, Tit Mellil 29640, Morocco"
+  },
+  {
+    "place_id": "ChIJV4GPQd80pg0RolfGxFkzaLM",
+    "zone": "Tit Mellil",
+    "name": "Attijariwafa bank",
+    "brand_key": "awb",
+    "lat": 33.5523629,
+    "lon": -7.482473799999999,
+    "status": "OPERATIONAL",
+    "addr": "Residence Charkia، N° 14 Rue، تيط مليل 29640, Morocco"
+  },
+  {
+    "place_id": "ChIJ88aM7dg0pg0RB7Yf7RqYV1I",
+    "zone": "Tit Mellil",
+    "name": "Albarid Bank",
+    "brand_key": "barid",
+    "lat": 33.5556663,
+    "lon": -7.4830195,
+    "status": "OPERATIONAL",
+    "addr": "HG48+7Q9, Tit Mellil, Morocco"
+  },
+  {
+    "place_id": "ChIJf4CAiN00pg0RG3hurlrCi9o",
+    "zone": "Tit Mellil",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.5477625,
+    "lon": -7.489024799999999,
+    "status": "OPERATIONAL",
+    "addr": "GGX6+495, Bd Attaouhid, Tit Mellil, Morocco"
+  },
+  {
+    "place_id": "ChIJ49EM7t40pg0Rx-v3XHn7y_0",
+    "zone": "Tit Mellil",
+    "name": "BARID CASH TIT MELLIL",
+    "brand_key": null,
+    "lat": 33.5515225,
+    "lon": -7.4850573,
+    "status": "OPERATIONAL",
+    "addr": "HG27+JX4, Tit Mellil, Morocco"
+  },
+  {
+    "place_id": "ChIJAQAAAN80pg0RrT7SPvGWaxs",
+    "zone": "Tit Mellil",
+    "name": "BMCE",
+    "brand_key": "boa",
+    "lat": 33.5519742,
+    "lon": -7.4827613,
+    "status": "OPERATIONAL",
+    "addr": "HG28+QVQ, Tit Mellil, Morocco"
+  },
+  {
+    "place_id": "ChIJU0fZ7tk0pg0RcXgAG0DVB8M",
+    "zone": "Tit Mellil",
+    "name": "Crédit du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.5521314,
+    "lon": -7.4826393,
+    "status": "OPERATIONAL",
+    "addr": "Lotissement Amal, Lot n°12, Tit Mellil 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJAQAAAN80pg0RHH6W42-LO78",
+    "zone": "Tit Mellil",
+    "name": "BMCI",
+    "brand_key": "bmci",
+    "lat": 33.5523433,
+    "lon": -7.4836007,
+    "status": "OPERATIONAL",
+    "addr": "LOTISSEMENT AMAL N°30 TIT MELLIL, Casablanca 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJMxNsm9s0pg0Rp1if4pZsVCM",
+    "zone": "Tit Mellil",
+    "name": "BCP",
+    "brand_key": "bcp",
+    "lat": 33.5525215,
+    "lon": -7.4823661999999995,
+    "status": "OPERATIONAL",
+    "addr": "HG39+232, Bd Annakhil, Tit Mellil, Morocco"
+  },
+  {
+    "place_id": "ChIJg1k9HrGDqA0RI5mI_AriP2I",
+    "zone": "Had Soualem",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.4253266,
+    "lon": -7.8502410000000005,
+    "status": "OPERATIONAL",
+    "addr": "National Rte 1, Lot N° 251, Lotissement Al Wahda, Had Soualem 26402, Morocco"
+  },
+  {
+    "place_id": "ChIJtQ4UaJmDqA0RdDgfuDtVsJk",
+    "zone": "Had Soualem",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.4206322,
+    "lon": -7.8550615,
+    "status": "OPERATIONAL",
+    "addr": "C4CV+7X4, Soualem, Morocco"
+  },
+  {
+    "place_id": "ChIJf1ymtZ2DqA0RdejPbdop_eI",
+    "zone": "Had Soualem",
+    "name": "Barid Al Maghrib",
+    "brand_key": "barid",
+    "lat": 33.4187054,
+    "lon": -7.8579756,
+    "status": "OPERATIONAL",
+    "addr": "Barid Al Maghreb, Had Soualem, Morocco"
+  },
+  {
+    "place_id": "ChIJdx3RbpmDqA0RXl5oS-V4a2E",
+    "zone": "Had Soualem",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.4209838,
+    "lon": -7.8548564,
+    "status": "OPERATIONAL",
+    "addr": "C4CW+93R, Soualem, Morocco"
+  },
+  {
+    "place_id": "ChIJC7MB2YODqA0RF57bkc8Di7E",
+    "zone": "Had Soualem",
+    "name": "BMCI",
+    "brand_key": "bmci",
+    "lat": 33.4239499,
+    "lon": -7.852614300000001,
+    "status": "OPERATIONAL",
+    "addr": "Lot n° 252, Lotissement Al Wahda, Had Soualem 26400, Morocco"
+  },
+  {
+    "place_id": "ChIJI7-TzpyDqA0RPui2tnpl5rw",
+    "zone": "Had Soualem",
+    "name": "Crédit du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.4209818,
+    "lon": -7.854854100000001,
+    "status": "OPERATIONAL",
+    "addr": "203, Lotissement Anhi - HAD Soualem, Had Soualem 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJNXfyKqqDqA0RzWmKJz-yJTc",
+    "zone": "Had Soualem",
+    "name": "Attijari Wafa Bank Had Soualem Lot Zahra.",
+    "brand_key": "awb",
+    "lat": 33.423178,
+    "lon": -7.849351800000001,
+    "status": "OPERATIONAL",
+    "addr": "C5F2+77C, Unnamed Road, Had Soualem, Morocco"
+  },
+  {
+    "place_id": "ChIJp4LCIJmDqA0RnhBADvlLZr4",
+    "zone": "Had Soualem",
+    "name": "Saham Bank Had Soualem",
+    "brand_key": "saham",
+    "lat": 33.4202751,
+    "lon": -7.8532405999999995,
+    "status": "OPERATIONAL",
+    "addr": "LOTISSEMENT 107 LOTISSEMENT SAHEL, Casablanca 26402, Morocco"
+  },
+  {
+    "place_id": "ChIJX42by5yDqA0RwHwZAQoqQFQ",
+    "zone": "Had Soualem",
+    "name": "Wafa Cash",
+    "brand_key": null,
+    "lat": 33.4170052,
+    "lon": -7.8610538,
+    "status": "OPERATIONAL",
+    "addr": "26 تجزئة لوفا حد السوالم،، Soualem, Morocco"
+  },
+  {
+    "place_id": "ChIJTY1V_peDqA0RssfRxMcaFTU",
+    "zone": "Had Soualem",
+    "name": "Cridit agrecole",
+    "brand_key": null,
+    "lat": 33.4252409,
+    "lon": -7.8504895999999995,
+    "status": "OPERATIONAL",
+    "addr": "C4GX+3RR, Soualem, Morocco"
+  },
+  {
+    "place_id": "ChIJMYdnWJ-DqA0RLoL2OGUyZnI",
+    "zone": "Had Soualem",
+    "name": "Fondation ARDI pour le micro credit - Antenne HAD SOUALEM",
+    "brand_key": null,
+    "lat": 33.420127799999996,
+    "lon": -7.852452899999999,
+    "status": "OPERATIONAL",
+    "addr": "N° 207, LOTISSEMENT ZAHRA 1 HAD SOUALEM حد السوالم،، Soualem, Morocco"
+  },
+  {
+    "place_id": "ChIJwYaRu-48pg0RfvP6BFt-No0",
+    "zone": "Berrechid",
+    "name": "CIH Bank",
+    "brand_key": "cih",
+    "lat": 33.2677502,
+    "lon": -7.5833438,
+    "status": "OPERATIONAL",
+    "addr": "7C98+4M9, Berrechid, Morocco"
+  },
+  {
+    "place_id": "ChIJC63OVuk8pg0RcDg3tL044HY",
+    "zone": "Berrechid",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.2683002,
+    "lon": -7.5847881,
+    "status": "OPERATIONAL",
+    "addr": "7C98+83G, Berrechid, Morocco"
+  },
+  {
+    "place_id": "ChIJz5L0FuU8pg0RNFdm9Hpx9xQ",
+    "zone": "Berrechid",
+    "name": "BMCE Bank",
+    "brand_key": "boa",
+    "lat": 33.2614284,
+    "lon": -7.5803821,
+    "status": "OPERATIONAL",
+    "addr": "7C69+HRH, Rte de Khouribga, Berrechid, Morocco"
+  },
+  {
+    "place_id": "ChIJzeYHHeo8pg0RaC4CzrPQ1nI",
+    "zone": "Berrechid",
+    "name": "Crédit Agricoleالقرض الفلاحي",
+    "brand_key": "cam",
+    "lat": 33.2685359,
+    "lon": -7.5889326,
+    "status": "OPERATIONAL",
+    "addr": "7C96+CC8, Berrechid, Morocco"
+  },
+  {
+    "place_id": "ChIJbdoevO48pg0R-5NlCh34VOU",
+    "zone": "Berrechid",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.267724799999996,
+    "lon": -7.583228900000001,
+    "status": "OPERATIONAL",
+    "addr": "7C98+3PJ, N11, Berrechid, Morocco"
+  },
+  {
+    "place_id": "ChIJz8-7nPA8pg0RzvP5ljLWkLI",
+    "zone": "Berrechid",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.2639971,
+    "lon": -7.5756184,
+    "status": "OPERATIONAL",
+    "addr": "7C7F+HQR, Berrechid, Morocco"
+  },
+  {
+    "place_id": "ChIJv9cY9oo9pg0RCRZLg8lKnUI",
+    "zone": "Berrechid",
+    "name": "CIH Bank",
+    "brand_key": "cih",
+    "lat": 33.261871299999996,
+    "lon": -7.6075391,
+    "status": "CLOSED_TEMPORARILY",
+    "addr": "796R+PXW, Av. Moulay Ismail, Berrechid, Morocco"
+  },
+  {
+    "place_id": "ChIJwS29y-k8pg0ReRqOx8K0F7w",
+    "zone": "Berrechid",
+    "name": "Al Barid Bank",
+    "brand_key": "barid",
+    "lat": 33.275024699999996,
+    "lon": -7.582818499999999,
+    "status": "OPERATIONAL",
+    "addr": "7CG8+2V3، Rue de la Mediouna، Berrechid, Morocco"
+  },
+  {
+    "place_id": "ChIJ6QugS5M8pg0R7tBldAqOrRw",
+    "zone": "Berrechid",
+    "name": "Agence Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.2751473,
+    "lon": -7.5826999,
+    "status": "OPERATIONAL",
+    "addr": "7CG8+3W3, Berrechid, Morocco"
+  },
+  {
+    "place_id": "ChIJVQIvgu88pg0RfLUJglOhcv8",
+    "zone": "Berrechid",
+    "name": "Crédit du maroc",
+    "brand_key": "cdm",
+    "lat": 33.2636439,
+    "lon": -7.5815438,
+    "status": "OPERATIONAL",
+    "addr": "7C79+C9V, Berrechid, Morocco"
+  },
+  {
+    "place_id": "ChIJy-JtTQk9pg0R8DU7cbqUwIY",
+    "zone": "Berrechid",
+    "name": "Umnia Bank Berrechid",
+    "brand_key": "umnia",
+    "lat": 33.264095399999995,
+    "lon": -7.5817445,
+    "status": "OPERATIONAL",
+    "addr": "Bd Mohamed 5, Berrechid, Morocco"
+  },
+  {
+    "place_id": "ChIJSwHmkos9pg0R1ESifuXQWv8",
+    "zone": "Berrechid",
+    "name": "WESTERN UNION - MONEYGRAM - RIA DAMANE CASH BERRECHID - SMALL WORLD - DIRHAM EXPRESS",
+    "brand_key": "amane",
+    "lat": 33.2606313,
+    "lon": -7.5753104,
+    "status": "OPERATIONAL",
+    "addr": "Unnamed Road, Berrechid, Morocco"
+  },
+  {
+    "place_id": "ChIJWQMTwO48pg0R_cG-V5N0DaA",
+    "zone": "Berrechid",
+    "name": "Saham Bank Berrechid",
+    "brand_key": "saham",
+    "lat": 33.2672723,
+    "lon": -7.5830471,
+    "status": "OPERATIONAL",
+    "addr": "Angle Bd Mohamed V et Bd Hassan II - Lot Essafi, Berrechid 26202, Morocco"
+  },
+  {
+    "place_id": "ChIJ2acISPE8pg0RLLilGrweKfU",
+    "zone": "Berrechid",
+    "name": "The Public Company",
+    "brand_key": null,
+    "lat": 33.2679566,
+    "lon": -7.5741372,
+    "status": "OPERATIONAL",
+    "addr": "328 Bd Hassan 2, Berrechid 26100, Morocco"
+  },
+  {
+    "place_id": "ChIJJ8KA1u48pg0R8VPDqJJ0ueE",
+    "zone": "Berrechid",
+    "name": "Bank of Africa",
+    "brand_key": "boa",
+    "lat": 33.2661896,
+    "lon": -7.583968800000001,
+    "status": "OPERATIONAL",
+    "addr": "7C88+FCC, Berrechid 20600, Morocco"
+  },
+  {
+    "place_id": "ChIJ9YcaFfk8pg0RTISgDaIBLts",
+    "zone": "Berrechid",
+    "name": "Crédit Agricoleالقرض الفلاحي",
+    "brand_key": "cam",
+    "lat": 33.2598006,
+    "lon": -7.5720070999999995,
+    "status": "OPERATIONAL",
+    "addr": "7C5H+W5H, A8, Berrechid, Morocco"
+  },
+  {
+    "place_id": "ChIJ-zPM7wg9pg0RKgvyyNFb5gA",
+    "zone": "Berrechid",
+    "name": "Bank Al Yousr Agence Berrechid",
+    "brand_key": "yousr",
+    "lat": 33.2765488,
+    "lon": -7.588492,
+    "status": "OPERATIONAL",
+    "addr": "et avenue Omar Al Khayam, Lotissement Al Amal II, angle Bd Mohamed 5, Berrechid 26100, Morocco"
+  },
+  {
+    "place_id": "ChIJjVu1N5M8pg0RklL_KQsyMxA",
+    "zone": "Berrechid",
+    "name": "Bank of Africa",
+    "brand_key": "boa",
+    "lat": 33.2748251,
+    "lon": -7.5828536,
+    "status": "OPERATIONAL",
+    "addr": "7CF8+WVJ, Berrechid, Morocco"
+  },
+  {
+    "place_id": "ChIJ49d9Buw8pg0Rek4fLWGVG_U",
+    "zone": "Berrechid",
+    "name": "BMCI",
+    "brand_key": "bmci",
+    "lat": 33.2691678,
+    "lon": -7.5839433000000005,
+    "status": "OPERATIONAL",
+    "addr": "30 avenue Mohamed V, Berrechid 26100, Morocco"
+  },
+  {
+    "place_id": "ChIJ5wOy4pU8pg0RCnX-qB7EdGM",
+    "zone": "Berrechid",
+    "name": "Wafa Bank",
+    "brand_key": null,
+    "lat": 33.279525299999996,
+    "lon": -7.589019899999999,
+    "status": "OPERATIONAL",
+    "addr": "7CH6+R99, P13, Berrechid, Morocco"
+  },
+  {
+    "place_id": "ChIJP15qqfxcpg0R7xEyTsH5glg",
+    "zone": "El Gara",
+    "name": "Bank of Africa",
+    "brand_key": "boa",
+    "lat": 33.2784184,
+    "lon": -7.232538099999998,
+    "status": "OPERATIONAL",
+    "addr": "7QH8+9X8, El Gara, Morocco"
+  },
+  {
+    "place_id": "ChIJFSIKzR-GqA0R3qo1oL7Qtpw",
+    "zone": "Sidi Rahal Chatai",
+    "name": "Attijariwafa bank",
+    "brand_key": "awb",
+    "lat": 33.4713376,
+    "lon": -7.958691999999999,
+    "status": "OPERATIONAL",
+    "addr": "Lot No. 8، RR320، سيدي رحُال 26175, Morocco"
+  },
+  {
+    "place_id": "ChIJP1RhchiGqA0RAogJl004OfY",
+    "zone": "Sidi Rahal Chatai",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.473596,
+    "lon": -7.949870100000001,
+    "status": "OPERATIONAL",
+    "addr": "F3F2+C3J, R320, Sidi Rahal, Morocco"
+  },
+  {
+    "place_id": "ChIJ37uuCR-GqA0R7kFsx-3w5zU",
+    "zone": "Sidi Rahal Chatai",
+    "name": "Barid Bank",
+    "brand_key": "barid",
+    "lat": 33.4722827,
+    "lon": -7.9563734,
+    "status": "OPERATIONAL",
+    "addr": "F2CV+WF6, R320, Sidi Rahal, Morocco"
+  },
+  {
+    "place_id": "ChIJFzJZfRiGqA0R8OSSPKUK_uA",
+    "zone": "Sidi Rahal Chatai",
+    "name": "Bank of Africa",
+    "brand_key": "boa",
+    "lat": 33.4735127,
+    "lon": -7.951052100000001,
+    "status": "OPERATIONAL",
+    "addr": "F2FX+CH4, R320, Sidi Rahal, Morocco"
+  },
+  {
+    "place_id": "ChIJx4kUqvm2pw0Rc9VfYgSjKVY",
+    "zone": "Mohammedia Centre",
+    "name": "CIH Bank",
+    "brand_key": "cih",
+    "lat": 33.7010091,
+    "lon": -7.391889,
+    "status": "OPERATIONAL",
+    "addr": "ANGLE RUE CHENGUITE ET RUE EL GHARB، PJ25+C65, Mohammedia, Morocco"
+  },
+  {
+    "place_id": "ChIJ-wZT2uu2pw0RAJsz5kJ8Rhs",
+    "zone": "Mohammedia Centre",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.693082,
+    "lon": -7.3767516,
+    "status": "OPERATIONAL",
+    "addr": "59 Bd de Sebta, Mohammédia 28800, Morocco"
+  },
+  {
+    "place_id": "ChIJwxo6Q4i2pw0RiQ7UpH7QBLI",
+    "zone": "Mohammedia Centre",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.6785508,
+    "lon": -7.3916353,
+    "status": "OPERATIONAL",
+    "addr": "89 Boulevard de la Résistance Lotiss، Mohammedia 28800, Morocco"
+  },
+  {
+    "place_id": "ChIJC58Dngi3pw0RbMJgRufAaWg",
+    "zone": "Mohammedia Centre",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.686008099999995,
+    "lon": -7.378093400000001,
+    "status": "OPERATIONAL",
+    "addr": "Bd Mohamed VI, Mohammédia 28800, Morocco"
+  },
+  {
+    "place_id": "ChIJeeTxzvG3pw0RUda_NsF1BRw",
+    "zone": "Mohammedia Centre",
+    "name": "Banque CIH",
+    "brand_key": "cih",
+    "lat": 33.7043579,
+    "lon": -7.396814,
+    "status": "OPERATIONAL",
+    "addr": "Rue de Youssef Ben Tachfine Projet Central Park, Immeuble A, Mohammédia 28800, Morocco"
+  },
+  {
+    "place_id": "ChIJha8tkfm2pw0R6lQPOL-2qlI",
+    "zone": "Mohammedia Centre",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.7002078,
+    "lon": -7.390512500000001,
+    "status": "OPERATIONAL",
+    "addr": "Bd des Forces Armées Royales, Mohammédia, Morocco"
+  },
+  {
+    "place_id": "ChIJ8dlOk_a2pw0Rfv2y3_P8OtM",
+    "zone": "Mohammedia Centre",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.694103399999996,
+    "lon": -7.391275200000001,
+    "status": "OPERATIONAL",
+    "addr": "MJV5+JFX, Bd Hassan II, Mohammédia, Morocco"
+  },
+  {
+    "place_id": "ChIJ9VovilW2pw0RXFIXbw_uQbQ",
+    "zone": "Mohammedia Centre",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.7052032,
+    "lon": -7.3950705999999995,
+    "status": "OPERATIONAL",
+    "addr": "Rachidi et, Angle Bd Rue de l'Oued Zem، Mohammedia, Morocco"
+  },
+  {
+    "place_id": "ChIJF_Bmcuu2pw0Rp59_OOThX0E",
+    "zone": "Mohammedia Centre",
+    "name": "Banque Populaire, Agence Mohammedia, La résistance.",
+    "brand_key": "bcp",
+    "lat": 33.6900852,
+    "lon": -7.377468899999999,
+    "status": "OPERATIONAL",
+    "addr": "MJRF+22J, Mohammedia, Morocco"
+  },
+  {
+    "place_id": "ChIJRZ8WA4m2pw0RyZv9DU8p_xA",
+    "zone": "Mohammedia Centre",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.6791038,
+    "lon": -7.3915858,
+    "status": "OPERATIONAL",
+    "addr": "MJH5+J9V, Bd de la Résistance, Mohammédia, Morocco"
+  },
+  {
+    "place_id": "ChIJeetftJW2pw0RpIcPjRpNb8Q",
+    "zone": "Mohammedia Centre",
+    "name": "Agence BARID CASH",
+    "brand_key": null,
+    "lat": 33.684120899999996,
+    "lon": -7.375903599999999,
+    "status": "OPERATIONAL",
+    "addr": "MJMF+JJX, Mohammedia, Morocco"
+  },
+  {
+    "place_id": "ChIJ__nVse62pw0RZXRc3PTXgFM",
+    "zone": "Mohammedia Centre",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.6940826,
+    "lon": -7.3790355000000005,
+    "status": "OPERATIONAL",
+    "addr": "MJVC+J9P, Mohammedia, Morocco"
+  },
+  {
+    "place_id": "ChIJv_ZeHYm2pw0Rpq8wDHoGRDc",
+    "zone": "Mohammedia Centre",
+    "name": "Banque Populaire agence Hassania",
+    "brand_key": "bcp",
+    "lat": 33.678705199999996,
+    "lon": -7.3914207,
+    "status": "OPERATIONAL",
+    "addr": "MJH5+FCP, Mohammedia, Morocco"
+  },
+  {
+    "place_id": "ChIJFZUoJPe2pw0RF89jaAX791E",
+    "zone": "Mohammedia Centre",
+    "name": "Crédit du Maroc",
+    "brand_key": "cdm",
+    "lat": 33.695384,
+    "lon": -7.3905356,
+    "status": "OPERATIONAL",
+    "addr": "Bd Abderrahmane Serghini, Mohammédia 20000, Morocco"
+  },
+  {
+    "place_id": "ChIJQTCxYf-2pw0RaG48FUuZjZM",
+    "zone": "Mohammedia Centre",
+    "name": "Bank of Africa",
+    "brand_key": "boa",
+    "lat": 33.7051606,
+    "lon": -7.394774099999999,
+    "status": "OPERATIONAL",
+    "addr": "angle Avenue du Parc et, PJ44+339, Rue Ibn Rochd, Mohammedia, Morocco"
+  },
+  {
+    "place_id": "ChIJsfkXHVi2pw0RVGBwrY2ud8U",
+    "zone": "Mohammedia Centre",
+    "name": "attijari wafa bank",
+    "brand_key": "awb",
+    "lat": 33.6978265,
+    "lon": -7.3956442000000004,
+    "status": "OPERATIONAL",
+    "addr": "MJX3+4PQ, Rue 5, Mohammédia, Morocco"
+  },
+  {
+    "place_id": "ChIJRS_gzJO2pw0RbbBoeSWDd_c",
+    "zone": "Mohammedia Centre",
+    "name": "Attijariwafa bank Al Falah",
+    "brand_key": "awb",
+    "lat": 33.6829894,
+    "lon": -7.3813038,
+    "status": "OPERATIONAL",
+    "addr": "MJM9+5FW, Mohammedia, Morocco"
+  },
+  {
+    "place_id": "ChIJA0c2iPa2pw0RktfYquJyoXQ",
+    "zone": "Mohammedia Centre",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.6934481,
+    "lon": -7.392100999999999,
+    "status": "OPERATIONAL",
+    "addr": "MJV5+95C, R322, Mohammédia, Morocco"
+  },
+  {
+    "place_id": "ChIJ_XgAEPK2pw0RXiRe3Hx91C4",
+    "zone": "Mohammedia Centre",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.6923807,
+    "lon": -7.384725499999999,
+    "status": "OPERATIONAL",
+    "addr": "MJR8+X42, Bd de Palestine, Mohammédia, Morocco"
+  },
+  {
+    "place_id": "ChIJDbJzPtC2pw0R1qD9j5Hz0r0",
+    "zone": "Mohammedia Centre",
+    "name": "Bank of Africa",
+    "brand_key": "boa",
+    "lat": 33.7011001,
+    "lon": -7.3610115,
+    "status": "OPERATIONAL",
+    "addr": "PJ2Q+CHX, Mohammedia, Morocco"
+  },
+  {
+    "place_id": "ChIJ0TS9CNewpw0RUZU75oovEto",
+    "zone": "Mohammedia Est",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.7152742,
+    "lon": -7.342836499999999,
+    "status": "OPERATIONAL",
+    "addr": "PM84+4V3, Bd Hassan II, Mohammédia, Morocco"
+  },
+  {
+    "place_id": "ChIJn5wRAde2pw0RfxbeKpX2lp0",
+    "zone": "Mohammedia Est",
+    "name": "BMCI Bank",
+    "brand_key": "bmci",
+    "lat": 33.708134199999996,
+    "lon": -7.3598651,
+    "status": "OPERATIONAL",
+    "addr": "Bd Hassan II, Mohammédia, Morocco"
+  },
+  {
+    "place_id": "ChIJ2dVl8sS2pw0Rhco4V1TLB5Q",
+    "zone": "Mohammedia Est",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.6975675,
+    "lon": -7.366301099999999,
+    "status": "OPERATIONAL",
+    "addr": "MJXM+2FG, Mohammedia, Morocco"
+  },
+  {
+    "place_id": "ChIJZV-kyWe3pw0R1IYfL7rKrQY",
+    "zone": "Mohammedia Est",
+    "name": "Crédit Agricole, Agence Mohammedia, Av Sebta",
+    "brand_key": "cam",
+    "lat": 33.694154,
+    "lon": -7.3792138,
+    "status": "OPERATIONAL",
+    "addr": "MJVC+M87, P3313, Mohammédia, Morocco"
+  },
+  {
+    "place_id": "ChIJ1Q3efQCxpw0R2Dp0rZvNvG8",
+    "zone": "Mohammedia Est",
+    "name": "Attijariwafa bank Marjane Mohammedia",
+    "brand_key": "awb",
+    "lat": 33.707509699999996,
+    "lon": -7.3474244,
+    "status": "OPERATIONAL",
+    "addr": "PM53+224, Mohammedia, Morocco"
+  },
+  {
+    "place_id": "ChIJqZV8Hdy2pw0Rzx12w7YPCQo",
+    "zone": "Mohammedia Est",
+    "name": "Bank of Africa",
+    "brand_key": "boa",
+    "lat": 33.7051118,
+    "lon": -7.3686702,
+    "status": "OPERATIONAL",
+    "addr": "PJ4J+2GW, Mohammedia, Morocco"
+  },
+  {
+    "place_id": "ChIJ84KxE1Sxpw0Reb3aMfec8yA",
+    "zone": "Mohammedia Est",
+    "name": "Attijari wafa bank",
+    "brand_key": "awb",
+    "lat": 33.7150171,
+    "lon": -7.3429951,
+    "status": "OPERATIONAL",
+    "addr": "Atelier Berraho 1er étage، Bd Hassan II, Mohammedia, Morocco"
+  },
+  {
+    "place_id": "ChIJ60PJBNy2pw0RgEFFoYjQM4g",
+    "zone": "Mohammedia Est",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.704814,
+    "lon": -7.3681128,
+    "status": "OPERATIONAL",
+    "addr": "PJ3J+WQC, Mohammedia, Morocco"
+  },
+  {
+    "place_id": "ChIJa0jaCkaxpw0RAvRbSK5ezyw",
+    "zone": "Mohammedia Est",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.6850901,
+    "lon": -7.3393553,
+    "status": "OPERATIONAL",
+    "addr": "MMP6+27J, Beni Yakhlef, Morocco"
+  },
+  {
+    "place_id": "ChIJwbqYA4y3pw0RaEpd_3SFJ3o",
+    "zone": "Mohammedia Est",
+    "name": "Bank of Africa",
+    "brand_key": "boa",
+    "lat": 33.6942781,
+    "lon": -7.379495899999999,
+    "status": "OPERATIONAL",
+    "addr": "MJVC+P66, Bd de Sebta, Mohammédia, Morocco"
+  },
+  {
+    "place_id": "ChIJD7rKyEuxpw0RLv0p-3oPdBY",
+    "zone": "Mohammedia Est",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.6863497,
+    "lon": -7.3472634,
+    "status": "OPERATIONAL",
+    "addr": "MMP3+G3Q, Beni Yakhlef, Morocco"
+  },
+  {
+    "place_id": "ChIJnRPM1EWxpw0REsibAqSZRdo",
+    "zone": "Mohammedia Est",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.6848202,
+    "lon": -7.3383407,
+    "status": "OPERATIONAL",
+    "addr": "MMM6+WMF, N1, Beni Yakhlef, Morocco"
+  },
+  {
+    "place_id": "ChIJtU63zcuxpw0Roif2UuBl1FM",
+    "zone": "Mohammedia Est",
+    "name": "Bank of Africa",
+    "brand_key": "boa",
+    "lat": 33.6848053,
+    "lon": -7.3385024,
+    "status": "CLOSED_TEMPORARILY",
+    "addr": "MMM6+XM2, N1, Beni Yakhlef, Morocco"
+  },
+  {
+    "place_id": "ChIJT45LUsW2pw0RqsHjDT1ISTg",
+    "zone": "Mohammedia Est",
+    "name": "Société Générale Bank",
+    "brand_key": "saham",
+    "lat": 33.6996588,
+    "lon": -7.36297,
+    "status": "OPERATIONAL",
+    "addr": "MJXP+VR6, Rte El Ouahda, Mohammédia, Morocco"
+  },
+  {
+    "place_id": "ChIJCfeiQp6xpw0Rh6PxdTmtXYs",
+    "zone": "El Mansouria",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.73064,
+    "lon": -7.329399999999999,
+    "status": "OPERATIONAL",
+    "addr": "R322 Commune Urbaire، El Mansouria 13000, Morocco"
+  },
+  {
+    "place_id": "ChIJXVqDIhampw0R0NcgQFFeRYo",
+    "zone": "Bouznika",
+    "name": "CIH BANK",
+    "brand_key": "cih",
+    "lat": 33.782846,
+    "lon": -7.158173,
+    "status": "OPERATIONAL",
+    "addr": "Bd Bir Anzarane, Bouznika 13100, Morocco"
+  },
+  {
+    "place_id": "ChIJnUWpKxWmpw0R3vUSG7mGVA8",
+    "zone": "Bouznika",
+    "name": "Attijariwafa Bank Bouznika",
+    "brand_key": "awb",
+    "lat": 33.7894131,
+    "lon": -7.160223599999999,
+    "status": "OPERATIONAL",
+    "addr": "QRQQ+QW6, Bouznika, Morocco"
+  },
+  {
+    "place_id": "ChIJm-G5ChOmpw0RVR6OsvTI9-M",
+    "zone": "Bouznika",
+    "name": "Banque Populaire - Agence Al Bassatine",
+    "brand_key": "bcp",
+    "lat": 33.7867347,
+    "lon": -7.1641984999999995,
+    "status": "OPERATIONAL",
+    "addr": "QRPP+M8V, Bouznika, Morocco"
+  },
+  {
+    "place_id": "ChIJP_bMJBampw0RoeIUxS_GAvM",
+    "zone": "Bouznika",
+    "name": "Banque Populaire",
+    "brand_key": "bcp",
+    "lat": 33.7823242,
+    "lon": -7.1581931,
+    "status": "OPERATIONAL",
+    "addr": "QRJR+WPF, Bouznika, Morocco"
+  },
+  {
+    "place_id": "ChIJ7660xhSmpw0R6sX_4rzdl5E",
+    "zone": "Bouznika",
+    "name": "AL BARID BANK",
+    "brand_key": "barid",
+    "lat": 33.788554700000006,
+    "lon": -7.161246299999999,
+    "status": "OPERATIONAL",
+    "addr": "QRQQ+CGC, Bouznika, Morocco"
+  },
+  {
+    "place_id": "ChIJk3tXDhempw0RbXYMndj2SRM",
+    "zone": "Bouznika",
+    "name": "Agence Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.7803824,
+    "lon": -7.1606886,
+    "status": "OPERATIONAL",
+    "addr": "QRJQ+5P3, Bouznika, Morocco"
+  },
+  {
+    "place_id": "ChIJr5H2oLOnpw0R_9zrMjyfVTU",
+    "zone": "Bouznika",
+    "name": "Crédit Agricole du Maroc",
+    "brand_key": "cam",
+    "lat": 33.789177699999996,
+    "lon": -7.1599311,
+    "status": "OPERATIONAL",
+    "addr": "et rue El Arab, Angle Av. Hassan II, Bouznika, Morocco"
+  },
+  {
+    "place_id": "ChIJP-MKLR2npw0Rmtwl7pJm34U",
+    "zone": "Bouznika",
+    "name": "BMCE BOUZNIKA",
+    "brand_key": "boa",
+    "lat": 33.789214199999996,
+    "lon": -7.1599170999999995,
+    "status": "OPERATIONAL",
+    "addr": "QRQR+M2P, Avenue Hassan II, Bouznika, Morocco"
+  },
+  {
+    "place_id": "ChIJYWwBaBWmpw0REJCVsCvAGkw",
+    "zone": "Bouznika",
+    "name": "Bmci",
+    "brand_key": "bmci",
+    "lat": 33.7887185,
+    "lon": -7.1585208,
+    "status": "OPERATIONAL",
+    "addr": "5 boulevard Bir Anzarane, Bouznika 13100, Morocco"
+  },
+  {
+    "place_id": "ChIJHd3UIhampw0R9sqfXzlK8EQ",
+    "zone": "Bouznika",
+    "name": "Société Générale",
+    "brand_key": "saham",
+    "lat": 33.7826488,
+    "lon": -7.1582067,
+    "status": "OPERATIONAL",
+    "addr": "ANGLE BOULEVARD BIR ANZARANE RUE PALESTINE, Bouznika 13100, Morocco"
+  },
+  {
+    "place_id": "ChIJN1NQJKKnpw0R37_cvb07rvg",
+    "zone": "Bouznika",
+    "name": "CashPlus Bouznika FalaZur",
+    "brand_key": null,
+    "lat": 33.7879667,
+    "lon": -7.163668599999999,
+    "status": "OPERATIONAL",
+    "addr": "Av Hassan2, Imm 14 N°2 Résidence FalAzur, Bouznika 13100, Morocco"
+  },
+  {
+    "place_id": "ChIJx8XyCOaqpw0RdQUBDKJjDZU",
+    "zone": "Benslimane",
+    "name": "بنك CIH",
+    "brand_key": "cih",
+    "lat": 33.613127399999996,
+    "lon": -7.1220031,
+    "status": "OPERATIONAL",
+    "addr": "Ben Slimane 13000, Morocco"
+  },
+  {
+    "place_id": "ChIJZSVaGHerpw0RwO_SRxauXVU",
+    "zone": "Benslimane",
+    "name": "Attijariwafa Bank",
+    "brand_key": "awb",
+    "lat": 33.6120829,
+    "lon": -7.123463699999999,
+    "status": "OPERATIONAL",
+    "addr": "JV6G+RG4, Rue Zaydi Chaffour, Benslimane, Morocco"
+  },
+  {
+    "place_id": "ChIJlRuBVvyqpw0R-z2u8bIGvJg",
+    "zone": "Benslimane",
+    "name": "Banque populaire agence annasr benslimane",
+    "brand_key": "bcp",
+    "lat": 33.6274247,
+    "lon": -7.132943,
+    "status": "OPERATIONAL",
+    "addr": "Banque populaire agence annasr, Benslimane, Morocco"
+  },
+  {
+    "place_id": "ChIJpwtM9fyqpw0RN5VJWwUZt-c",
+    "zone": "Benslimane",
+    "name": "Bank of Africa",
+    "brand_key": "boa",
+    "lat": 33.6271762,
+    "lon": -7.131916,
+    "status": "OPERATIONAL",
+    "addr": "JVG9+V6G, Bd Hassan II, Benslimane, Morocco"
+  },
+  {
+    "place_id": "ChIJo-EqEuirpw0RzVtWhg5EXLw",
+    "zone": "Benslimane",
+    "name": "bank populaire",
+    "brand_key": "bcp",
+    "lat": 33.6128558,
+    "lon": -7.1208763,
+    "status": "OPERATIONAL",
+    "addr": "11 Rue Tariq Ibn Ziyad, Benslimane, Morocco"
+  },
+  {
+    "place_id": "ChIJN8XbYPyqpw0RyhkCSCC8lhk",
+    "zone": "Benslimane",
+    "name": "Saham Bank - Benslimane",
+    "brand_key": "saham",
+    "lat": 33.6273197,
+    "lon": -7.1321509999999995,
+    "status": "OPERATIONAL",
+    "addr": "Bd Hassan II, Benslimane, Morocco"
+  },
+  {
+    "place_id": "ChIJs1SyIcGrpw0RI4KRkF5gfBw",
+    "zone": "Benslimane",
+    "name": "BMCI",
+    "brand_key": "bmci",
+    "lat": 33.612376999999995,
+    "lon": -7.120784,
+    "status": "OPERATIONAL",
+    "addr": "14 Bd Hassan II, Benslimane 13000, Morocco"
+  },
+  {
+    "place_id": "ChIJ83SCmTSrpw0RcHBl1X8uaU4",
+    "zone": "Benslimane",
+    "name": "Bank of Africa /rue pasteur ,Benslimane",
+    "brand_key": "boa",
+    "lat": 33.6152296,
+    "lon": -7.1235126,
+    "status": "OPERATIONAL",
+    "addr": "JV8G+3HX, Rue Pasteur, Benslimane, Morocco"
+  }
+]
