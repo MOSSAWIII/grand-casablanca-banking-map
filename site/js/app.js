@@ -7,7 +7,7 @@ import {
   VIEW_CONFIG,
 } from './config.js';
 import { renderBranchInspector, renderCommuneInspector, renderGridInspector } from './inspector.js';
-import { AtlasMap } from './map.js';
+import { CasablancaMap } from './map.js';
 import { initCommuneTable } from './table.js';
 
 const getBasePath = () => {
@@ -34,7 +34,7 @@ let communesGeo = null;
 let branchesGeo = null;
 let overlaysGeo = null;
 let realEstate = null;
-let atlasMap = null;
+let casaMap = null;
 
 function showToast(msg) {
   const el = document.getElementById('toast');
@@ -83,9 +83,9 @@ function readUrlHash() {
 }
 
 function writeUrlHash() {
-  if (!atlasMap) return;
-  const c = atlasMap.map.getCenter();
-  const z = atlasMap.map.getZoom();
+  if (!casaMap) return;
+  const c = casaMap.map.getCenter();
+  const z = casaMap.map.getZoom();
   const params = new URLSearchParams();
   params.set('view', state.view);
   params.set('sub', state.sub);
@@ -194,11 +194,11 @@ async function syncUiAndMap() {
   renderLegend();
   updateKpis();
 
-  if (state.view === 'grid' && !atlasMap.gridLoaded) {
+  if (state.view === 'grid' && !casaMap.gridLoaded) {
     const loader = document.getElementById('map-loading');
     loader.hidden = false;
     try {
-      await atlasMap.ensureGridLoaded(BASE_PATH);
+      await casaMap.ensureGridLoaded(BASE_PATH);
     } catch {
       showToast('Failed to load 250 m grid data.');
     } finally {
@@ -206,7 +206,7 @@ async function syncUiAndMap() {
     }
   }
 
-  atlasMap.applyState(state);
+  casaMap.applyState(state);
   writeUrlHash();
 }
 
@@ -219,15 +219,15 @@ function selectCommuneById(communeObj) {
       state.activePreset = null;
       syncUiAndMap();
       const feat = communesGeo.features.find((f) => f.properties.id === c.id);
-      if (feat) atlasMap.flyTo([feat.properties.clon, feat.properties.clat], 13.0);
+      if (feat) casaMap.flyTo([feat.properties.clon, feat.properties.clat], 13.0);
     },
   });
   const feat = communesGeo.features.find((f) => f.properties.id === full.id);
   if (feat) {
-    atlasMap.highlightCommune(full.id);
-    atlasMap.flyTo([feat.properties.clon, feat.properties.clat], 12.2);
+    casaMap.highlightCommune(full.id);
+    casaMap.flyTo([feat.properties.clon, feat.properties.clat], 12.2);
   } else {
-    atlasMap.highlightCommune('');
+    casaMap.highlightCommune('');
     showToast(`${full.id} has no OSM polygon geometry — showing HCP census profile.`);
   }
 }
@@ -307,13 +307,13 @@ function initSearch() {
       selectCommuneById(item.ref);
     } else if (item.type === 'branch') {
       const coords = item.ref.geometry.coordinates;
-      atlasMap.flyTo(coords, 15.0);
+      casaMap.flyTo(coords, 15.0);
       renderBranchInspector(item.ref.properties, realEstate.medians);
     } else if (item.type === 'overlay') {
       if (item.ref.properties.layer === 'rapid_transit') state.transit = true;
       else state.poles = true;
       syncUiAndMap();
-      atlasMap.flyTo(item.ref.geometry.coordinates, 14.5);
+      casaMap.flyTo(item.ref.geometry.coordinates, 14.5);
     }
   }
 
@@ -409,7 +409,7 @@ function bindControls() {
         activePreset: key,
       });
       syncUiAndMap();
-      atlasMap.flyTo(p.center, p.zoom);
+      casaMap.flyTo(p.center, p.zoom);
     });
   });
 
@@ -457,7 +457,7 @@ function bindControls() {
       activePreset: null,
     });
     syncUiAndMap();
-    atlasMap.flyTo(DEFAULT_VIEW.center, DEFAULT_VIEW.zoom);
+    casaMap.flyTo(DEFAULT_VIEW.center, DEFAULT_VIEW.zoom);
   });
 
   // Collapse / Expand desktop sidebar
@@ -479,14 +479,14 @@ function bindControls() {
     mobBtn.setAttribute('aria-expanded', String(open));
     if (open) {
       document.getElementById('inspector-panel').hidden = true;
-      atlasMap.highlightCommune('');
+      casaMap.highlightCommune('');
     }
   });
 
   // Close inspector
   const closeInspector = () => {
     document.getElementById('inspector-panel').hidden = true;
-    atlasMap.highlightCommune('');
+    casaMap.highlightCommune('');
   };
   document.getElementById('close-inspector-btn').addEventListener('click', closeInspector);
   document.addEventListener('keydown', (e) => {
@@ -510,7 +510,7 @@ function bindControls() {
 async function boot() {
   const initialCamera = readUrlHash();
 
-  atlasMap = new AtlasMap('map', {
+  casaMap = new CasablancaMap('map', {
     onSelectCommune: (props) => selectCommuneById(props),
     onSelectBranch: (props) => renderBranchInspector(props, realEstate.medians),
     onSelectGrid: (props) => renderGridInspector(props),
@@ -539,8 +539,8 @@ async function boot() {
       reRes.json(),
     ]);
 
-    await atlasMap.whenReady();
-    atlasMap.initDataLayers({ communesGeo, branchesGeo, overlaysGeo });
+    await casaMap.whenReady();
+    casaMap.initDataLayers({ communesGeo, branchesGeo, overlaysGeo });
 
     populateFilterOptions();
     bindControls();
@@ -548,13 +548,13 @@ async function boot() {
     initCommuneTable(communesAll, (c) => selectCommuneById(c));
 
     if (initialCamera) {
-      atlasMap.map.jumpTo(initialCamera);
+      casaMap.map.jumpTo(initialCamera);
     }
 
-    atlasMap.map.on('moveend', writeUrlHash);
+    casaMap.map.on('moveend', writeUrlHash);
     window.addEventListener('hashchange', async () => {
       const cam = readUrlHash();
-      if (cam) atlasMap.map.jumpTo(cam);
+      if (cam) casaMap.map.jumpTo(cam);
       await syncUiAndMap();
     });
     await syncUiAndMap();

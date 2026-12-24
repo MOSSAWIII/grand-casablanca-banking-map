@@ -1,4 +1,4 @@
-# Grand Casablanca Banking & Urban Growth Atlas (2014–2024)
+# Grand Casablanca Banking & Urban Growth Map (2014–2024)
 
 A fast, zero-backend interactive web map built with **MapLibre GL JS** (WebGL) to explore where people and businesses are growing across **Grand Casablanca + Périphéries** (Casablanca, Mohammadia, Nouaceur, Médiouna, Berrechid, and Benslimane) versus where bank branches are concentrated — highlighting **Attijariwafa bank**'s 239 branches among 1,356 total branches.
 

@@ -1,4 +1,4 @@
-name: Build & Deploy Grand Casablanca Atlas to GitHub Pages
+name: Build & Deploy Grand Casablanca Banking Map to GitHub Pages
 
 on:
   push:

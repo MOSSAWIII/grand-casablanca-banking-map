@@ -42,7 +42,7 @@ function buildInterpolateExpr(prop, stops) {
   return expr;
 }
 
-export class AtlasMap {
+export class CasablancaMap {
   constructor(containerId, { onSelectCommune, onSelectBranch, onSelectGrid }) {
     this.containerId = containerId;
     this.onSelectCommune = onSelectCommune;

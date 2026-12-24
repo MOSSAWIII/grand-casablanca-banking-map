@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Automated CI/CD verification gate for Grand Casablanca Atlas.
+Automated CI/CD verification gate for Grand Casablanca Banking Map.
 Checks:
 1. Vendored MapLibre GL JS SHA-256 integrity.
 2. Exact data-contract counts & join integrity.

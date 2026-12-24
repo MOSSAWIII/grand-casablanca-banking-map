@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-200 Mutually Exclusive UX/UI & Visual Test Scenarios for Grand Casablanca Atlas.
+200 Mutually Exclusive UX/UI & Visual Test Scenarios for Grand Casablanca Banking Map.
 Runs in real headless Chromium via Playwright against site/ served over HTTP.
 """
 
