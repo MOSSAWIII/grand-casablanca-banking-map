@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grand Casablanca Banking &amp; Urban Growth Atlas (2014–2024)</title>
+  <meta name="description" content="Interactive zero-backend map exploring Grand Casablanca demographic growth (2014–2024), business density, 250 m population grid, and 1,356 bank branches including Attijariwafa bank.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.basemaps.cartocdn.com; connect-src 'self' https://*.basemaps.cartocdn.com; font-src 'self' data:;">
+  <link rel="stylesheet" href="./vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#controls-panel">Skip to controls and data</a>
+
+  <div id="app" class="app-shell">
+    <!-- Full-bleed WebGL Map Canvas -->
+    <main id="map-region" class="map-region" aria-label="Interactive map of Grand Casablanca">
+      <div id="map" class="map-canvas" role="application" aria-label="Grand Casablanca banking and urban growth map. Use the Data Table button for a keyboard-accessible view of all 69 communes."></div>
+      <div id="map-loading" class="map-loading" role="status" aria-live="polite">
+        <div class="skeleton-card">
+          <div class="skeleton-line w-60"></div>
+          <div class="skeleton-line w-90"></div>
+          <div class="skeleton-line w-40"></div>
+        </div>
+      </div>
+      <div id="hover-tooltip" class="hover-tooltip" hidden aria-hidden="true"></div>
+    </main>
+
+    <!-- Floating Top-Center Search Bar -->
+    <div class="search-bar-wrap" role="search">
+      <button type="button" id="sidebar-toggle" class="icon-btn mobile-only" aria-label="Toggle controls" aria-expanded="false" aria-controls="controls-panel">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <div class="search-input-box">
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input id="global-search" type="search" autocomplete="off" placeholder="Search communes, branches, transit…" aria-label="Search communes, bank branches, or transit hubs">
+        <kbd class="kbd-hint" aria-hidden="true">Ctrl K</kbd>
+      </div>
+      <div id="search-results" class="search-results" role="listbox" aria-label="Search results" hidden></div>
+    </div>
+
+    <!-- Compact Left Control Panel (Collapsible on desktop, bottom drawer on mobile) -->
+    <aside id="controls-panel" class="controls-panel" aria-label="Map controls and legend">
+      <header class="panel-header">
+        <div class="brand-title-row">
+          <div>
+            <h1 class="app-title">Grand Casablanca Atlas</h1>
+            <p class="app-subtitle">Urban growth 2014–2024 vs. banking network</p>
+          </div>
+          <button type="button" id="collapse-panel-btn" class="icon-btn desktop-only" title="Collapse panel" aria-label="Collapse control panel">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+        </div>
+
+        <!-- Live KPI Strip -->
+        <div class="kpi-strip" id="kpi-strip" aria-live="polite">
+          <div class="kpi-item">
+            <span class="kpi-val" id="kpi-branches">—</span>
+            <span class="kpi-lbl">Branches</span>
+          </div>
+          <div class="kpi-item kpi-accent">
+            <span class="kpi-val" id="kpi-awb">—</span>
+            <span class="kpi-lbl">AWB share</span>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-val" id="kpi-pop">—</span>
+            <span class="kpi-lbl">RGPH 2024</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="panel-scroll">
+        <!-- 4 Core Analytical Views -->
+        <section class="control-section" aria-labelledby="sec-views">
+          <h2 id="sec-views" class="section-label">View</h2>
+          <div class="view-switcher" role="tablist" aria-label="Map analytical views">
+            <button type="button" class="view-btn active" role="tab" aria-selected="true" data-view="coverage">Coverage</button>
+            <button type="button" class="view-btn" role="tab" aria-selected="false" data-view="growth">Growth 14–24</button>
+            <button type="button" class="view-btn" role="tab" aria-selected="false" data-view="grid">250 m Grid</button>
+            <button type="button" class="view-btn" role="tab" aria-selected="false" data-view="branches">Branches</button>
+          </div>
+
+          <!-- Contextual Sub-metric Selector -->
+          <div id="submetric-wrap" class="submetric-wrap">
+            <label for="submetric-select" class="field-label">Metric</label>
+            <select id="submetric-select" class="select-input"></select>
+          </div>
+        </section>
+
+        <!-- Quick Analytical Story Presets -->
+        <section class="control-section" aria-labelledby="sec-presets">
+          <h2 id="sec-presets" class="section-label">Quick lenses</h2>
+          <div class="preset-chips">
+            <button type="button" class="chip-btn" data-preset="core">Saturated core</button>
+            <button type="button" class="chip-btn" data-preset="whitespace">Suburban white space</button>
+            <button type="button" class="chip-btn" data-preset="awb">AWB vs. rivals</button>
+            <button type="button" class="chip-btn" data-preset="transit">Transit corridors</button>
+          </div>
+        </section>
+
+        <!-- Filters -->
+        <section class="control-section" aria-labelledby="sec-filters">
+          <div class="section-row">
+            <h2 id="sec-filters" class="section-label">Filters</h2>
+            <button type="button" id="reset-filters-btn" class="text-btn">Reset</button>
+          </div>
+
+          <div class="filter-group">
+            <label for="filter-brand" class="field-label">Bank brand</label>
+            <select id="filter-brand" class="select-input">
+              <option value="ALL">All banks (1,356)</option>
+              <option value="AWB_ONLY">Attijariwafa bank only (239)</option>
+              <option value="RIVALS_ONLY">Rivals only (1,117)</option>
+            </select>
+          </div>
+
+          <div class="filter-row-2">
+            <div class="filter-group">
+              <label for="filter-ring" class="field-label">Urban ring</label>
+              <select id="filter-ring" class="select-input">
+                <option value="ALL">All rings</option>
+                <option value="0_Core_Casablanca">Core Casablanca</option>
+                <option value="1_Inner_Suburbs">Inner suburbs</option>
+                <option value="2_Outer_Commuting_Belt">Outer belt</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label for="filter-format" class="field-label">Format</label>
+              <select id="filter-format" class="select-input">
+                <option value="ALL">All formats</option>
+              </select>
+            </div>
+          </div>
+        </section>
+
+        <!-- Context Overlays -->
+        <section class="control-section" aria-labelledby="sec-overlays">
+          <h2 id="sec-overlays" class="section-label">Overlays</h2>
+          <div class="toggle-list">
+            <label class="toggle-row">
+              <input type="checkbox" id="toggle-branches-overlay" checked>
+              <span class="swatch-dot swatch-awb"></span>
+              <span>Bank branches (AWB highlighted)</span>
+            </label>
+            <label class="toggle-row">
+              <input type="checkbox" id="toggle-transit">
+              <span class="swatch-dot swatch-transit"></span>
+              <span>Rapid transit (261 Tram / ONCF)</span>
+            </label>
+            <label class="toggle-row">
+              <input type="checkbox" id="toggle-poles">
+              <span class="swatch-dot swatch-pole"></span>
+              <span>Economic poles (661 hubs)</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Dynamic Legend -->
+        <section class="control-section legend-section" aria-labelledby="sec-legend">
+          <div class="section-row">
+            <h2 id="sec-legend" class="section-label">Legend</h2>
+            <span id="legend-unit" class="legend-unit"></span>
+          </div>
+          <div id="legend-body" class="legend-body"></div>
+          <p id="legend-note" class="legend-note"></p>
+        </section>
+
+        <!-- Transparent Data Caveats & Table Trigger -->
+        <section class="control-section footer-section">
+          <div class="caveat-banner" id="missing-geom-banner">
+            <strong>63 / 69 polygons mapped.</strong> 6 rural/suburban communes (incl. <em>Almajjatia Oulad Taleb</em>, 95.5k pop, 0 branches) lack OSM geometry.
+          </div>
+          <div class="footer-actions">
+            <button type="button" id="open-table-btn" class="secondary-btn">69-commune table</button>
+            <button type="button" id="copy-link-btn" class="secondary-btn">Copy view link</button>
+          </div>
+        </section>
+      </div>
+    </aside>
+
+    <!-- Floating Re-open Pill when Desktop Sidebar is Collapsed -->
+    <button type="button" id="expand-panel-btn" class="expand-pill" hidden aria-label="Open map controls">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+      <span>Controls</span>
+    </button>
+
+    <!-- Click-to-Inspect Right Drawer -->
+    <aside id="inspector-panel" class="inspector-panel" aria-label="Selected feature details" hidden>
+      <div class="inspector-header">
+        <div>
+          <span id="inspector-badge" class="badge">Commune</span>
+          <h2 id="inspector-title" class="inspector-title">—</h2>
+          <p id="inspector-sub" class="inspector-sub">—</p>
+        </div>
+        <button type="button" id="close-inspector-btn" class="icon-btn" aria-label="Close inspector" title="Close (Esc)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div id="inspector-body" class="inspector-body"></div>
+    </aside>
+
+    <!-- Accessible 69-Commune Data Table Modal -->
+    <div id="table-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="table-modal-title" hidden>
+      <div class="modal-card">
+        <div class="modal-header">
+          <div>
+            <h2 id="table-modal-title" class="modal-title">All 69 Official HCP Communes &amp; Arrondissements</h2>
+            <p class="modal-sub">Click any row to inspect. Missing values are explicitly shown as “No data”.</p>
+          </div>
+          <div class="modal-header-actions">
+            <input id="table-filter" type="search" class="table-search" placeholder="Filter by commune or province…" aria-label="Filter communes table">
+            <button type="button" id="close-table-btn" class="icon-btn" aria-label="Close table">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table" id="communes-table">
+            <thead>
+              <tr>
+                <th scope="col" data-sort="id">Commune</th>
+                <th scope="col" data-sort="province">Province</th>
+                <th scope="col" data-sort="pop24" class="num">Pop 2024</th>
+                <th scope="col" data-sort="cagr" class="num">CAGR 14–24</th>
+                <th scope="col" data-sort="biz24" class="num">Businesses</th>
+                <th scope="col" data-sort="branches" class="num">Branches</th>
+                <th scope="col" data-sort="br_per_100k" class="num">Br / 100k</th>
+                <th scope="col" data-sort="awb_share" class="num">AWB %</th>
+              </tr>
+            </thead>
+            <tbody id="communes-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Subtle Toast Notification -->
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </div>
+
+  <script src="./vendor/maplibre-gl.js"></script>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
