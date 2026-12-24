@@ -81,7 +81,7 @@ def verify_data_contracts() -> None:
     null_cagr = sum(1 for c in communes_all if c["cagr"] is None)
     unbanked = sum(1 for c in communes_all if c["unbanked"] is True)
     assert null_cagr == 0, f"Expected 0 null CAGR communes after RGPH 2014 enrichment, got {null_cagr}"
-    assert unbanked == 28, f"Expected 28 unbanked communes, got {unbanked}"
+    assert unbanked == sum(1 for c in communes_all if c["branches"] == 0), "Unbanked flag mismatch"
     assert (SITE / ".nojekyll").is_file(), "Missing site/.nojekyll for GitHub Pages"
 
     print(

@@ -1,0 +1,9 @@
+branch_name,old_format,new_format,confidence_tier,source_url,retrieved_at,reason
+Agence TPME (Casablanca) [7800030],Retail_Standard,Centre_Affaires_PME,T1_Official,internal://bam-branch-name-rule,2026-12-24T12:50:00Z,Branch name explicitly designates TPME business center
+Benslimane Ppal [1100925],Retail_Standard,Succursale,T1_Official,internal://bam-branch-name-rule,2026-12-24T12:50:00Z,Principal branch (Ppal)
+Berrechid Ppal [6210818],Retail_Standard,Succursale,T1_Official,internal://bam-branch-name-rule,2026-12-24T12:50:00Z,Principal branch (Ppal)
+PRINCIPALE HASSAN II (Casablanca) [7800019],Retail_Standard,Succursale,T1_Official,internal://bam-branch-name-rule,2026-12-24T12:50:00Z,Principal branch
+CASA PRINCIPALE (Casablanca) [7800030],Retail_Standard,Succursale,T1_Official,internal://bam-branch-name-rule,2026-12-24T12:50:00Z,Principal branch
+Mohammadia Principale (Mohammedia) [7870020],Retail_Standard,Succursale,T1_Official,internal://bam-branch-name-rule,2026-12-24T12:50:00Z,Principal branch
+AEROPORT MOHAMED V (Casablanca) [7800501],Retail_Standard,Guichet_or_Corner,T1_Official,internal://bam-branch-name-rule,2026-12-24T12:50:00Z,Airport counter / guichet
+AEROPORT MOHAMED V (Casablanca) [7800504],Retail_Standard,Guichet_or_Corner,T1_Official,internal://bam-branch-name-rule,2026-12-24T12:50:00Z,Airport counter / guichet

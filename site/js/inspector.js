@@ -108,6 +108,16 @@ export function renderCommuneInspector(c, { onFilterCommune }) {
   if (btn && onFilterCommune) {
     btn.addEventListener('click', () => onFilterCommune(c));
   }
+  const gpsBtn = document.getElementById('copy-gps-btn');
+  if (gpsBtn) {
+    gpsBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(`${b.lat.toFixed(5)}, ${b.lon.toFixed(5)}`);
+        gpsBtn.textContent = 'Copié !';
+        setTimeout(() => { gpsBtn.textContent = 'Copier'; }, 1400);
+      } catch {}
+    });
+  }
   openInspectorPanel();
 }
 
@@ -166,7 +176,14 @@ export function renderBranchInspector(b, reMedians) {
         ${kvRow('Segment immobilier', WEALTH_LABELS[b.wealth] || b.wealth)}
         ${kvRow('Prix résidentiel (pouvoir d’achat)', isMissing(b.price_m2) ? null : `${fmtInt(b.price_m2)} MAD/m²`)}
         ${kvRow('Loyer résidentiel mensuel', isMissing(b.rent_m2) ? null : `${fmtDec(b.rent_m2)} MAD/m²`)}
-        ${kvRow('Précision GPS', b.gps_fix ? 'Corrigée & vérifiée (DQ T1)' : b.gps_t === 0 ? 'Exacte rue / POI (Tier 0)' : b.gps_t === 1 ? 'Quartier / voie (Tier 1)' : 'Approximative (Tier 2)')}
+        ${kvRow('Grade GPS', b.gps_grade === 'A' ? 'Grade A — Corroboré OSM / DQ' : b.gps_grade === 'B' ? 'Grade B — Rue vérifiée' : 'Grade C — Approximatif (Tier 2)')}
+        <div class="kv-row">
+          <span class="kv-k">Coordonnées (WGS84)</span>
+          <span class="kv-v">
+            <code>${b.lat?.toFixed(5)}, ${b.lon?.toFixed(5)}</code>
+            <button type="button" id="copy-gps-btn" class="text-btn" style="margin-left:4px" title="Copier latitude, longitude">Copier</button>
+          </span>
+        </div>
       </div>
     </div>
 
@@ -182,6 +199,16 @@ export function renderBranchInspector(b, reMedians) {
     </div>
   `;
 
+  const gpsBtn = document.getElementById('copy-gps-btn');
+  if (gpsBtn) {
+    gpsBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(`${b.lat.toFixed(5)}, ${b.lon.toFixed(5)}`);
+        gpsBtn.textContent = 'Copié !';
+        setTimeout(() => { gpsBtn.textContent = 'Copier'; }, 1400);
+      } catch {}
+    });
+  }
   openInspectorPanel();
 }
 
@@ -214,5 +241,15 @@ export function renderGridInspector(cell) {
     </div>
   `;
 
+  const gpsBtn = document.getElementById('copy-gps-btn');
+  if (gpsBtn) {
+    gpsBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(`${b.lat.toFixed(5)}, ${b.lon.toFixed(5)}`);
+        gpsBtn.textContent = 'Copié !';
+        setTimeout(() => { gpsBtn.textContent = 'Copier'; }, 1400);
+      } catch {}
+    });
+  }
   openInspectorPanel();
 }

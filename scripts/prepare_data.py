@@ -111,8 +111,92 @@ def main() -> None:
             branch_fix_map[(str(r["brand"]).strip(), str(r["branch_name"]).strip())] = {
                 "lat": float(r["new_lat"]),
                 "lon": float(r["new_lon"]),
+                "comm": str(r["new_comm"]).strip() if "new_comm" in bf.columns and pd.notna(r["new_comm"]) else None,
                 "tier": str(r["confidence_tier"]),
             }
+
+    fmt_fix_map: dict[str, str] = {}
+    fmt_patch_path = ENRICH_DIR / "branch_format_fixes.csv"
+    if fmt_patch_path.is_file():
+        ff = pd.read_csv(fmt_patch_path)
+        for _, r in ff.iterrows():
+            fmt_fix_map[str(r["branch_name"]).strip()] = str(r["new_format"]).strip()
+
+    osm_banks = []
+    osm_cache = ROOT / "dq" / "osm_banks_cache.json"
+    if osm_cache.is_file():
+        osm_banks = json.loads(osm_cache.read_text(encoding="utf-8"))
+
+    def norm_brand_key(s: str) -> str:
+        s = (s or "").lower()
+        for tok, key in [
+            ("attijari", "awb"), ("awb", "awb"), ("populaire", "bcp"), ("chaabi", "bcp"),
+            ("bank of africa", "boa"), ("bmce", "boa"), ("barid", "barid"), ("cih", "cih"),
+            ("bmci", "bmci"), ("crédit du maroc", "cdm"), ("credit du maroc", "cdm"), ("arreda", "cdm"),
+            ("saham", "saham"), ("société générale", "saham"), ("societe generale", "saham"),
+            ("agricole", "cam"), ("umnia", "umnia"), ("assafa", "assafa"), ("yousr", "yousr"),
+        ]:
+            if tok in s:
+                return key
+        return s[:6]
+
+    def is_osm_corroborated(lat: float, lon: float, brand: str) -> bool:
+        if not osm_banks:
+            return False
+        bk = norm_brand_key(brand)
+        for ob in osm_banks:
+            if abs(ob["lat"] - lat) > 0.0018 or abs(ob["lon"] - lon) > 0.0018:
+                continue
+            if norm_brand_key(ob["name"] + " " + ob["brand"]) == bk:
+                return True
+        return False
+
+    # Pre-apply branch GPS & commune fixes so commune totals stay 100% reconciled
+    fixed_comm_counts: dict[str, int] = {}
+    fixed_awb_counts: dict[str, int] = {}
+    fixed_branch_rows: list[dict[str, Any]] = []
+    coord_seen: dict[tuple[float, float], int] = {}
+
+    for idx, row in branches_df.iterrows():
+        brand = clean_str(row["brand"]) or "Unknown"
+        bname = clean_str(row["branch_name"]) or brand
+        comm = clean_str(row["commune_hcp"]) or ""
+        fmt = fmt_fix_map.get(bname, clean_str(row["branch_format"]))
+        lat = float(row["lat"])
+        lon = float(row["lon"])
+        gps_patched = False
+        gps_t = int(row["gps_precision_tier"])
+        if (brand, bname) in branch_fix_map:
+            fix = branch_fix_map[(brand, bname)]
+            lat = fix["lat"]
+            lon = fix["lon"]
+            if fix["comm"]:
+                comm = fix["comm"]
+            gps_patched = True
+            gps_t = 0 if fix["tier"] == "T1_Official" else 1
+
+        # Exact verified coordinates kept in properties; tiny deterministic ~10m visual jitter if exact collision
+        key_xy = (round(lat, 5), round(lon, 5))
+        occ = coord_seen.get(key_xy, 0)
+        coord_seen[key_xy] = occ + 1
+        disp_lat, disp_lon = lat, lon
+        if occ > 0:
+            angle = occ * 1.256637
+            disp_lat = lat + 0.00010 * math.sin(angle)
+            disp_lon = lon + 0.00012 * math.cos(angle)
+
+        corroborated = gps_patched or is_osm_corroborated(lat, lon, brand)
+        gps_grade = "A" if corroborated else ("B" if gps_t in (0, 1) else "C")
+
+        fixed_comm_counts[comm] = fixed_comm_counts.get(comm, 0) + 1
+        if brand == "Attijariwafa bank":
+            fixed_awb_counts[comm] = fixed_awb_counts.get(comm, 0) + 1
+
+        fixed_branch_rows.append({
+            "idx": idx, "row": row, "brand": brand, "bname": bname, "comm": comm, "fmt": fmt,
+            "lat": round(lat, 5), "lon": round(lon, 5), "disp_lat": round(disp_lat, 5), "disp_lon": round(disp_lon, 5),
+            "gps_t": gps_t, "gps_fix": gps_patched, "gps_grade": gps_grade,
+        })
 
     all_poly_features = list(communes_gj["features"]) + list(extra_features)
     geom_names = {ft["properties"]["commune_hcp"] for ft in all_poly_features}
@@ -124,10 +208,13 @@ def main() -> None:
     for _, row in communes_df.iterrows():
         key = clean_str(row["commune_short"])
         assert key is not None
-        total_branches = int(row["total_bank_branches"])
-        awb_branches = int(row["awb_branches"])
+        total_branches = fixed_comm_counts.get(key, 0)
+        awb_branches = fixed_awb_counts.get(key, 0)
         pop24 = int(row["pop_rgph2024"])
         biz24 = int(row["hcp_businesses_2024"])
+        br_per_100k = round(total_branches / pop24 * 100000, 2) if pop24 > 0 else 0.0
+        biz_per_br = round(biz24 / total_branches, 1) if total_branches > 0 else None
+        awb_share = round(awb_branches / total_branches * 100, 1) if total_branches > 0 else None
 
         pop14 = clean_num(row["pop_rgph2014_est"])
         cagr = clean_num(row["pop_cagr_2014_2024_pct"], 2)
@@ -170,9 +257,9 @@ def main() -> None:
             "branches": total_branches,
             "awb": awb_branches,
             "rivals": total_branches - awb_branches,
-            "awb_share": clean_num(row["awb_branch_share_pct"], 1) if total_branches > 0 else None,
-            "br_per_100k": clean_num(row["branches_per_100k_pop"], 2),
-            "biz_per_br": clean_num(row["businesses_per_bank_branch"], 1),
+            "awb_share": awb_share,
+            "br_per_100k": br_per_100k,
+            "biz_per_br": biz_per_br,
             "unbanked": total_branches == 0,
         }
         commune_records[key] = rec
@@ -209,33 +296,29 @@ def main() -> None:
     sz_comm_gj = write_json(OUT_DIR / "communes.geojson", communes_out)
     sz_comm_all = write_json(OUT_DIR / "communes_all.json", communes_all)
 
-    # 3. Build branches GeoJSON (1,356 features + cannibalisation + POI 500m + GPS fix)
+    # 3. Build branches GeoJSON (1,356 features + cannibalisation + POI 500m + GPS fix + Grade A/B/C)
     branch_features = []
-    for idx, row in branches_df.iterrows():
-        brand = clean_str(row["brand"]) or "Unknown"
-        bname = clean_str(row["branch_name"]) or brand
-        lat = float(row["lat"])
-        lon = float(row["lon"])
-        gps_patched = False
-        if (brand, bname) in branch_fix_map:
-            fix = branch_fix_map[(brand, bname)]
-            lat = fix["lat"]
-            lon = fix["lon"]
-            gps_patched = True
-
+    for item in fixed_branch_rows:
+        idx = item["idx"]
+        row = item["row"]
+        brand = item["brand"]
+        bname = item["bname"]
         props = {
             "id": idx + 1,
             "name": bname,
             "brand": brand,
             "awb": brand == "Attijariwafa bank",
             "peer": clean_str(row["peer_group"]),
-            "fmt": clean_str(row["branch_format"]),
+            "fmt": item["fmt"],
             "addr": clean_str(row["street_address_bam"]),
-            "comm": clean_str(row["commune_hcp"]),
+            "comm": item["comm"],
             "prov": clean_str(row["province"]),
             "ring": clean_str(row["urban_ring"]),
-            "gps_t": int(row["gps_precision_tier"]),
-            "gps_fix": gps_patched,
+            "lat": item["lat"],
+            "lon": item["lon"],
+            "gps_t": item["gps_t"],
+            "gps_fix": item["gps_fix"],
+            "gps_grade": item["gps_grade"],
             "re_t": int(row["re_precision_tier"]),
             "pop500": clean_num(row["pop_500m_wp24"]),
             "pop1k": clean_num(row["pop_1000m_wp24"]),
@@ -278,7 +361,7 @@ def main() -> None:
                 "properties": props,
                 "geometry": {
                     "type": "Point",
-                    "coordinates": [round(lon, 5), round(lat, 5)],
+                    "coordinates": [item["disp_lon"], item["disp_lat"]],
                 },
             }
         )
