@@ -10,6 +10,20 @@ import {
   WEALTH_COLORS,
 } from './config.js';
 
+const OPENFREEMAP_POSITRON = 'https://tiles.openfreemap.org/styles/positron';
+
+const FALLBACK_STYLE = {
+  version: 8,
+  sources: {},
+  layers: [
+    {
+      id: 'background',
+      type: 'background',
+      paint: { 'background-color': '#eef1f4' },
+    },
+  ],
+};
+
 const prefersReducedMotion = () =>
   window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -60,35 +74,7 @@ export class CasablancaMap {
       minZoom: 8.5,
       maxZoom: 17.5,
       attributionControl: false,
-      style: {
-        version: 8,
-        sources: {
-          'carto-positron': {
-            type: 'raster',
-            tiles: [
-              'https://a.basemaps.cartocdn.com/light_all/{z}/{x}/{y}@2x.png',
-              'https://b.basemaps.cartocdn.com/light_all/{z}/{x}/{y}@2x.png',
-              'https://c.basemaps.cartocdn.com/light_all/{z}/{x}/{y}@2x.png',
-            ],
-            tileSize: 256,
-            attribution:
-              '© OpenStreetMap contributors, © CARTO · Data: HCP RGPH 2024, BAM, WorldPop, OSRM',
-          },
-        },
-        layers: [
-          {
-            id: 'background',
-            type: 'background',
-            paint: { 'background-color': '#eef1f4' },
-          },
-          {
-            id: 'basemap',
-            type: 'raster',
-            source: 'carto-positron',
-            paint: { 'raster-opacity': 0.92, 'raster-saturation': -0.2 },
-          },
-        ],
-      },
+      style: OPENFREEMAP_POSITRON,
     });
 
     this.map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
@@ -97,13 +83,62 @@ export class CasablancaMap {
 
   whenReady() {
     return new Promise((resolve) => {
-      if (this.map.loaded()) resolve();
-      else this.map.once('load', resolve);
+      if (this.map.isStyleLoaded()) {
+        resolve();
+        return;
+      }
+      let settled = false;
+      const done = () => {
+        if (settled) return;
+        settled = true;
+        resolve();
+      };
+      this.map.once('load', done);
+      // Graceful fallback if external vector style is unreachable
+      setTimeout(() => {
+        if (!settled) {
+          this.map.setStyle(FALLBACK_STYLE);
+          this.map.once('styledata', done);
+        }
+      }, 12000);
     });
   }
 
+  getFirstSymbolLayerId() {
+    const layers = this.map.getStyle()?.layers || [];
+    const sym = layers.find((l) => l.type === 'symbol');
+    return sym ? sym.id : undefined;
+  }
+
+  cleanPlaceLabelsToLatin() {
+    // Avoid unshaped RTL Arabic glyphs when mapbox-gl-rtl-text plugin isn't loaded
+    const layers = this.map.getStyle()?.layers || [];
+    for (const l of layers) {
+      if (l.type === 'symbol' && l.layout && l.layout['text-field']) {
+        const tf = JSON.stringify(l.layout['text-field']);
+        if (tf.includes('name')) {
+          try {
+            this.map.setLayoutProperty(l.id, 'text-field', [
+              'coalesce',
+              ['get', 'name:fr'],
+              ['get', 'name:latin'],
+              ['get', 'name:en'],
+            ]);
+          } catch {
+            // Ignore layers whose text-field expression is incompatible
+          }
+        }
+      }
+    }
+  }
+
   initDataLayers({ communesGeo, branchesGeo, overlaysGeo }) {
-    this.map.addImage('no-data-hatch', createHatchCanvas(), { pixelRatio: 2 });
+    this.cleanPlaceLabelsToLatin();
+    if (!this.map.hasImage('no-data-hatch')) {
+      this.map.addImage('no-data-hatch', createHatchCanvas(), { pixelRatio: 2 });
+    }
+
+    const beforeLabelId = this.getFirstSymbolLayerId();
 
     this.map.addSource('communes', { type: 'geojson', data: communesGeo });
     this.map.addSource('branches', { type: 'geojson', data: branchesGeo });
@@ -113,64 +148,79 @@ export class CasablancaMap {
       data: { type: 'FeatureCollection', features: [] },
     });
 
-    // 1. Commune Choropleth layers
-    this.map.addLayer({
-      id: 'communes-fill',
-      type: 'fill',
-      source: 'communes',
-      paint: {
-        'fill-color': '#e2e8f0',
-        'fill-opacity': 0.72,
+    // 1. Commune Choropleth layers (inserted BELOW vector place labels!)
+    this.map.addLayer(
+      {
+        id: 'communes-fill',
+        type: 'fill',
+        source: 'communes',
+        paint: {
+          'fill-color': '#e2e8f0',
+          'fill-opacity': 0.68,
+        },
       },
-    });
+      beforeLabelId
+    );
 
-    this.map.addLayer({
-      id: 'communes-nodata-hatch',
-      type: 'fill',
-      source: 'communes',
-      layout: { visibility: 'none' },
-      paint: {
-        'fill-pattern': 'no-data-hatch',
-        'fill-opacity': 0.85,
+    this.map.addLayer(
+      {
+        id: 'communes-nodata-hatch',
+        type: 'fill',
+        source: 'communes',
+        layout: { visibility: 'none' },
+        paint: {
+          'fill-pattern': 'no-data-hatch',
+          'fill-opacity': 0.82,
+        },
       },
-    });
+      beforeLabelId
+    );
 
-    this.map.addLayer({
-      id: 'communes-outline',
-      type: 'line',
-      source: 'communes',
-      paint: {
-        'line-color': '#64748b',
-        'line-width': ['interpolate', ['linear'], ['zoom'], 9, 0.7, 13, 1.4],
-        'line-opacity': 0.65,
+    // 2. 250 m WebGL Grid (below place labels, fill-antialias: false eliminates seams)
+    this.map.addLayer(
+      {
+        id: 'grid-fill',
+        type: 'fill',
+        source: 'grid',
+        layout: { visibility: 'none' },
+        paint: {
+          'fill-antialias': false,
+          'fill-color': '#0284c7',
+          'fill-opacity': 0.82,
+        },
       },
-    });
+      beforeLabelId
+    );
 
-    this.map.addLayer({
-      id: 'communes-selected',
-      type: 'line',
-      source: 'communes',
-      filter: ['==', ['get', 'id'], ''],
-      paint: {
-        'line-color': '#0f172a',
-        'line-width': 2.6,
+    this.map.addLayer(
+      {
+        id: 'communes-outline',
+        type: 'line',
+        source: 'communes',
+        paint: {
+          'line-color': '#475569',
+          'line-width': ['interpolate', ['linear'], ['zoom'], 9, 0.7, 13, 1.3],
+          'line-opacity': 0.55,
+        },
       },
-    });
+      beforeLabelId
+    );
 
-    // 2. 250 m WebGL Grid (fill-antialias: false eliminates hairline seams)
-    this.map.addLayer({
-      id: 'grid-fill',
-      type: 'fill',
-      source: 'grid',
-      layout: { visibility: 'none' },
-      paint: {
-        'fill-antialias': false,
-        'fill-color': '#38bdf8',
-        'fill-opacity': 0.78,
+    this.map.addLayer(
+      {
+        id: 'communes-selected',
+        type: 'line',
+        source: 'communes',
+        filter: ['==', ['get', 'id'], ''],
+        paint: {
+          'line-color': '#0f172a',
+          'line-width': 2.6,
+        },
       },
-    });
+      beforeLabelId
+    );
 
-    // 3. Context overlays (Transit & Economic poles)
+    // 3. Context overlays (above labels so markers stay clickable)
     this.map.addLayer({
       id: 'poles-layer',
       type: 'circle',
@@ -208,18 +258,18 @@ export class CasablancaMap {
       },
     });
 
-    // 4. Bank branches (Rivals below, AWB highlighted above with subtle halo)
+    // 4. Bank branches (Rivals below, AWB highlighted above with halo)
     this.map.addLayer({
       id: 'branches-rivals',
       type: 'circle',
       source: 'branches',
       filter: ['==', ['get', 'awb'], false],
       paint: {
-        'circle-radius': ['interpolate', ['linear'], ['zoom'], 9, 2.6, 12, 4.5, 15, 7],
+        'circle-radius': ['interpolate', ['linear'], ['zoom'], 9, 2.5, 12, 4.2, 15, 6.8],
         'circle-color': '#475569',
         'circle-opacity': 0.78,
         'circle-stroke-color': '#ffffff',
-        'circle-stroke-width': 0.9,
+        'circle-stroke-width': 0.85,
       },
     });
 
@@ -229,7 +279,7 @@ export class CasablancaMap {
       source: 'branches',
       filter: ['==', ['get', 'awb'], true],
       paint: {
-        'circle-radius': ['interpolate', ['linear'], ['zoom'], 9, 6.2, 12, 9.5, 15, 13],
+        'circle-radius': ['interpolate', ['linear'], ['zoom'], 9, 6.0, 12, 9.2, 15, 12.5],
         'circle-color': '#f59e0b',
         'circle-opacity': 0.24,
       },
@@ -241,11 +291,11 @@ export class CasablancaMap {
       source: 'branches',
       filter: ['==', ['get', 'awb'], true],
       paint: {
-        'circle-radius': ['interpolate', ['linear'], ['zoom'], 9, 3.8, 12, 6, 15, 8.5],
+        'circle-radius': ['interpolate', ['linear'], ['zoom'], 9, 3.6, 12, 5.8, 15, 8.2],
         'circle-color': '#d97706',
         'circle-opacity': 0.96,
         'circle-stroke-color': '#ffffff',
-        'circle-stroke-width': 1.4,
+        'circle-stroke-width': 1.35,
       },
     });
 
@@ -314,19 +364,16 @@ export class CasablancaMap {
     this.currentState = state;
     const { view, sub, brand, ring, format, branchesOverlay, transit, poles } = state;
 
-    // 1. Visibility of primary thematic layers
     const showCommunes = view === 'coverage' || view === 'growth';
     const showGrid = view === 'grid';
     const showBranches = view === 'branches' || branchesOverlay;
 
     this.map.setLayoutProperty('communes-fill', 'visibility', showCommunes ? 'visible' : 'none');
-    this.map.setLayoutProperty('communes-outline', 'visibility', showCommunes || showGrid ? 'visible' : 'visible');
-    this.map.setPaintProperty('communes-outline', 'line-opacity', showCommunes ? 0.65 : 0.35);
+    this.map.setPaintProperty('communes-outline', 'line-opacity', showCommunes ? 0.58 : 0.3);
     this.map.setLayoutProperty('grid-fill', 'visibility', showGrid ? 'visible' : 'none');
     this.map.setLayoutProperty('transit-layer', 'visibility', transit ? 'visible' : 'none');
     this.map.setLayoutProperty('poles-layer', 'visibility', poles ? 'visible' : 'none');
 
-    // 2. Style communes choropleth with honest No-data & Unbanked handling
     if (showCommunes) {
       const cfg = VIEW_CONFIG[view].submetrics.find((s) => s.id === sub) || VIEW_CONFIG[view].submetrics[0];
       if (sub === 'cagr') {
@@ -356,17 +403,15 @@ export class CasablancaMap {
       this.map.setLayoutProperty('communes-nodata-hatch', 'visibility', 'none');
     }
 
-    // 3. Style 250 m Grid purely on GPU via setPaintProperty
+    // GPU-side 250 m Grid styling (constant fill-opacity, alpha encoded in fill-color)
     if (showGrid) {
       const cfg = VIEW_CONFIG.grid.submetrics.find((s) => s.id === sub) || VIEW_CONFIG.grid.submetrics[0];
-      this.map.setPaintProperty('grid-fill', 'fill-color', buildInterpolateExpr(sub, cfg.stops));
-      this.map.setPaintProperty(
-        'grid-fill',
-        'fill-opacity',
+      const colorExpr =
         sub === 'underserved' || sub === 'awb_gap'
-          ? ['interpolate', ['linear'], ['get', sub], 0, 0.08, 100, 0.55, 600, 0.85]
-          : 0.78
-      );
+          ? ['case', ['<=', ['to-number', ['get', sub]], 0], 'rgba(0,0,0,0)', buildInterpolateExpr(sub, cfg.stops)]
+          : buildInterpolateExpr(sub, cfg.stops);
+      this.map.setPaintProperty('grid-fill', 'fill-color', colorExpr);
+      this.map.setPaintProperty('grid-fill', 'fill-opacity', 0.82);
       if (ring !== 'ALL') {
         this.map.setFilter('grid-fill', ['==', ['get', 'ring'], ring]);
       } else {
@@ -374,7 +419,7 @@ export class CasablancaMap {
       }
     }
 
-    // 4. Filter & style bank branches
+    // Bank branch filtering & styling
     const baseFilters = [];
     if (ring !== 'ALL') baseFilters.push(['==', ['get', 'ring'], ring]);
     if (format !== 'ALL') baseFilters.push(['==', ['get', 'fmt'], format]);
@@ -393,7 +438,6 @@ export class CasablancaMap {
     this.map.setFilter('branches-awb-halo', ['all', ['==', ['get', 'awb'], true], ...baseFilters]);
     this.map.setFilter('branches-rivals', ['all', ['==', ['get', 'awb'], false], ...baseFilters]);
 
-    // Branch color mode (AWB highlight vs Wealth Tier)
     if (view === 'branches' && sub === 'wealth') {
       const wealthExpr = [
         'match',
@@ -421,7 +465,7 @@ export class CasablancaMap {
   flyTo(center, zoom = 12.2) {
     const opts = { center, zoom };
     if (prefersReducedMotion()) this.map.jumpTo(opts);
-    else this.map.flyTo({ ...opts, duration: 700, essential: true });
+    else this.map.flyTo({ ...opts, duration: 650, essential: true });
   }
 
   bindInteractions() {
@@ -449,11 +493,13 @@ export class CasablancaMap {
         const label = p.name || p.cat.replaceAll('_', ' ');
         html = `<strong>${escapeHtml(label)}</strong><span class="tt-muted">${escapeHtml(p.cat.replaceAll('_', ' '))}</span>`;
       } else if (f.layer.id === 'grid-fill') {
-        html = `<strong>${escapeHtml(p.commune)} (250 m cell)</strong><span class="tt-muted">Pop: ${fmtInt(Math.round(p.pop))} · Nearest bank: ${fmtDist(p.dbank)}</span>`;
+        html = `<strong>${escapeHtml(p.commune)} (carreau 250 m)</strong><span class="tt-muted">Pop : ${fmtInt(Math.round(p.pop))} · Banque : ${fmtDist(p.dbank)}</span>`;
       } else if (f.layer.id === 'communes-fill') {
-        const cagrStr = isMissing(p.cagr) ? 'No data' : fmtSignedPct(p.cagr);
-        const brStr = p.unbanked ? 'Unbanked (0 branches)' : `${fmtInt(p.branches)} branches (${fmtDec(p.br_per_100k)}/100k)`;
-        html = `<strong>${escapeHtml(p.id)}</strong><span class="tt-muted">${brStr}<br>Pop 2024: ${fmtInt(p.pop24)} · CAGR: ${cagrStr}</span>`;
+        const cagrStr = isMissing(p.cagr) ? 'Données indisponibles' : fmtSignedPct(p.cagr);
+        const brStr = p.unbanked
+          ? 'Non bancarisée (0 agence)'
+          : `${fmtInt(p.branches)} agences (${fmtDec(p.br_per_100k)} / 100k)`;
+        html = `<strong>${escapeHtml(p.id)}</strong><span class="tt-muted">${brStr}<br>Pop 2024 : ${fmtInt(p.pop24)} · TCAM : ${cagrStr}</span>`;
       }
 
       this.tooltip.innerHTML = html;

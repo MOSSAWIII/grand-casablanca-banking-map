@@ -22,7 +22,7 @@ const state = {
   brand: 'ALL',
   ring: 'ALL',
   format: 'ALL',
-  branchesOverlay: true,
+  branchesOverlay: false,
   transit: false,
   poles: false,
   activePreset: null,
@@ -52,7 +52,7 @@ function resetStateDefaults() {
   state.brand = 'ALL';
   state.ring = 'ALL';
   state.format = 'ALL';
-  state.branchesOverlay = true;
+  state.branchesOverlay = false;
   state.transit = false;
   state.poles = false;
   state.activePreset = null;
@@ -137,12 +137,12 @@ function renderLegend() {
   const specials = [];
   if (cfg.unbankedColor) {
     specials.push(
-      `<span class="legend-item"><span class="legend-swatch" style="background:${cfg.unbankedColor}"></span>Unbanked (0 branches)</span>`
+      `<span class="legend-item"><span class="legend-swatch" style="background:${cfg.unbankedColor}"></span>Non bancarisée (0 agence)</span>`
     );
   }
   if (cfg.hasNoData) {
     specials.push(
-      `<span class="legend-item"><span class="legend-swatch hatch"></span>No data (no 2014 baseline)</span>`
+      `<span class="legend-item"><span class="legend-swatch hatch"></span>Données indisponibles (sans base 2014)</span>`
     );
   }
   const specialHtml = specials.length ? `<div class="legend-special-row">${specials.join('')}</div>` : '';
@@ -164,18 +164,26 @@ function updateKpis() {
   });
   const total = filtered.length;
   const awb = filtered.filter((f) => f.properties.awb).length;
-  const share = total > 0 ? `${((awb / total) * 100).toFixed(1)}%` : '0.0%';
+  const share = total > 0 ? `${((awb / total) * 100).toFixed(1).replace('.', ',')} %` : '0,0 %';
 
   document.getElementById('kpi-branches').textContent = fmtInt(total);
-  document.getElementById('kpi-awb').textContent = `${fmtInt(awb)} (${share})`;
-  document.getElementById('kpi-pop').textContent = `${(meta.totals.pop_rgph2024 / 1e6).toFixed(2)}M`;
+  document.getElementById('kpi-awb').textContent = fmtInt(awb);
+  const awbLbl = document.querySelector('#kpi-strip .kpi-accent .kpi-lbl');
+  if (awbLbl) awbLbl.textContent = `AWB · ${share}`;
+  document.getElementById('kpi-pop').textContent = `${(meta.totals.pop_rgph2024 / 1e6).toFixed(2).replace('.', ',')} M`;
 }
 
 async function syncUiAndMap() {
   document.querySelectorAll('.view-btn').forEach((btn) => {
     const active = btn.dataset.view === state.view;
     btn.classList.toggle('active', active);
-    btn.setAttribute('aria-selected', String(active));
+    if (btn.getAttribute('role') === 'tab') {
+      btn.setAttribute('aria-selected', String(active));
+    }
+  });
+
+  document.querySelectorAll('.ring-pill').forEach((btn) => {
+    btn.classList.toggle('active', btn.dataset.ring === state.ring);
   });
 
   document.querySelectorAll('.chip-btn').forEach((btn) => {
@@ -186,7 +194,7 @@ async function syncUiAndMap() {
   document.getElementById('filter-brand').value = state.brand;
   document.getElementById('filter-ring').value = state.ring;
   document.getElementById('filter-format').value = state.format;
-  document.getElementById('toggle-branches-overlay').checked = state.branchesOverlay;
+  document.getElementById('toggle-branches-overlay').checked = state.view === 'branches' ? true : state.branchesOverlay;
   document.getElementById('toggle-branches-overlay').disabled = state.view === 'branches';
   document.getElementById('toggle-transit').checked = state.transit;
   document.getElementById('toggle-poles').checked = state.poles;
@@ -200,7 +208,7 @@ async function syncUiAndMap() {
     try {
       await casaMap.ensureGridLoaded(BASE_PATH);
     } catch {
-      showToast('Failed to load 250 m grid data.');
+      showToast('Erreur de chargement de la grille 250 m.');
     } finally {
       loader.hidden = true;
     }
@@ -228,7 +236,7 @@ function selectCommuneById(communeObj) {
     casaMap.flyTo([feat.properties.clon, feat.properties.clat], 12.2);
   } else {
     casaMap.highlightCommune('');
-    showToast(`${full.id} has no OSM polygon geometry — showing HCP census profile.`);
+    showToast(`${full.id} n'a pas de polygone OSM — fiche RGPH affichée.`);
   }
 }
 
@@ -240,8 +248,8 @@ function initSearch() {
     ...communesAll.map((c) => ({
       type: 'commune',
       title: c.id,
-      sub: `${c.province} · ${fmtInt(c.pop24)} hab.${c.has_geom ? '' : ' · No polygon'}`,
-      tag: c.unbanked ? 'Unbanked' : `${c.branches} br`,
+      sub: `${c.province} · ${fmtInt(c.pop24)} hab.${c.has_geom ? '' : ' · Sans polygone'}`,
+      tag: c.unbanked ? 'Non banc.' : `${c.branches} ag.`,
       awb: false,
       ref: c,
     })),
@@ -249,7 +257,7 @@ function initSearch() {
       type: 'branch',
       title: f.properties.name || f.properties.brand,
       sub: `${f.properties.brand} · ${f.properties.comm}`,
-      tag: f.properties.awb ? 'AWB' : 'Branch',
+      tag: f.properties.awb ? 'AWB' : 'Agence',
       awb: f.properties.awb,
       ref: f,
     })),
@@ -259,7 +267,7 @@ function initSearch() {
         type: 'overlay',
         title: f.properties.name,
         sub: f.properties.cat.replaceAll('_', ' '),
-        tag: f.properties.layer === 'rapid_transit' ? 'Transit' : 'Hub',
+        tag: f.properties.layer === 'rapid_transit' ? 'Transport' : 'Pôle',
         awb: false,
         ref: f,
       })),
@@ -281,7 +289,7 @@ function initSearch() {
     activeIdx = -1;
 
     if (!currentMatches.length) {
-      resultsEl.innerHTML = '<div class="search-item"><span class="search-item-sub">No matching communes, branches, or hubs.</span></div>';
+      resultsEl.innerHTML = '<div class="search-item"><span class="search-item-sub">Aucun résultat correspondant.</span></div>';
       resultsEl.hidden = false;
       return;
     }
@@ -386,6 +394,14 @@ function bindControls() {
     });
   });
 
+  document.querySelectorAll('.ring-pill').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.ring = btn.dataset.ring;
+      state.activePreset = null;
+      syncUiAndMap();
+    });
+  });
+
   document.getElementById('submetric-select').addEventListener('change', (e) => {
     state.sub = e.target.value;
     state.activePreset = null;
@@ -451,7 +467,7 @@ function bindControls() {
       brand: 'ALL',
       ring: 'ALL',
       format: 'ALL',
-      branchesOverlay: true,
+      branchesOverlay: false,
       transit: false,
       poles: false,
       activePreset: null,
@@ -489,9 +505,23 @@ function bindControls() {
     casaMap.highlightCommune('');
   };
   document.getElementById('close-inspector-btn').addEventListener('click', closeInspector);
+
+  // About modal
+  const aboutModal = document.getElementById('about-modal');
+  document.getElementById('open-about-btn').addEventListener('click', () => {
+    aboutModal.hidden = false;
+  });
+  document.getElementById('close-about-btn').addEventListener('click', () => {
+    aboutModal.hidden = true;
+  });
+  aboutModal.addEventListener('click', (e) => {
+    if (e.target === aboutModal) aboutModal.hidden = true;
+  });
+
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && !document.getElementById('inspector-panel').hidden) {
-      closeInspector();
+    if (e.key === 'Escape') {
+      if (!aboutModal.hidden) aboutModal.hidden = true;
+      else if (!document.getElementById('inspector-panel').hidden) closeInspector();
     }
   });
 
@@ -500,9 +530,9 @@ function bindControls() {
     writeUrlHash();
     try {
       await navigator.clipboard.writeText(window.location.href);
-      showToast('Shareable view link copied');
+      showToast('Lien de la vue copié');
     } catch {
-      showToast('URL updated in address bar');
+      showToast("URL mise à jour dans la barre d'adresse");
     }
   });
 }
@@ -527,7 +557,7 @@ async function boot() {
     ]);
 
     if (![mRes, cAllRes, cGeoRes, bRes, oRes, reRes].every((r) => r.ok)) {
-      throw new Error('One or more static data files failed to load.');
+      throw new Error('Échec de chargement des fichiers statiques.');
     }
 
     [meta, communesAll, communesGeo, branchesGeo, overlaysGeo, realEstate] = await Promise.all([
@@ -560,7 +590,7 @@ async function boot() {
     await syncUiAndMap();
   } catch (err) {
     console.error(err);
-    showToast('Error loading map dataset. Check console.');
+    showToast('Erreur de chargement des données cartographiques.');
   } finally {
     document.getElementById('map-loading').hidden = true;
   }

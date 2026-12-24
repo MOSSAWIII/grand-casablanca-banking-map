@@ -195,6 +195,8 @@ def main() -> None:
             "n_riv500": clean_num(row["n_rivals_500m"]),
             "n_riv1k": clean_num(row["n_rivals_1000m"]),
             "n_gab500": clean_num(row["n_gab_500m"]),
+            "n_wafa500": clean_num(row["n_wafacash_500m"]),
+            "d_wafa": clean_num(row["d_nearest_wafacash_m"]),
             "d_tr": clean_num(row["d_nearest_rapid_transit_m"]),
             "tr_name": clean_str(row["nearest_transit_name"]),
             "tr_mode": clean_str(row["nearest_transit_mode"]),
@@ -305,6 +307,17 @@ def main() -> None:
     fmt_counts = branches_df["branch_format"].value_counts().to_dict()
     missing_geom = [r["id"] for r in communes_all if not r["has_geom"]]
 
+    ring_summary = {}
+    for ring_key in ["0_Core_Casablanca", "1_Inner_Suburbs", "2_Outer_Commuting_Belt"]:
+        sub_b = branches_df[branches_df["urban_ring"] == ring_key]
+        tot_b = int(len(sub_b))
+        awb_b = int((sub_b["brand"] == "Attijariwafa bank").sum())
+        ring_summary[ring_key] = {
+            "branches": tot_b,
+            "awb": awb_b,
+            "awb_share": round(awb_b / tot_b * 100, 1) if tot_b else 0.0,
+        }
+
     meta = {
         "dataset_version": "v1.0",
         "totals": {
@@ -324,6 +337,7 @@ def main() -> None:
         },
         "brands": [{"name": k, "count": int(v)} for k, v in brand_counts.items()],
         "rings": ring_counts,
+        "ring_summary": ring_summary,
         "formats": fmt_counts,
     }
     sz_meta = write_json(OUT_DIR / "meta.json", meta)

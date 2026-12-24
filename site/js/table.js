@@ -22,19 +22,19 @@ export function initCommuneTable(communes, onSelectCommune) {
         if (isMissing(av) && isMissing(bv)) return 0;
         if (isMissing(av)) return 1;
         if (isMissing(bv)) return -1;
-        if (typeof av === 'string') return av.localeCompare(bv) * sortDir;
+        if (typeof av === 'string') return av.localeCompare(bv, 'fr') * sortDir;
         return (av - bv) * sortDir;
       });
 
     tbody.innerHTML = rows
       .map((c) => {
         const cagrHtml = isMissing(c.cagr)
-          ? '<span class="kv-v no-data">No data</span>'
+          ? '<span class="kv-v no-data">Données indisponibles</span>'
           : escapeHtml(fmtSignedPct(c.cagr));
         const awbHtml = c.unbanked
-          ? '<span class="pill-unbanked">Unbanked</span>'
-          : escapeHtml(fmtDec(c.awb_share, '%'));
-        const noPoly = c.has_geom ? '' : '<span class="pill-nopoly">No polygon</span>';
+          ? '<span class="pill-unbanked">Non bancarisée</span>'
+          : escapeHtml(fmtDec(c.awb_share, ' %'));
+        const noPoly = c.has_geom ? '' : '<span class="pill-nopoly">Sans polygone</span>';
         return `<tr data-id="${escapeHtml(c.id)}" tabindex="0">
           <td><strong>${escapeHtml(c.id)}</strong>${noPoly}</td>
           <td>${escapeHtml(c.province)}</td>
